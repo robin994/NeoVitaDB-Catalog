@@ -159,6 +159,11 @@
     "hash": "35409b471a0e0c8d18373f824e60b1e3",
     "hash2": ""
   },
+  "Asukate/mkxp-z-vita@811575140@2026-11-30T07:13:07Z": {
+    "folder": "",
+    "hash": "b3453e6f89e16c4b77beb78b40767a7a",
+    "hash2": ""
+  },
   "Avellea/VitaTester@109846531@2023-05-25T23:44:05Z": {
     "hash": "d7b0a2269fe2cd9bdb4ce170718aefe1",
     "hash2": ""
@@ -220,6 +225,11 @@
   "Buyukcaglar/NFSSE@803886670@2026-11-28T08:46:28Z": {
     "folder": "",
     "hash": "163e35026a686f48197cef68c160ec09",
+    "hash2": ""
+  },
+  "Buyukcaglar/NFSSE@810328562@2026-11-29T23:43:24Z": {
+    "folder": "",
+    "hash": "ac8e49567f2e8412a04797b996cc5cf3",
     "hash2": ""
   },
   "Calligula87/BG2V@514504865@2026-08-14T14:19:40Z": {
@@ -1317,6 +1327,11 @@
   "Rinnegatamante/VitaDB-Downloader@676429703@2026-10-25T23:38:19Z": {
     "folder": "",
     "hash": "e89ef224abafdde23db8767cd5851171",
+    "hash2": ""
+  },
+  "Rinnegatamante/VitaDB-Downloader@809115884@2026-11-29T16:51:01Z": {
+    "folder": "",
+    "hash": "9ecef6d78470485966d690b02fac6212",
     "hash2": ""
   },
   "Rinnegatamante/afterburner-vita@474642420@2026-07-12T19:00:07Z": {
@@ -15531,6 +15546,11 @@
     "hash": "2b100fbc7decbdb450f6ad6f353fce91",
     "hash2": ""
   },
+  "direct:https://github.com/Lolip-p/VITA-FPV/releases/download/Release/VITA.FPV.vpk": {
+    "folder": "",
+    "hash": "c12c08752b3f1d352a59fc3f0e6218bb",
+    "hash2": "09b2497e0afbaf4f1d3c679f81186b79"
+  },
   "direct:https://github.com/SemvdH/cybershot-PSVita/releases/download/v0.1/cybershot.vpk": {
     "folder": "",
     "hash": "fadd165a36d8993af28459f6286780f8",
@@ -16082,6 +16102,11 @@
   "ibrahim-dogan/vita-flash-emulator@635041460@2026-10-12T21:26:21Z": {
     "folder": "",
     "hash": "331382e886ea77d5a81b9a6a66e5670a",
+    "hash2": ""
+  },
+  "ibrahim-dogan/vita-flash-emulator@809644277@2026-11-29T19:47:33Z": {
+    "folder": "",
+    "hash": "bf4d5930d96eb53cd6f990529839aee3",
     "hash2": ""
   },
   "ibrahim-dogan/vita-icy-tower@596391805@2026-09-28T20:53:43Z": {
@@ -16664,6 +16689,11 @@
     "hash": "28ed8394439c66659442e01ca5287957",
     "hash2": ""
   },
+  "memory-hunter/hill-climb-racing-vita@808552847@2026-11-29T13:51:32Z": {
+    "folder": "",
+    "hash": "30cab03668bb72aa2a650d11b6eb55d6",
+    "hash2": ""
+  },
   "menaman123/twinsanityevolved@711962954@2026-11-05T03:49:20Z": {
     "folder": "",
     "hash": "7699b3b401a59ca3c6b9235bda59b61d",
@@ -17055,6 +17085,11 @@
   "nzp-team/nzportable@797019086@2026-11-26T17:41:21Z": {
     "folder": "",
     "hash": "0562aabd3773b91391bfc72b7eb6a82b",
+    "hash2": ""
+  },
+  "nzp-team/nzportable@811280965@2026-11-30T05:29:44Z": {
+    "folder": "",
+    "hash": "8508440648e0936c9de576f39c6baa2c",
     "hash2": ""
   },
   "oestriot/GcToolKit@462947512@2026-07-01T07:21:09Z": {
@@ -18038,6 +18073,11 @@
   "xesf/manhunt-releases@805714405@2026-11-28T19:22:55Z": {
     "folder": "",
     "hash": "0a2de6e9f977a86100260a4f89503b55",
+    "hash2": ""
+  },
+  "xesf/manhunt-releases@810053134@2026-11-29T22:03:17Z": {
+    "folder": "",
+    "hash": "b01871e79bcde089f6cf2f6c75228386",
     "hash2": ""
   },
   "xesf/the-x-files-game@721548793@2026-11-07T18:25:26Z": {
