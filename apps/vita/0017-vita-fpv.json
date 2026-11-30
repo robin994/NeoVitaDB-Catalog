@@ -1,0 +1,17 @@
+{
+  "id": 17,
+  "name": "VITA FPV",
+  "author": "LoLip_p",
+  "category": "game",
+  "platform": "vita",
+  "titleid": "LOLI72700",
+  "direct_url": "https://github.com/Lolip-p/VITA-FPV/releases/download/Release/VITA.FPV.vpk",
+  "version": "1.0.0",
+  "prerelease": false,
+  "icon": "0017-vita-fpv.png",
+  "description": "FPV drone sim for PSVita",
+  "requirements": "",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false
+}
