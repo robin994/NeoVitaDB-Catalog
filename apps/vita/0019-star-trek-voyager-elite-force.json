@@ -13,5 +13,6 @@
   "requirements": "- Game data required: The retail game data: pak0.pk3, pak1.pk3, pak2.pk3 and pak3.pk3 from the BaseEF folder of your GOG or CD install (with the official patch).\n- Plugin(s) required: libshacccg.suprx",
   "screenshots": [],
   "trophies": false,
-  "ai": true
+  "ai": true,
+  "trusted": false
 }
