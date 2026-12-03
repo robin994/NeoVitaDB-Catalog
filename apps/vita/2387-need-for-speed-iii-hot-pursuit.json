@@ -1,0 +1,21 @@
+{
+  "id": 2387,
+  "name": "Need for Speed III: Hot Pursuit",
+  "author": "Buyukcaglar",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "NFS300001",
+  "repo": "Buyukcaglar/NFS3",
+  "asset": "*PSVita*.vpk",
+  "prerelease": false,
+  "icon": "2387-need-for-speed-iii-hot-pursuit.png",
+  "description": "Native PS Vita version of Need for Speed III: Hot Pursuit (Electronic Arts, 1998) with the community Modern Patch v1.6.1, made by static recompilation of the patched Windows program to C with native GXM rendering, sound and controls. It is not an emulator.\nThe race is drawn at 960x544 with the Modern Patch's widescreen view, and every graphics option starts at its highest. All tracks, cars and modes are included, among them Hot Pursuit, tournaments, replays and ghosts. Saves are kept apart from the game files; player names are typed with the system keyboard. On a PlayStation TV a DUALSHOCK 3 or 4 vibrates with the game's force feedback. Network play over Wi-Fi with PCs, PS3s and Vitas running the same port, and online through the nfs3.xyz lobby.\nThe VPK contains no game data: your own copy of the PC game with the Modern Patch v1.6.1 applied is needed.",
+  "requirements": "- Game Data Files: PC. Copy nfs3.exe, nfs3.ini and the fedata and gamedata folders of your own Need for Speed III: Hot Pursuit with the Modern Patch v1.6.1 applied to ux0:data/NFS3/GAME/",
+  "screenshots": [
+    "screenshots/2387-1.png"
+  ],
+  "trophies": false,
+  "ai": false,
+  "ai_assisted": true,
+  "trusted": false
+}
