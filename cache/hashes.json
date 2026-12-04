@@ -48,6 +48,11 @@
     "hash": "ffe7042d68d46f84e0451c62d8dd0ce9",
     "hash2": ""
   },
+  "AGTS10k/Gish-vita-revibed@829725086@2026-12-04T00:23:58Z": {
+    "folder": "",
+    "hash": "e49c2c6f61f5f32756356af15d323407",
+    "hash2": ""
+  },
   "ALVA-Store/MyShell@670598874@2026-10-23T22:32:42Z": {
     "folder": "",
     "hash": "afefddd56247ec707d7ab1b0dffcd780",
@@ -243,6 +248,11 @@
     "hash2": ""
   },
   "Buyukcaglar/NFSSE@822462425@2026-12-02T13:50:27Z": {
+    "folder": "",
+    "hash": "88a61dcfff814f21835bc73f0929b916",
+    "hash2": ""
+  },
+  "Buyukcaglar/NFSSE@829653286@2026-12-04T00:01:15Z": {
     "folder": "",
     "hash": "88a61dcfff814f21835bc73f0929b916",
     "hash2": ""
@@ -1790,6 +1800,11 @@
   "SoulTieGames/BoggleVita@170409270@2024-05-27T22:06:23Z": {
     "hash": "0c91c430c618744af1f84c6e84f68c93",
     "hash2": "e54de1451aed4023755ed112a08eb2a5"
+  },
+  "T64NCollection/T64V-Release@831943504@2026-12-04T11:51:07Z": {
+    "folder": "",
+    "hash": "7a6d08c274452f5f2bd1dff7981c9e05",
+    "hash2": ""
   },
   "T64NCollection/TNTV@748014874@2026-11-14T16:07:43Z": {
     "folder": "",
@@ -16819,6 +16834,11 @@
     "hash": "1d1ff50310c5b3de9b95f5a80d1eb9f7",
     "hash2": ""
   },
+  "metalsyntax/the-impossible-game-vita@829059224@2026-12-03T21:09:55Z": {
+    "folder": "",
+    "hash": "8331df0e5d18551a06ecad172d2d3265",
+    "hash2": ""
+  },
   "metalsyntax/vita-j2me-emulator@714904901@2026-11-05T21:37:28Z": {
     "folder": "",
     "hash": "958389c48239344705abff7d09e30edd",
@@ -16996,6 +17016,11 @@
   "nyirsh/vitals@813351458@2026-11-30T15:50:32Z": {
     "folder": "",
     "hash": "eaa275bf43a61f066b8fc7660b770cf1",
+    "hash2": ""
+  },
+  "nyirsh/vitals@829620767@2026-12-03T23:50:52Z": {
+    "folder": "",
+    "hash": "8e5f943bfa2b1a89e363da64e5cbf52b",
     "hash2": ""
   },
   "nyorem/vitapong@2328537@2016-09-17T09:50:01Z": {
@@ -17335,6 +17360,11 @@
     "hash": "95afd6b85bc3a8423d552d449dcd7035",
     "hash2": ""
   },
+  "reyanon/resys12@831949351@2026-12-04T11:52:59Z": {
+    "folder": "",
+    "hash": "0ad79befb65134597a08635c0a28e02e",
+    "hash2": ""
+  },
   "rinnegatamante/colosseum-vita@718372308@2026-11-06T19:55:56Z": {
     "folder": "",
     "hash": "a4651aa98e58fb4ec551a433b469834c",
@@ -17353,6 +17383,11 @@
   "rinnegatamante/pcsx_awo@641885182@2026-10-14T22:32:51Z": {
     "folder": "",
     "hash": "146ad14c2dd5188685811fd74ed51c32",
+    "hash2": ""
+  },
+  "rinnegatamante/pcsx_awo@828839554@2026-12-03T20:09:36Z": {
+    "folder": "",
+    "hash": "0f6234193957eda8a88f2b6a0d706979",
     "hash2": ""
   },
   "rinnegatamante/recvx_vita@733033584@2026-11-10T21:35:08Z": {
