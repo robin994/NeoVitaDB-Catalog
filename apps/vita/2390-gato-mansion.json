@@ -1,0 +1,18 @@
+{
+  "id": 2390,
+  "name": "GATO MANSION",
+  "author": "alditodamonte",
+  "category": "game",
+  "platform": "vita",
+  "titleid": "GATO00001",
+  "repo": "alditodamonte/GATO-MANSION",
+  "asset": "Gato.Mansion.vpk",
+  "prerelease": false,
+  "icon": "2390-gato-mansion.png",
+  "description": "A golden cat must escape a haunted 15-floor mansion filled with ghosts. Un gato dorado debe escapar de una mansion embrujada de 15 pisos llena de fantasmas.",
+  "requirements": "",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

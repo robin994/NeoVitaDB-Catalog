@@ -1,0 +1,15 @@
+{
+  "id": 2389,
+  "name": "VitaBrowser",
+  "author": "Kristyncredible",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "VBRW00001",
+  "repo": "Kristyncredible/VitaBrowser",
+  "direct_url": "https://github.com/Kristyncredible/VitaBrowser/releases/download/v0.15-beta.1/VitaBrowser-0.15.vpk",
+  "icon": "2389-vitabrowser.png",
+  "description": "Public Beta 1. Browse modern websites on a homebrew-enabled PS Vita using your Android phone to load the pages. Includes view modes and local bookmarks. Requires the matching Android companion. Download the APK and read the setup guide at https://github.com/Kristyncredible/VitaBrowser/releases/tag/v0.15-beta.1",
+  "requirements": "Android companion app 0.18 (Android 8 or newer) and a trusted Wi-Fi network shared by both devices. Get the Android APK on your phone: https://github.com/Kristyncredible/VitaBrowser/releases/download/v0.15-beta.1/VitaBrowser-Host-0.18.apk",
+  "ai": true,
+  "trusted": false
+}
