@@ -9,7 +9,7 @@
   "asset": "*.vpk",
   "prerelease": false,
   "icon": "2385-vibe.png",
-  "description": "Lightweight music player tuned for the PCH-1000 OLED.\nPlays MP3, OGG, FLAC (up to 24-bit/192 kHz) and WAV from ux0: and uma0: with tags (Cyrillic too) and cover art.\nKeeps playing in the background and with the screen off. Screen-off timer, Always On mode with OLED burn-in shift, low clocks while the screen is dark.\nLandscape and portrait layouts, true-black dark and light themes and three animated skins: Windows Phone Metro, Retro-Futurism (tape deck, scope, spectrum) and Minimal.\nL/R skip tracks, Square toggles Always On, Select turns the screen off.",
+  "description": "Offline music player for PS Vita. Play MP3, Ogg Vorbis, FLAC and WAV from ux0: or uma0: with tags, artwork, CUE tracks and local M3U/M3U8 playlists. Supports high-resolution FLAC input with 16-bit stereo output up to 48 kHz.\nGapless playback, 10-band EQ, bass and clarity shelves, stereo width, headphone crossfeed and optional Analog Warmth.\nUse SELECT to blank the screen. With screen-off controls on, L/R skip without waking the display. Wake to see the current track and press START to unlock. With controls off, wake straight back to the previous page.\nChoose Metro, Retro, Minimal or Xeno. Tap the Xeno eye for six views. In Settings hold L + R + SELECT for three seconds for TPS-L2 mode, or tap the About version ten times for Engineering Mode.",
   "requirements": "HENkaku or Enso. Put music anywhere on ux0 or uma0 (ux0:music opens first).",
   "screenshots": [],
   "trophies": false,
