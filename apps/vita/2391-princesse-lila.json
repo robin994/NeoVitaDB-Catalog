@@ -1,0 +1,24 @@
+{
+  "id": 2391,
+  "name": "Princesse Lila",
+  "author": "Hoopshaker",
+  "category": "game",
+  "platform": "vita",
+  "titleid": "PRLA00001",
+  "repo": "Hoopshaker/princesse-lila",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2391-princesse-lila.png",
+  "description": "A first platformer for young children (about 4 years old) who cannot read yet. All instructions are spoken, in English, Spanish or French (the console language by default, changeable on a settings screen). No death, no timer, no game over: every button jumps, and a fall just puts you back a little earlier.\n42 short levels in 7 worlds (meadow, magic garden, beach, forest, snowy mountain, starry sky, night castle), chosen on a world map. Each level teaches one thing: walking, jumping, holding to jump higher, gaps, enemies, moving and sinking platforms, ice, low gravity, buttons that open doors.\nUn premier jeu de plateforme pour les petits (environ 4 ans) qui ne savent pas encore lire : toutes les consignes sont dites a voix haute (francais, anglais ou espagnol). 42 niveaux en 7 mondes, ni mort, ni chrono, ni game over.",
+  "requirements": "",
+  "screenshots": [
+    "screenshots/2391-1.png",
+    "screenshots/2391-2.png",
+    "screenshots/2391-3.png",
+    "screenshots/2391-4.png"
+  ],
+  "trophies": false,
+  "ai": true,
+  "ai_assisted": false,
+  "trusted": false
+}
