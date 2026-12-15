@@ -1,0 +1,18 @@
+{
+  "id": 2392,
+  "name": "Soccer Physics",
+  "author": "disp06",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "SOCP00001",
+  "repo": "disp06/Soccer_Physics_ps_vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2392-soccer-physics.png",
+  "description": "Jump and kick with one button in this PS Vita port of Otto-Ville Ojala’s Soccer Physics. Share a Vita with a friend or face the CPU in first-to-five or endless matches. Pitches, balls and goals change between rounds. Press Square in the menu to cycle through Normal, Godlike and Nightmare. Nightmare anticipates the ball’s path and saves which interception timings work best across offline matches.",
+  "requirements": "All game data is included in the VPK.",
+  "screenshots": [],
+  "trophies": false,
+  "ai_assisted": true,
+  "trusted": false
+}

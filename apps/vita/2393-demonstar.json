@@ -1,0 +1,17 @@
+{
+  "id": 2393,
+  "name": "DemonStar + Secret Missions 1",
+  "author": "disp06",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "DMST00001",
+  "repo": "disp06/ps-vita-recomp-demonstar",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2393-demonstar.png",
+  "description": "Play DemonStar and DemonStar Secret Missions 1 by Mountain King Studios from one launcher. Fly solo or team up on two PS Vitas over direct ad hoc wireless without a router. Select HOST on one Vita and JOIN on the other. Shared Wi-Fi is also supported. Both games are included.",
+  "requirements": "Install the standalone VPK on each Vita. Enable Wi-Fi for two-player co-op. No separate game data is needed.",
+  "screenshots": [],
+  "trophies": false,
+  "ai_assisted": true
+}
