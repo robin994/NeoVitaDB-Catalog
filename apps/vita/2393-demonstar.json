@@ -13,5 +13,6 @@
   "requirements": "Install the standalone VPK on each Vita. Enable Wi-Fi for two-player co-op. No separate game data is needed.",
   "screenshots": [],
   "trophies": false,
-  "ai_assisted": true
+  "ai_assisted": true,
+  "trusted": false
 }
