@@ -1,0 +1,22 @@
+{
+  "id": 2395,
+  "name": "Mount & Blade: Warband Vita",
+  "author": "ShadowKing",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "MBWB00001",
+  "repo": "ShadowKingPSV/warband-vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2395-warband-vita.png",
+  "description": "Native port of Mount & Blade: Warband, based on the Android / NVIDIA SHIELD version 1.071. Single-player campaign (Native), Custom Battle and tutorial, with field battles, sieges, towns, castles and villages and full troop commands. English and Turkish. An on-device installer converts your own APK and OBB files, no PC-side conversion needed.\nAround 30 fps on the world map, in towns and in small battles; larger battles run lower. First install and start take about 5-6 minutes. Tested on a PS Vita 1000 (3.60). Multiplayer and other modules are not supported.",
+  "requirements": "- kubridge.skprx (bythos14, v0.3.1_hotfix or newer)\n- libshacccg.suprx\n- Game Data Files: Android Mount & Blade: Warband 1.071 APK and OBB files, copied to ux0:data/warband/install/",
+  "screenshots": [
+    "screenshots/2395-1.png",
+    "screenshots/2395-2.png",
+    "screenshots/2395-3.png"
+  ],
+  "trophies": false,
+  "ai": false,
+  "ai_assisted": true
+}
