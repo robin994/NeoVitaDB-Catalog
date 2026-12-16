@@ -5966,27 +5966,27 @@
   },
   "psp:2072": {
     "base_total": 0,
-    "release_downloads": 2033,
+    "release_downloads": 2037,
     "tag": "v2.3.2"
   },
   "psp:2073": {
     "base_total": 0,
-    "release_downloads": 2584,
+    "release_downloads": 2598,
     "tag": "v1.21"
   },
   "psp:2074": {
     "base_total": 0,
-    "release_downloads": 5110,
+    "release_downloads": 5113,
     "tag": "v2.4"
   },
   "psp:2075": {
     "base_total": 0,
-    "release_downloads": 6281,
+    "release_downloads": 6288,
     "tag": "v4.12"
   },
   "psp:2076": {
     "base_total": 0,
-    "release_downloads": 60212,
+    "release_downloads": 60225,
     "tag": "v1.1.0"
   },
   "psp:2077": {
@@ -5996,7 +5996,7 @@
   },
   "psp:2078": {
     "base_total": 0,
-    "release_downloads": 6113,
+    "release_downloads": 6114,
     "tag": "ST4"
   },
   "psp:2079": {
@@ -6021,7 +6021,7 @@
   },
   "psp:2082": {
     "base_total": 0,
-    "release_downloads": 12715,
+    "release_downloads": 12718,
     "tag": "wagic-v0.25.5"
   },
   "psp:2083": {
@@ -6046,12 +6046,12 @@
   },
   "psp:2087": {
     "base_total": 0,
-    "release_downloads": 604,
+    "release_downloads": 605,
     "tag": "v1.1"
   },
   "psp:2088": {
     "base_total": 0,
-    "release_downloads": 175192,
+    "release_downloads": 175202,
     "tag": "1.1.8"
   },
   "psp:2089": {
@@ -6086,7 +6086,7 @@
   },
   "psp:2094": {
     "base_total": 0,
-    "release_downloads": 62264,
+    "release_downloads": 62273,
     "tag": "20160527"
   },
   "psp:2095": {
@@ -6096,7 +6096,7 @@
   },
   "psp:2096": {
     "base_total": 0,
-    "release_downloads": 3685,
+    "release_downloads": 3687,
     "tag": "v8.2.0"
   },
   "psp:2097": {
@@ -6296,7 +6296,7 @@
   },
   "psp:2131": {
     "base_total": 0,
-    "release_downloads": 1204,
+    "release_downloads": 1211,
     "tag": "1.0.0"
   },
   "psp:214": {
@@ -6771,7 +6771,7 @@
   },
   "psp:3": {
     "base_total": 0,
-    "release_downloads": 571,
+    "release_downloads": 572,
     "tag": "2.0"
   },
   "psp:30": {
@@ -10656,12 +10656,12 @@
   },
   "vita:1": {
     "base_total": 28500,
-    "release_downloads": 10137,
+    "release_downloads": 10145,
     "tag": "v2.9.1"
   },
   "vita:10": {
     "base_total": 357,
-    "release_downloads": 70,
+    "release_downloads": 73,
     "tag": "v1.2"
   },
   "vita:1013": {
@@ -10676,7 +10676,7 @@
   },
   "vita:1015": {
     "base_total": 0,
-    "release_downloads": 5110,
+    "release_downloads": 5113,
     "tag": "v2.4"
   },
   "vita:1018": {
@@ -10716,12 +10716,12 @@
   },
   "vita:1025": {
     "base_total": 0,
-    "release_downloads": 881,
+    "release_downloads": 882,
     "tag": "latest"
   },
   "vita:1028": {
     "base_total": 0,
-    "release_downloads": 1711,
+    "release_downloads": 1756,
     "tag": "nightly"
   },
   "vita:1030": {
@@ -10741,7 +10741,7 @@
   },
   "vita:1034": {
     "base_total": 0,
-    "release_downloads": 4146,
+    "release_downloads": 4148,
     "tag": "v1.1.0-vita.4"
   },
   "vita:1035": {
@@ -10771,12 +10771,12 @@
   },
   "vita:1040": {
     "base_total": 0,
-    "release_downloads": 580,
+    "release_downloads": 582,
     "tag": "v.1.0"
   },
   "vita:1042": {
     "base_total": 0,
-    "release_downloads": 78,
+    "release_downloads": 79,
     "tag": "v1.1"
   },
   "vita:1044": {
@@ -10821,7 +10821,7 @@
   },
   "vita:1055": {
     "base_total": 0,
-    "release_downloads": 2207,
+    "release_downloads": 2208,
     "tag": "v1.0"
   },
   "vita:1056": {
@@ -10831,12 +10831,12 @@
   },
   "vita:1059": {
     "base_total": 0,
-    "release_downloads": 808,
+    "release_downloads": 810,
     "tag": "v.1.3.1"
   },
   "vita:1060": {
     "base_total": 0,
-    "release_downloads": 1019,
+    "release_downloads": 1021,
     "tag": "v.1.1"
   },
   "vita:1061": {
@@ -10861,7 +10861,7 @@
   },
   "vita:1070": {
     "base_total": 0,
-    "release_downloads": 893,
+    "release_downloads": 894,
     "tag": "v.122"
   },
   "vita:1072": {
@@ -10881,12 +10881,12 @@
   },
   "vita:1079": {
     "base_total": 0,
-    "release_downloads": 8329,
+    "release_downloads": 8331,
     "tag": "1.0"
   },
   "vita:108": {
     "base_total": 2604,
-    "release_downloads": 2036,
+    "release_downloads": 2043,
     "tag": "1.01"
   },
   "vita:1082": {
@@ -10916,7 +10916,7 @@
   },
   "vita:1093": {
     "base_total": 0,
-    "release_downloads": 8685,
+    "release_downloads": 8730,
     "tag": "release"
   },
   "vita:1095": {
@@ -10926,7 +10926,7 @@
   },
   "vita:11": {
     "base_total": 500,
-    "release_downloads": 478,
+    "release_downloads": 481,
     "tag": "v1.4.0"
   },
   "vita:1114": {
@@ -10936,7 +10936,7 @@
   },
   "vita:1121": {
     "base_total": 0,
-    "release_downloads": 664,
+    "release_downloads": 666,
     "tag": "v.1.0-ls"
   },
   "vita:1131": {
@@ -10956,7 +10956,7 @@
   },
   "vita:1148": {
     "base_total": 0,
-    "release_downloads": 766,
+    "release_downloads": 767,
     "tag": "v.1.1"
   },
   "vita:1154": {
@@ -10966,12 +10966,12 @@
   },
   "vita:1156": {
     "base_total": 1939,
-    "release_downloads": 184,
+    "release_downloads": 195,
     "tag": "730ac1b_20261213"
   },
   "vita:1164": {
     "base_total": 0,
-    "release_downloads": 163270,
+    "release_downloads": 163458,
     "tag": "v1.6.0"
   },
   "vita:1166": {
@@ -10981,7 +10981,7 @@
   },
   "vita:1168": {
     "base_total": 8713,
-    "release_downloads": 4215,
+    "release_downloads": 4231,
     "tag": "V1.0"
   },
   "vita:1169": {
@@ -11001,17 +11001,17 @@
   },
   "vita:1172": {
     "base_total": 0,
-    "release_downloads": 1014,
+    "release_downloads": 1016,
     "tag": "v.7.10.0-vita.1"
   },
   "vita:1173": {
     "base_total": 0,
-    "release_downloads": 4239,
+    "release_downloads": 4240,
     "tag": "v1.0"
   },
   "vita:1174": {
     "base_total": 2156,
-    "release_downloads": 483,
+    "release_downloads": 485,
     "tag": "v.1.2"
   },
   "vita:1175": {
@@ -11026,7 +11026,7 @@
   },
   "vita:1177": {
     "base_total": 0,
-    "release_downloads": 8046,
+    "release_downloads": 8049,
     "tag": "v1.02"
   },
   "vita:1178": {
@@ -11086,7 +11086,7 @@
   },
   "vita:12": {
     "base_total": 0,
-    "release_downloads": 7078,
+    "release_downloads": 7080,
     "tag": "vita-1.7"
   },
   "vita:1200": {
@@ -11101,12 +11101,12 @@
   },
   "vita:1202": {
     "base_total": 0,
-    "release_downloads": 54997,
+    "release_downloads": 55011,
     "tag": "V0.82"
   },
   "vita:1204": {
     "base_total": 0,
-    "release_downloads": 2339,
+    "release_downloads": 2342,
     "tag": "beta-2"
   },
   "vita:1208": {
@@ -11126,7 +11126,7 @@
   },
   "vita:1217": {
     "base_total": 0,
-    "release_downloads": 1023,
+    "release_downloads": 1025,
     "tag": "v.1.0"
   },
   "vita:1218": {
@@ -11141,7 +11141,7 @@
   },
   "vita:1220": {
     "base_total": 0,
-    "release_downloads": 8271,
+    "release_downloads": 8281,
     "tag": "0.9.4"
   },
   "vita:1222": {
@@ -11206,7 +11206,7 @@
   },
   "vita:1238": {
     "base_total": 355,
-    "release_downloads": 315,
+    "release_downloads": 316,
     "tag": "v1.6.1"
   },
   "vita:1239": {
@@ -11241,7 +11241,7 @@
   },
   "vita:1258": {
     "base_total": 16513,
-    "release_downloads": 725,
+    "release_downloads": 770,
     "tag": "1.0.1"
   },
   "vita:1259": {
@@ -11251,7 +11251,7 @@
   },
   "vita:1260": {
     "base_total": 6375,
-    "release_downloads": 4654,
+    "release_downloads": 4664,
     "tag": "v0.81"
   },
   "vita:1262": {
@@ -11266,7 +11266,7 @@
   },
   "vita:1269": {
     "base_total": 0,
-    "release_downloads": 2086,
+    "release_downloads": 2089,
     "tag": "vita-1"
   },
   "vita:1270": {
@@ -11281,7 +11281,7 @@
   },
   "vita:1276": {
     "base_total": 0,
-    "release_downloads": 7198,
+    "release_downloads": 7216,
     "tag": "v.1.2"
   },
   "vita:1278": {
@@ -11291,7 +11291,7 @@
   },
   "vita:1279": {
     "base_total": 0,
-    "release_downloads": 3008,
+    "release_downloads": 3009,
     "tag": "3.0.0-SDL3"
   },
   "vita:128": {
@@ -11301,7 +11301,7 @@
   },
   "vita:1281": {
     "base_total": 0,
-    "release_downloads": 2584,
+    "release_downloads": 2598,
     "tag": "v1.21"
   },
   "vita:1286": {
@@ -11336,7 +11336,7 @@
   },
   "vita:1297": {
     "base_total": 0,
-    "release_downloads": 579,
+    "release_downloads": 580,
     "tag": "v.1.1.1"
   },
   "vita:1298": {
@@ -11361,7 +11361,7 @@
   },
   "vita:1303": {
     "base_total": 0,
-    "release_downloads": 175,
+    "release_downloads": 176,
     "tag": "v.1.0"
   },
   "vita:1304": {
@@ -11426,7 +11426,7 @@
   },
   "vita:1320": {
     "base_total": 12762,
-    "release_downloads": 6949,
+    "release_downloads": 6976,
     "tag": "1.3"
   },
   "vita:1322": {
@@ -11436,7 +11436,7 @@
   },
   "vita:1323": {
     "base_total": 0,
-    "release_downloads": 663,
+    "release_downloads": 699,
     "tag": "Inscryption_PSVITA-alpha.1"
   },
   "vita:1329": {
@@ -11446,7 +11446,7 @@
   },
   "vita:1340": {
     "base_total": 2172,
-    "release_downloads": 293,
+    "release_downloads": 295,
     "tag": "v1.01"
   },
   "vita:1341": {
@@ -11461,12 +11461,12 @@
   },
   "vita:1344": {
     "base_total": 0,
-    "release_downloads": 3444,
+    "release_downloads": 3449,
     "tag": "psvita2"
   },
   "vita:1345": {
     "base_total": 0,
-    "release_downloads": 3444,
+    "release_downloads": 3449,
     "tag": "psvita2"
   },
   "vita:1346": {
@@ -11506,7 +11506,7 @@
   },
   "vita:1353": {
     "base_total": 0,
-    "release_downloads": 1531,
+    "release_downloads": 1535,
     "tag": "v1.14.0"
   },
   "vita:1354": {
@@ -11521,17 +11521,17 @@
   },
   "vita:1356": {
     "base_total": 3051,
-    "release_downloads": 2807,
+    "release_downloads": 2818,
     "tag": "v4.2.2"
   },
   "vita:1357": {
     "base_total": 0,
-    "release_downloads": 1019,
+    "release_downloads": 1021,
     "tag": "v1.06"
   },
   "vita:1358": {
     "base_total": 20511,
-    "release_downloads": 28545,
+    "release_downloads": 28631,
     "tag": "v7.2"
   },
   "vita:1359": {
@@ -11586,7 +11586,7 @@
   },
   "vita:1374": {
     "base_total": 0,
-    "release_downloads": 492,
+    "release_downloads": 494,
     "tag": "v1.1.0-vita"
   },
   "vita:1375": {
@@ -11606,17 +11606,17 @@
   },
   "vita:1381": {
     "base_total": 3346,
-    "release_downloads": 2786,
+    "release_downloads": 2790,
     "tag": "v0.5.0"
   },
   "vita:1383": {
     "base_total": 0,
-    "release_downloads": 761,
+    "release_downloads": 762,
     "tag": "v1.0.0"
   },
   "vita:1384": {
     "base_total": 4506,
-    "release_downloads": 2548,
+    "release_downloads": 2552,
     "tag": "v.1.3"
   },
   "vita:1385": {
@@ -11631,17 +11631,17 @@
   },
   "vita:1387": {
     "base_total": 3427,
-    "release_downloads": 2000,
+    "release_downloads": 2005,
     "tag": "v.1.3"
   },
   "vita:1388": {
     "base_total": 0,
-    "release_downloads": 3744,
+    "release_downloads": 3746,
     "tag": "v.1.0"
   },
   "vita:1390": {
     "base_total": 2736,
-    "release_downloads": 972,
+    "release_downloads": 976,
     "tag": "v2.4.1"
   },
   "vita:1392": {
@@ -11651,7 +11651,7 @@
   },
   "vita:1393": {
     "base_total": 0,
-    "release_downloads": 4076,
+    "release_downloads": 4079,
     "tag": "v.1.1"
   },
   "vita:1394": {
@@ -11661,7 +11661,7 @@
   },
   "vita:1395": {
     "base_total": 0,
-    "release_downloads": 675,
+    "release_downloads": 677,
     "tag": "0.1"
   },
   "vita:1396": {
@@ -11671,12 +11671,12 @@
   },
   "vita:1398": {
     "base_total": 0,
-    "release_downloads": 444,
+    "release_downloads": 446,
     "tag": "0.3"
   },
   "vita:1399": {
     "base_total": 0,
-    "release_downloads": 1097,
+    "release_downloads": 1100,
     "tag": "v.0.8"
   },
   "vita:14": {
@@ -11691,7 +11691,7 @@
   },
   "vita:1401": {
     "base_total": 2148,
-    "release_downloads": 3336,
+    "release_downloads": 3340,
     "tag": "v0.6.2"
   },
   "vita:1403": {
@@ -11701,7 +11701,7 @@
   },
   "vita:1404": {
     "base_total": 0,
-    "release_downloads": 529,
+    "release_downloads": 531,
     "tag": "1.0.0"
   },
   "vita:1406": {
@@ -11711,7 +11711,7 @@
   },
   "vita:1411": {
     "base_total": 13399,
-    "release_downloads": 2711,
+    "release_downloads": 2720,
     "tag": "v1.5.0"
   },
   "vita:1413": {
@@ -11721,7 +11721,7 @@
   },
   "vita:1414": {
     "base_total": 0,
-    "release_downloads": 512,
+    "release_downloads": 514,
     "tag": "v1.0"
   },
   "vita:1415": {
@@ -11796,7 +11796,7 @@
   },
   "vita:1433": {
     "base_total": 0,
-    "release_downloads": 1692,
+    "release_downloads": 1696,
     "tag": "v.1.1"
   },
   "vita:1434": {
@@ -11811,22 +11811,22 @@
   },
   "vita:1436": {
     "base_total": 0,
-    "release_downloads": 1178,
+    "release_downloads": 1179,
     "tag": "v1.0"
   },
   "vita:1437": {
     "base_total": 0,
-    "release_downloads": 1204,
+    "release_downloads": 1207,
     "tag": "v1.0"
   },
   "vita:1438": {
     "base_total": 0,
-    "release_downloads": 6245,
+    "release_downloads": 6247,
     "tag": "v0.1.8"
   },
   "vita:1439": {
     "base_total": 4111,
-    "release_downloads": 1488,
+    "release_downloads": 1494,
     "tag": "v0.81"
   },
   "vita:1440": {
@@ -11841,32 +11841,32 @@
   },
   "vita:1444": {
     "base_total": 0,
-    "release_downloads": 534,
+    "release_downloads": 535,
     "tag": "v1.9"
   },
   "vita:1445": {
     "base_total": 0,
-    "release_downloads": 6065,
+    "release_downloads": 6072,
     "tag": "v1.0.7"
   },
   "vita:1446": {
     "base_total": 0,
-    "release_downloads": 6065,
+    "release_downloads": 6072,
     "tag": "v1.0.7"
   },
   "vita:1447": {
     "base_total": 0,
-    "release_downloads": 327,
+    "release_downloads": 328,
     "tag": "1.4"
   },
   "vita:1448": {
     "base_total": 173373,
-    "release_downloads": 54387,
+    "release_downloads": 54645,
     "tag": "2.20"
   },
   "vita:1449": {
     "base_total": 70,
-    "release_downloads": 249,
+    "release_downloads": 250,
     "tag": "1.04"
   },
   "vita:145": {
@@ -11876,7 +11876,7 @@
   },
   "vita:1450": {
     "base_total": 165,
-    "release_downloads": 363,
+    "release_downloads": 364,
     "tag": "1.01"
   },
   "vita:1451": {
@@ -11886,17 +11886,17 @@
   },
   "vita:1452": {
     "base_total": 0,
-    "release_downloads": 494,
+    "release_downloads": 507,
     "tag": "continuous"
   },
   "vita:1453": {
     "base_total": 191560,
-    "release_downloads": 20080,
+    "release_downloads": 20136,
     "tag": "6.24"
   },
   "vita:1454": {
     "base_total": 2245,
-    "release_downloads": 2169,
+    "release_downloads": 2174,
     "tag": "1.18"
   },
   "vita:1455": {
@@ -12041,7 +12041,7 @@
   },
   "vita:1481": {
     "base_total": 0,
-    "release_downloads": 385649,
+    "release_downloads": 385652,
     "tag": "V233.2zEx_eng"
   },
   "vita:1482": {
@@ -12086,7 +12086,7 @@
   },
   "vita:149": {
     "base_total": 0,
-    "release_downloads": 44980,
+    "release_downloads": 44987,
     "tag": "v1.0"
   },
   "vita:1490": {
@@ -12176,7 +12176,7 @@
   },
   "vita:1505": {
     "base_total": 0,
-    "release_downloads": 8329,
+    "release_downloads": 8331,
     "tag": "1.0"
   },
   "vita:1506": {
@@ -12266,7 +12266,7 @@
   },
   "vita:1522": {
     "base_total": 0,
-    "release_downloads": 6139385,
+    "release_downloads": 6141429,
     "tag": "0.10.5"
   },
   "vita:1523": {
@@ -12666,7 +12666,7 @@
   },
   "vita:16": {
     "base_total": 699,
-    "release_downloads": 2373,
+    "release_downloads": 2383,
     "tag": "v1.2"
   },
   "vita:160": {
@@ -14626,7 +14626,7 @@
   },
   "vita:1977": {
     "base_total": 4675,
-    "release_downloads": 234,
+    "release_downloads": 242,
     "tag": "v0.3.6"
   },
   "vita:1978": {
@@ -14651,12 +14651,12 @@
   },
   "vita:1982": {
     "base_total": 0,
-    "release_downloads": 4243,
+    "release_downloads": 4244,
     "tag": "v2.6.5"
   },
   "vita:1983": {
     "base_total": 0,
-    "release_downloads": 104590,
+    "release_downloads": 104613,
     "tag": "v1.2.1"
   },
   "vita:1984": {
@@ -14696,7 +14696,7 @@
   },
   "vita:1991": {
     "base_total": 0,
-    "release_downloads": 297417,
+    "release_downloads": 297493,
     "tag": "v0.57"
   },
   "vita:1992": {
@@ -14721,12 +14721,12 @@
   },
   "vita:20": {
     "base_total": 0,
-    "release_downloads": 169,
+    "release_downloads": 170,
     "tag": "v1.3"
   },
   "vita:200": {
     "base_total": 0,
-    "release_downloads": 3671,
+    "release_downloads": 3673,
     "tag": "0.33hgit-rsn8887"
   },
   "vita:203": {
@@ -14736,12 +14736,12 @@
   },
   "vita:205": {
     "base_total": 0,
-    "release_downloads": 371726,
+    "release_downloads": 371730,
     "tag": "0.92"
   },
   "vita:2081": {
     "base_total": 0,
-    "release_downloads": 682,
+    "release_downloads": 683,
     "tag": "v1.1.34"
   },
   "vita:2082": {
@@ -14751,12 +14751,12 @@
   },
   "vita:209": {
     "base_total": 6633,
-    "release_downloads": 141,
+    "release_downloads": 148,
     "tag": "2.0"
   },
   "vita:21": {
     "base_total": 0,
-    "release_downloads": 434027,
+    "release_downloads": 434041,
     "tag": "v2.02"
   },
   "vita:2131": {
@@ -14771,17 +14771,17 @@
   },
   "vita:2133": {
     "base_total": 9574,
-    "release_downloads": 9317,
+    "release_downloads": 9325,
     "tag": "0.74"
   },
   "vita:2134": {
     "base_total": 1,
-    "release_downloads": 2200,
+    "release_downloads": 2203,
     "tag": "1.4"
   },
   "vita:2135": {
     "base_total": 676,
-    "release_downloads": 235,
+    "release_downloads": 236,
     "tag": "vita-next"
   },
   "vita:2136": {
@@ -14796,7 +14796,7 @@
   },
   "vita:2138": {
     "base_total": 567,
-    "release_downloads": 3878,
+    "release_downloads": 3881,
     "tag": "v2.0"
   },
   "vita:2139": {
@@ -14806,7 +14806,7 @@
   },
   "vita:2140": {
     "base_total": 3017,
-    "release_downloads": 3034,
+    "release_downloads": 3038,
     "tag": "v.1.5"
   },
   "vita:2141": {
@@ -14821,7 +14821,7 @@
   },
   "vita:2143": {
     "base_total": 584,
-    "release_downloads": 174,
+    "release_downloads": 178,
     "tag": "v01.60"
   },
   "vita:2144": {
@@ -14831,7 +14831,7 @@
   },
   "vita:2145": {
     "base_total": 821,
-    "release_downloads": 626,
+    "release_downloads": 627,
     "tag": "v1.4.3"
   },
   "vita:2146": {
@@ -14871,7 +14871,7 @@
   },
   "vita:2153": {
     "base_total": 0,
-    "release_downloads": 609,
+    "release_downloads": 610,
     "tag": "v1.0.0"
   },
   "vita:2154": {
@@ -14891,7 +14891,7 @@
   },
   "vita:2157": {
     "base_total": 0,
-    "release_downloads": 705,
+    "release_downloads": 706,
     "tag": "2.0.1"
   },
   "vita:2158": {
@@ -14906,7 +14906,7 @@
   },
   "vita:2160": {
     "base_total": 0,
-    "release_downloads": 915,
+    "release_downloads": 916,
     "tag": "v0.9"
   },
   "vita:2161": {
@@ -14921,7 +14921,7 @@
   },
   "vita:2163": {
     "base_total": 0,
-    "release_downloads": 865,
+    "release_downloads": 866,
     "tag": "v1.0.0"
   },
   "vita:2164": {
@@ -14931,7 +14931,7 @@
   },
   "vita:2165": {
     "base_total": 0,
-    "release_downloads": 1178,
+    "release_downloads": 1180,
     "tag": "v2.1.6"
   },
   "vita:2166": {
@@ -14941,7 +14941,7 @@
   },
   "vita:2167": {
     "base_total": 417,
-    "release_downloads": 116,
+    "release_downloads": 118,
     "tag": "1.3.2"
   },
   "vita:2168": {
@@ -14956,12 +14956,12 @@
   },
   "vita:2170": {
     "base_total": 0,
-    "release_downloads": 558,
+    "release_downloads": 562,
     "tag": "v0.1"
   },
   "vita:2171": {
     "base_total": 214,
-    "release_downloads": 38,
+    "release_downloads": 40,
     "tag": "1.0.4"
   },
   "vita:2172": {
@@ -14981,27 +14981,27 @@
   },
   "vita:2175": {
     "base_total": 479,
-    "release_downloads": 72,
+    "release_downloads": 73,
     "tag": "v01.50"
   },
   "vita:2176": {
     "base_total": 200,
-    "release_downloads": 45,
+    "release_downloads": 47,
     "tag": "v1.50"
   },
   "vita:2177": {
     "base_total": 0,
-    "release_downloads": 651,
+    "release_downloads": 653,
     "tag": "v2.1"
   },
   "vita:2178": {
     "base_total": 6358,
-    "release_downloads": 4431,
+    "release_downloads": 4445,
     "tag": "beta-1"
   },
   "vita:2179": {
     "base_total": 0,
-    "release_downloads": 1771,
+    "release_downloads": 1772,
     "tag": "v0.0.1"
   },
   "vita:2180": {
@@ -15011,12 +15011,12 @@
   },
   "vita:2181": {
     "base_total": 241,
-    "release_downloads": 1990,
+    "release_downloads": 1991,
     "tag": "v1.2.0"
   },
   "vita:2182": {
     "base_total": 0,
-    "release_downloads": 1204,
+    "release_downloads": 1211,
     "tag": "1.0.0"
   },
   "vita:2183": {
@@ -15041,62 +15041,62 @@
   },
   "vita:2187": {
     "base_total": 4,
-    "release_downloads": 552,
+    "release_downloads": 553,
     "tag": "v1.15.4-vita.2"
   },
   "vita:2188": {
     "base_total": 639,
-    "release_downloads": 2,
+    "release_downloads": 36,
     "tag": "v0.7.5-alpha"
   },
   "vita:2189": {
     "base_total": 196,
-    "release_downloads": 2121,
+    "release_downloads": 2132,
     "tag": "v1.0.2"
   },
   "vita:2190": {
     "base_total": 358,
-    "release_downloads": 265,
+    "release_downloads": 269,
     "tag": "V1.2"
   },
   "vita:2191": {
     "base_total": 264,
-    "release_downloads": 1573,
+    "release_downloads": 1574,
     "tag": "v0.5"
   },
   "vita:2192": {
     "base_total": 2347,
-    "release_downloads": 384,
+    "release_downloads": 392,
     "tag": "v.1.5.1"
   },
   "vita:2193": {
     "base_total": 107,
-    "release_downloads": 1022,
+    "release_downloads": 1024,
     "tag": "v1.3.4"
   },
   "vita:2194": {
     "base_total": 342,
-    "release_downloads": 729,
+    "release_downloads": 735,
     "tag": "v1.2.0"
   },
   "vita:2195": {
     "base_total": 1539,
-    "release_downloads": 296,
+    "release_downloads": 299,
     "tag": "0.4"
   },
   "vita:2196": {
     "base_total": 531,
-    "release_downloads": 112,
+    "release_downloads": 122,
     "tag": "v1.2.2"
   },
   "vita:2197": {
     "base_total": 0,
-    "release_downloads": 1240,
+    "release_downloads": 1243,
     "tag": "v1.3"
   },
   "vita:2198": {
     "base_total": 1974,
-    "release_downloads": 365,
+    "release_downloads": 410,
     "tag": "v0.13.3"
   },
   "vita:2199": {
@@ -15106,27 +15106,27 @@
   },
   "vita:2200": {
     "base_total": 1308,
-    "release_downloads": 463,
+    "release_downloads": 466,
     "tag": "v1.0.0"
   },
   "vita:2201": {
     "base_total": 87,
-    "release_downloads": 127,
+    "release_downloads": 128,
     "tag": "C2-Vita-v.1.1"
   },
   "vita:2202": {
     "base_total": 626,
-    "release_downloads": 483,
+    "release_downloads": 486,
     "tag": "v2.0.4"
   },
   "vita:2203": {
     "base_total": 396,
-    "release_downloads": 209,
+    "release_downloads": 211,
     "tag": "v0.6.2"
   },
   "vita:2204": {
     "base_total": 173,
-    "release_downloads": 101,
+    "release_downloads": 102,
     "tag": "v0.5.0"
   },
   "vita:2205": {
@@ -15136,12 +15136,12 @@
   },
   "vita:2206": {
     "base_total": 0,
-    "release_downloads": 1292,
+    "release_downloads": 1295,
     "tag": "1.1"
   },
   "vita:2207": {
     "base_total": 344,
-    "release_downloads": 1534,
+    "release_downloads": 1536,
     "tag": "v1.2.1"
   },
   "vita:2208": {
@@ -15151,7 +15151,7 @@
   },
   "vita:2209": {
     "base_total": 0,
-    "release_downloads": 379,
+    "release_downloads": 382,
     "tag": "v1.2.0"
   },
   "vita:2210": {
@@ -15171,7 +15171,7 @@
   },
   "vita:2213": {
     "base_total": 234,
-    "release_downloads": 1594,
+    "release_downloads": 1596,
     "tag": "v.1.1"
   },
   "vita:2214": {
@@ -15196,17 +15196,17 @@
   },
   "vita:2218": {
     "base_total": 50,
-    "release_downloads": 219,
+    "release_downloads": 220,
     "tag": "v0.2.0"
   },
   "vita:2219": {
     "base_total": 0,
-    "release_downloads": 253,
+    "release_downloads": 254,
     "tag": "v1.0.1"
   },
   "vita:2220": {
     "base_total": 1222,
-    "release_downloads": 169,
+    "release_downloads": 188,
     "tag": "beta3"
   },
   "vita:2221": {
@@ -15216,12 +15216,12 @@
   },
   "vita:2222": {
     "base_total": 0,
-    "release_downloads": 6872,
+    "release_downloads": 6891,
     "tag": "v0.9.3"
   },
   "vita:2223": {
     "base_total": 1290,
-    "release_downloads": 557,
+    "release_downloads": 559,
     "tag": "v0.40.06"
   },
   "vita:2224": {
@@ -15231,7 +15231,7 @@
   },
   "vita:2225": {
     "base_total": 0,
-    "release_downloads": 378,
+    "release_downloads": 379,
     "tag": "v0.9.2"
   },
   "vita:2226": {
@@ -15246,7 +15246,7 @@
   },
   "vita:2228": {
     "base_total": 0,
-    "release_downloads": 72,
+    "release_downloads": 73,
     "tag": "1.0"
   },
   "vita:2229": {
@@ -15256,7 +15256,7 @@
   },
   "vita:2230": {
     "base_total": 0,
-    "release_downloads": 243,
+    "release_downloads": 246,
     "tag": "v1.0"
   },
   "vita:2231": {
@@ -15291,7 +15291,7 @@
   },
   "vita:2237": {
     "base_total": 0,
-    "release_downloads": 737,
+    "release_downloads": 739,
     "tag": "v1.0"
   },
   "vita:2238": {
@@ -15331,27 +15331,27 @@
   },
   "vita:2245": {
     "base_total": 0,
-    "release_downloads": 452,
+    "release_downloads": 454,
     "tag": "1.1"
   },
   "vita:2246": {
     "base_total": 0,
-    "release_downloads": 10562,
+    "release_downloads": 10596,
     "tag": "v0.0.8.8.3"
   },
   "vita:2247": {
     "base_total": 0,
-    "release_downloads": 874,
+    "release_downloads": 879,
     "tag": "v0.2.3"
   },
   "vita:2248": {
     "base_total": 0,
-    "release_downloads": 964,
+    "release_downloads": 969,
     "tag": "v0.2.3"
   },
   "vita:2249": {
     "base_total": 547,
-    "release_downloads": 182,
+    "release_downloads": 189,
     "tag": "v1.2.6"
   },
   "vita:2250": {
@@ -15371,7 +15371,7 @@
   },
   "vita:2253": {
     "base_total": 0,
-    "release_downloads": 313,
+    "release_downloads": 314,
     "tag": "v0.1.0-test"
   },
   "vita:2254": {
@@ -15396,7 +15396,7 @@
   },
   "vita:2258": {
     "base_total": 0,
-    "release_downloads": 2027,
+    "release_downloads": 2032,
     "tag": "v1.0.1"
   },
   "vita:2259": {
@@ -15406,7 +15406,7 @@
   },
   "vita:2260": {
     "base_total": 3364,
-    "release_downloads": 5948,
+    "release_downloads": 5975,
     "tag": "v1.1.3"
   },
   "vita:2261": {
@@ -15416,7 +15416,7 @@
   },
   "vita:2262": {
     "base_total": 0,
-    "release_downloads": 596,
+    "release_downloads": 599,
     "tag": "v1.5.0"
   },
   "vita:2263": {
@@ -15446,7 +15446,7 @@
   },
   "vita:2268": {
     "base_total": 1106,
-    "release_downloads": 465,
+    "release_downloads": 468,
     "tag": "v1.11.0"
   },
   "vita:2269": {
@@ -15456,17 +15456,17 @@
   },
   "vita:2270": {
     "base_total": 141,
-    "release_downloads": 224,
+    "release_downloads": 225,
     "tag": "v002"
   },
   "vita:2271": {
     "base_total": 2812,
-    "release_downloads": 1859,
+    "release_downloads": 1868,
     "tag": "v1.3"
   },
   "vita:2272": {
     "base_total": 0,
-    "release_downloads": 836,
+    "release_downloads": 847,
     "tag": "v1.0"
   },
   "vita:2273": {
@@ -15486,12 +15486,12 @@
   },
   "vita:2276": {
     "base_total": 0,
-    "release_downloads": 1315,
+    "release_downloads": 1319,
     "tag": "v1.0.3"
   },
   "vita:2277": {
     "base_total": 0,
-    "release_downloads": 836,
+    "release_downloads": 847,
     "tag": "v1.0"
   },
   "vita:2278": {
@@ -15511,7 +15511,7 @@
   },
   "vita:2281": {
     "base_total": 233,
-    "release_downloads": 76,
+    "release_downloads": 78,
     "tag": "v1.07"
   },
   "vita:2282": {
@@ -15536,12 +15536,12 @@
   },
   "vita:2286": {
     "base_total": 0,
-    "release_downloads": 348,
+    "release_downloads": 349,
     "tag": "v1.0.0"
   },
   "vita:2287": {
     "base_total": 2187,
-    "release_downloads": 338,
+    "release_downloads": 355,
     "tag": "v2.1"
   },
   "vita:2288": {
@@ -15571,7 +15571,7 @@
   },
   "vita:2293": {
     "base_total": 0,
-    "release_downloads": 169,
+    "release_downloads": 171,
     "tag": "v1.0"
   },
   "vita:2294": {
@@ -15586,7 +15586,7 @@
   },
   "vita:2296": {
     "base_total": 0,
-    "release_downloads": 246,
+    "release_downloads": 248,
     "tag": "v1.4"
   },
   "vita:2297": {
@@ -15596,12 +15596,12 @@
   },
   "vita:2298": {
     "base_total": 0,
-    "release_downloads": 5779,
+    "release_downloads": 5785,
     "tag": "1.4.2"
   },
   "vita:2299": {
     "base_total": 941,
-    "release_downloads": 302,
+    "release_downloads": 308,
     "tag": "2.5"
   },
   "vita:2300": {
@@ -15611,7 +15611,7 @@
   },
   "vita:2301": {
     "base_total": 1337,
-    "release_downloads": 248,
+    "release_downloads": 250,
     "tag": "1.4.0"
   },
   "vita:2302": {
@@ -15626,27 +15626,27 @@
   },
   "vita:2304": {
     "base_total": 0,
-    "release_downloads": 1208,
+    "release_downloads": 1209,
     "tag": "v1.3.0"
   },
   "vita:2305": {
     "base_total": 371,
-    "release_downloads": 74,
+    "release_downloads": 75,
     "tag": "v1.4.15"
   },
   "vita:2306": {
     "base_total": 0,
-    "release_downloads": 1311,
+    "release_downloads": 1315,
     "tag": "v0.7"
   },
   "vita:2307": {
     "base_total": 0,
-    "release_downloads": 874,
+    "release_downloads": 877,
     "tag": "v0.0.4"
   },
   "vita:2308": {
     "base_total": 0,
-    "release_downloads": 654,
+    "release_downloads": 655,
     "tag": "v1.0"
   },
   "vita:2309": {
@@ -15676,7 +15676,7 @@
   },
   "vita:2314": {
     "base_total": 0,
-    "release_downloads": 448,
+    "release_downloads": 449,
     "tag": "ready-to-play"
   },
   "vita:2315": {
@@ -15686,7 +15686,7 @@
   },
   "vita:2316": {
     "base_total": 172,
-    "release_downloads": 366,
+    "release_downloads": 368,
     "tag": "v0.5.2"
   },
   "vita:2317": {
@@ -15696,17 +15696,17 @@
   },
   "vita:2318": {
     "base_total": 83,
-    "release_downloads": 407,
+    "release_downloads": 408,
     "tag": "v0.6.0"
   },
   "vita:2319": {
     "base_total": 0,
-    "release_downloads": 74,
+    "release_downloads": 77,
     "tag": "v1.31"
   },
   "vita:2320": {
     "base_total": 1243,
-    "release_downloads": 477,
+    "release_downloads": 481,
     "tag": "Nightly"
   },
   "vita:2321": {
@@ -15716,17 +15716,17 @@
   },
   "vita:2322": {
     "base_total": 382,
-    "release_downloads": 657,
+    "release_downloads": 659,
     "tag": "v2.1"
   },
   "vita:2323": {
     "base_total": 422,
-    "release_downloads": 484,
+    "release_downloads": 486,
     "tag": "v1.4.0"
   },
   "vita:2324": {
     "base_total": 0,
-    "release_downloads": 190,
+    "release_downloads": 191,
     "tag": "vita-v1.5"
   },
   "vita:2325": {
@@ -15741,7 +15741,7 @@
   },
   "vita:2327": {
     "base_total": 0,
-    "release_downloads": 12620,
+    "release_downloads": 12658,
     "tag": "v2.0.4"
   },
   "vita:2328": {
@@ -15761,7 +15761,7 @@
   },
   "vita:2331": {
     "base_total": 0,
-    "release_downloads": 853,
+    "release_downloads": 857,
     "tag": "v0.12"
   },
   "vita:2332": {
@@ -15791,7 +15791,7 @@
   },
   "vita:2337": {
     "base_total": 0,
-    "release_downloads": 840,
+    "release_downloads": 841,
     "tag": "1.01"
   },
   "vita:2338": {
@@ -15811,7 +15811,7 @@
   },
   "vita:2341": {
     "base_total": 0,
-    "release_downloads": 123171,
+    "release_downloads": 123717,
     "tag": "v0.8.16"
   },
   "vita:2342": {
@@ -15831,7 +15831,7 @@
   },
   "vita:2345": {
     "base_total": 140,
-    "release_downloads": 18,
+    "release_downloads": 20,
     "tag": "v1.5.6"
   },
   "vita:2346": {
@@ -15851,7 +15851,7 @@
   },
   "vita:2349": {
     "base_total": 0,
-    "release_downloads": 71,
+    "release_downloads": 72,
     "tag": "v1.1.0"
   },
   "vita:2350": {
@@ -15866,12 +15866,12 @@
   },
   "vita:2352": {
     "base_total": 0,
-    "release_downloads": 170,
+    "release_downloads": 172,
     "tag": "v1.4"
   },
   "vita:2353": {
     "base_total": 0,
-    "release_downloads": 1095,
+    "release_downloads": 1097,
     "tag": "v1.1-rc29"
   },
   "vita:2354": {
@@ -15886,7 +15886,7 @@
   },
   "vita:2356": {
     "base_total": 0,
-    "release_downloads": 161,
+    "release_downloads": 162,
     "tag": "v1.1"
   },
   "vita:2357": {
@@ -15921,12 +15921,12 @@
   },
   "vita:2363": {
     "base_total": 1902,
-    "release_downloads": 1808,
+    "release_downloads": 1811,
     "tag": "v1.9.2"
   },
   "vita:2364": {
     "base_total": 0,
-    "release_downloads": 184,
+    "release_downloads": 186,
     "tag": "v1.1"
   },
   "vita:2365": {
@@ -15991,12 +15991,12 @@
   },
   "vita:2377": {
     "base_total": 0,
-    "release_downloads": 629,
+    "release_downloads": 633,
     "tag": "v1.0.1"
   },
   "vita:2378": {
     "base_total": 703,
-    "release_downloads": 675,
+    "release_downloads": 678,
     "tag": "v0.2.0-alpha"
   },
   "vita:2379": {
@@ -16011,7 +16011,7 @@
   },
   "vita:2380": {
     "base_total": 0,
-    "release_downloads": 118,
+    "release_downloads": 119,
     "tag": "v0.1"
   },
   "vita:2381": {
@@ -16041,17 +16041,17 @@
   },
   "vita:2386": {
     "base_total": 2114,
-    "release_downloads": 230,
+    "release_downloads": 251,
     "tag": "v1.6.6"
   },
   "vita:2387": {
     "base_total": 1319,
-    "release_downloads": 302,
+    "release_downloads": 324,
     "tag": "v1.3.3"
   },
   "vita:2388": {
     "base_total": 69,
-    "release_downloads": 78,
+    "release_downloads": 79,
     "tag": "v1.1"
   },
   "vita:2389": {
@@ -16071,17 +16071,22 @@
   },
   "vita:2392": {
     "base_total": 0,
-    "release_downloads": 25,
+    "release_downloads": 26,
     "tag": "v1.02"
   },
   "vita:2393": {
     "base_total": 0,
-    "release_downloads": 22,
+    "release_downloads": 23,
     "tag": "v1.05"
   },
   "vita:2394": {
     "base_total": 0,
-    "release_downloads": 4,
+    "release_downloads": 17,
+    "tag": "v1.0"
+  },
+  "vita:2395": {
+    "base_total": 0,
+    "release_downloads": 2,
     "tag": "v1.0"
   },
   "vita:249": {
@@ -16091,7 +16096,7 @@
   },
   "vita:25": {
     "base_total": 0,
-    "release_downloads": 12855,
+    "release_downloads": 12858,
     "tag": "0.7.4"
   },
   "vita:252": {
@@ -16101,12 +16106,12 @@
   },
   "vita:26": {
     "base_total": 0,
-    "release_downloads": 12855,
+    "release_downloads": 12858,
     "tag": "0.7.4"
   },
   "vita:266": {
     "base_total": 0,
-    "release_downloads": 9695,
+    "release_downloads": 9696,
     "tag": "1.5fix1"
   },
   "vita:27": {
@@ -16116,17 +16121,17 @@
   },
   "vita:288": {
     "base_total": 0,
-    "release_downloads": 414642,
+    "release_downloads": 414645,
     "tag": "v1.1"
   },
   "vita:294": {
     "base_total": 0,
-    "release_downloads": 32369,
+    "release_downloads": 32370,
     "tag": "2.1"
   },
   "vita:299": {
     "base_total": 0,
-    "release_downloads": 5946,
+    "release_downloads": 5948,
     "tag": "0.3-vita"
   },
   "vita:3": {
@@ -16146,7 +16151,7 @@
   },
   "vita:327": {
     "base_total": 0,
-    "release_downloads": 9575,
+    "release_downloads": 9577,
     "tag": "1.0"
   },
   "vita:332": {
@@ -16156,12 +16161,12 @@
   },
   "vita:340": {
     "base_total": 0,
-    "release_downloads": 3128,
+    "release_downloads": 3129,
     "tag": "v1.20"
   },
   "vita:341": {
     "base_total": 0,
-    "release_downloads": 95652,
+    "release_downloads": 95658,
     "tag": "v0.05"
   },
   "vita:344": {
@@ -16176,12 +16181,12 @@
   },
   "vita:354": {
     "base_total": 17584,
-    "release_downloads": 8248,
+    "release_downloads": 8297,
     "tag": "1.1.18"
   },
   "vita:36": {
     "base_total": 0,
-    "release_downloads": 43858,
+    "release_downloads": 43859,
     "tag": "v1.15"
   },
   "vita:361": {
@@ -16191,7 +16196,7 @@
   },
   "vita:363": {
     "base_total": 0,
-    "release_downloads": 2077,
+    "release_downloads": 2078,
     "tag": "0010"
   },
   "vita:365": {
@@ -16206,7 +16211,7 @@
   },
   "vita:369": {
     "base_total": 0,
-    "release_downloads": 3114,
+    "release_downloads": 3116,
     "tag": "1.16"
   },
   "vita:370": {
@@ -16216,7 +16221,7 @@
   },
   "vita:372": {
     "base_total": 0,
-    "release_downloads": 7883,
+    "release_downloads": 7884,
     "tag": "v1.2.6"
   },
   "vita:378": {
@@ -16236,12 +16241,12 @@
   },
   "vita:386": {
     "base_total": 0,
-    "release_downloads": 5342,
+    "release_downloads": 5346,
     "tag": "1.15"
   },
   "vita:387": {
     "base_total": 0,
-    "release_downloads": 5342,
+    "release_downloads": 5346,
     "tag": "1.15"
   },
   "vita:392": {
@@ -16276,17 +16281,17 @@
   },
   "vita:400": {
     "base_total": 0,
-    "release_downloads": 293377,
+    "release_downloads": 293399,
     "tag": "v3.0"
   },
   "vita:401": {
     "base_total": 0,
-    "release_downloads": 242858,
+    "release_downloads": 242863,
     "tag": "v1.1"
   },
   "vita:404": {
     "base_total": 0,
-    "release_downloads": 89750,
+    "release_downloads": 89772,
     "tag": "v3.2.1"
   },
   "vita:410": {
@@ -16311,12 +16316,12 @@
   },
   "vita:427": {
     "base_total": 0,
-    "release_downloads": 42975,
+    "release_downloads": 43011,
     "tag": "v1.8.0"
   },
   "vita:431": {
     "base_total": 0,
-    "release_downloads": 3187,
+    "release_downloads": 3188,
     "tag": "v1.08"
   },
   "vita:434": {
@@ -16326,7 +16331,7 @@
   },
   "vita:435": {
     "base_total": 0,
-    "release_downloads": 6339,
+    "release_downloads": 6340,
     "tag": "v5.0"
   },
   "vita:437": {
@@ -16346,17 +16351,17 @@
   },
   "vita:447": {
     "base_total": 0,
-    "release_downloads": 10660,
+    "release_downloads": 10661,
     "tag": "v2.10"
   },
   "vita:462": {
     "base_total": 0,
-    "release_downloads": 1780,
+    "release_downloads": 1781,
     "tag": "2.1"
   },
   "vita:47": {
     "base_total": 0,
-    "release_downloads": 516345,
+    "release_downloads": 516384,
     "tag": "v7"
   },
   "vita:475": {
@@ -16366,7 +16371,7 @@
   },
   "vita:479": {
     "base_total": 0,
-    "release_downloads": 102937,
+    "release_downloads": 102950,
     "tag": "v3.0.1"
   },
   "vita:48": {
@@ -16376,7 +16381,7 @@
   },
   "vita:485": {
     "base_total": 0,
-    "release_downloads": 105682,
+    "release_downloads": 105688,
     "tag": "v4.0"
   },
   "vita:5": {
@@ -16386,22 +16391,22 @@
   },
   "vita:500": {
     "base_total": 0,
-    "release_downloads": 9016,
+    "release_downloads": 9017,
     "tag": "v2.1"
   },
   "vita:504": {
     "base_total": 0,
-    "release_downloads": 13955,
+    "release_downloads": 13958,
     "tag": "vita-account-manager-0.91"
   },
   "vita:508": {
     "base_total": 0,
-    "release_downloads": 3455,
+    "release_downloads": 3456,
     "tag": "v1.21"
   },
   "vita:512": {
     "base_total": 0,
-    "release_downloads": 5642,
+    "release_downloads": 5644,
     "tag": "0.2.9d"
   },
   "vita:513": {
@@ -16421,7 +16426,7 @@
   },
   "vita:534": {
     "base_total": 0,
-    "release_downloads": 9699,
+    "release_downloads": 9703,
     "tag": "0.911"
   },
   "vita:541": {
@@ -16441,7 +16446,7 @@
   },
   "vita:546": {
     "base_total": 20511,
-    "release_downloads": 28545,
+    "release_downloads": 28631,
     "tag": "v7.2"
   },
   "vita:550": {
@@ -16451,17 +16456,17 @@
   },
   "vita:552": {
     "base_total": 0,
-    "release_downloads": 2492,
+    "release_downloads": 2499,
     "tag": "v7.2.2"
   },
   "vita:553": {
     "base_total": 0,
-    "release_downloads": 327,
+    "release_downloads": 382,
     "tag": "Nightly"
   },
   "vita:558": {
     "base_total": 0,
-    "release_downloads": 37373,
+    "release_downloads": 37374,
     "tag": "v2.1.0"
   },
   "vita:560": {
@@ -16471,7 +16476,7 @@
   },
   "vita:561": {
     "base_total": 0,
-    "release_downloads": 13323,
+    "release_downloads": 13326,
     "tag": "v1.2.0"
   },
   "vita:565": {
@@ -16486,12 +16491,12 @@
   },
   "vita:567": {
     "base_total": 0,
-    "release_downloads": 138869,
+    "release_downloads": 138875,
     "tag": "1.3"
   },
   "vita:572": {
     "base_total": 0,
-    "release_downloads": 5312,
+    "release_downloads": 5314,
     "tag": "v0.8.8-vita.7"
   },
   "vita:574": {
@@ -16536,7 +16541,7 @@
   },
   "vita:600": {
     "base_total": 0,
-    "release_downloads": 238456,
+    "release_downloads": 238669,
     "tag": "1.5.5"
   },
   "vita:601": {
@@ -16551,7 +16556,7 @@
   },
   "vita:605": {
     "base_total": 0,
-    "release_downloads": 13818,
+    "release_downloads": 13821,
     "tag": "v.1.1"
   },
   "vita:607": {
@@ -16576,7 +16581,7 @@
   },
   "vita:612": {
     "base_total": 0,
-    "release_downloads": 29810,
+    "release_downloads": 29822,
     "tag": "r4"
   },
   "vita:617": {
@@ -16586,7 +16591,7 @@
   },
   "vita:618": {
     "base_total": 0,
-    "release_downloads": 243364,
+    "release_downloads": 243398,
     "tag": "v2.1"
   },
   "vita:619": {
@@ -16596,12 +16601,12 @@
   },
   "vita:621": {
     "base_total": 0,
-    "release_downloads": 1739,
+    "release_downloads": 1740,
     "tag": "v1.0"
   },
   "vita:625": {
     "base_total": 0,
-    "release_downloads": 11537,
+    "release_downloads": 11541,
     "tag": "v1.2"
   },
   "vita:630": {
@@ -16611,7 +16616,7 @@
   },
   "vita:633": {
     "base_total": 0,
-    "release_downloads": 1747,
+    "release_downloads": 1748,
     "tag": "1.4"
   },
   "vita:635": {
@@ -16686,12 +16691,12 @@
   },
   "vita:658": {
     "base_total": 0,
-    "release_downloads": 1014,
+    "release_downloads": 1016,
     "tag": "v.7.10.0-vita.1"
   },
   "vita:663": {
     "base_total": 0,
-    "release_downloads": 4723,
+    "release_downloads": 4726,
     "tag": "v1.4"
   },
   "vita:664": {
@@ -16701,7 +16706,7 @@
   },
   "vita:670": {
     "base_total": 0,
-    "release_downloads": 56791,
+    "release_downloads": 56804,
     "tag": "v1.2.3"
   },
   "vita:671": {
@@ -16716,7 +16721,7 @@
   },
   "vita:676": {
     "base_total": 0,
-    "release_downloads": 124129,
+    "release_downloads": 124150,
     "tag": "v1.0"
   },
   "vita:680": {
@@ -16746,7 +16751,7 @@
   },
   "vita:717": {
     "base_total": 0,
-    "release_downloads": 2513,
+    "release_downloads": 2515,
     "tag": "v3.3.2-vita.3"
   },
   "vita:719": {
@@ -16766,7 +16771,7 @@
   },
   "vita:725": {
     "base_total": 362,
-    "release_downloads": 229,
+    "release_downloads": 230,
     "tag": "v1.2.5"
   },
   "vita:726": {
@@ -16776,17 +16781,17 @@
   },
   "vita:727": {
     "base_total": 11228,
-    "release_downloads": 1142,
+    "release_downloads": 1169,
     "tag": "v1.7.4.3"
   },
   "vita:728": {
     "base_total": 0,
-    "release_downloads": 13942,
+    "release_downloads": 13943,
     "tag": "v1.2"
   },
   "vita:730": {
     "base_total": 0,
-    "release_downloads": 6983,
+    "release_downloads": 6984,
     "tag": "Release_1.1.1_VitaBuild_2"
   },
   "vita:731": {
@@ -16796,7 +16801,7 @@
   },
   "vita:732": {
     "base_total": 0,
-    "release_downloads": 1234,
+    "release_downloads": 1236,
     "tag": "0.97.02-vita.1"
   },
   "vita:733": {
@@ -16806,7 +16811,7 @@
   },
   "vita:734": {
     "base_total": 0,
-    "release_downloads": 15907,
+    "release_downloads": 15915,
     "tag": "V1.45"
   },
   "vita:735": {
@@ -16816,7 +16821,7 @@
   },
   "vita:736": {
     "base_total": 0,
-    "release_downloads": 5924,
+    "release_downloads": 5927,
     "tag": "v1.5"
   },
   "vita:737": {
@@ -16831,7 +16836,7 @@
   },
   "vita:740": {
     "base_total": 0,
-    "release_downloads": 11912,
+    "release_downloads": 11917,
     "tag": "v2"
   },
   "vita:742": {
@@ -16846,12 +16851,12 @@
   },
   "vita:745": {
     "base_total": 10731,
-    "release_downloads": 381,
+    "release_downloads": 401,
     "tag": "v8.6.0"
   },
   "vita:746": {
     "base_total": 0,
-    "release_downloads": 25106,
+    "release_downloads": 25122,
     "tag": "v4.0.0"
   },
   "vita:747": {
@@ -16861,7 +16866,7 @@
   },
   "vita:748": {
     "base_total": 0,
-    "release_downloads": 2295,
+    "release_downloads": 2296,
     "tag": "1.2.7"
   },
   "vita:749": {
@@ -16906,7 +16911,7 @@
   },
   "vita:76": {
     "base_total": 14395,
-    "release_downloads": 2430,
+    "release_downloads": 2451,
     "tag": "1.0.0"
   },
   "vita:760": {
@@ -16981,7 +16986,7 @@
   },
   "vita:789": {
     "base_total": 0,
-    "release_downloads": 968,
+    "release_downloads": 970,
     "tag": "rev1"
   },
   "vita:791": {
@@ -16991,7 +16996,7 @@
   },
   "vita:792": {
     "base_total": 0,
-    "release_downloads": 571,
+    "release_downloads": 572,
     "tag": "2.0"
   },
   "vita:795": {
@@ -17006,7 +17011,7 @@
   },
   "vita:799": {
     "base_total": 20511,
-    "release_downloads": 28545,
+    "release_downloads": 28631,
     "tag": "v7.2"
   },
   "vita:8": {
@@ -17021,7 +17026,7 @@
   },
   "vita:800": {
     "base_total": 20511,
-    "release_downloads": 28545,
+    "release_downloads": 28631,
     "tag": "v7.2"
   },
   "vita:802": {
@@ -17046,7 +17051,7 @@
   },
   "vita:810": {
     "base_total": 0,
-    "release_downloads": 2897,
+    "release_downloads": 2898,
     "tag": "v.1.1"
   },
   "vita:811": {
@@ -17066,12 +17071,12 @@
   },
   "vita:814": {
     "base_total": 0,
-    "release_downloads": 3528,
+    "release_downloads": 3530,
     "tag": "1.20"
   },
   "vita:815": {
     "base_total": 0,
-    "release_downloads": 1081,
+    "release_downloads": 1082,
     "tag": "Nightly"
   },
   "vita:817": {
@@ -17086,7 +17091,7 @@
   },
   "vita:820": {
     "base_total": 20511,
-    "release_downloads": 28545,
+    "release_downloads": 28631,
     "tag": "v7.2"
   },
   "vita:822": {
@@ -17121,22 +17126,22 @@
   },
   "vita:828": {
     "base_total": 0,
-    "release_downloads": 1880,
+    "release_downloads": 1881,
     "tag": "v1.4"
   },
   "vita:829": {
     "base_total": 0,
-    "release_downloads": 1006,
+    "release_downloads": 1008,
     "tag": "v1.9.vita.2"
   },
   "vita:830": {
     "base_total": 0,
-    "release_downloads": 1183,
+    "release_downloads": 1184,
     "tag": "1.00"
   },
   "vita:831": {
     "base_total": 6780,
-    "release_downloads": 4095,
+    "release_downloads": 4103,
     "tag": "v2.4.0"
   },
   "vita:832": {
@@ -17146,7 +17151,7 @@
   },
   "vita:835": {
     "base_total": 0,
-    "release_downloads": 1744,
+    "release_downloads": 1745,
     "tag": "v.0.9.1"
   },
   "vita:840": {
@@ -17161,7 +17166,7 @@
   },
   "vita:842": {
     "base_total": 0,
-    "release_downloads": 4633,
+    "release_downloads": 4637,
     "tag": "v1.3.0-vita.8"
   },
   "vita:843": {
@@ -17171,32 +17176,32 @@
   },
   "vita:845": {
     "base_total": 0,
-    "release_downloads": 3140,
+    "release_downloads": 3144,
     "tag": "v.1.2"
   },
   "vita:846": {
     "base_total": 0,
-    "release_downloads": 3060,
+    "release_downloads": 3062,
     "tag": "v.1.0"
   },
   "vita:847": {
     "base_total": 0,
-    "release_downloads": 342,
+    "release_downloads": 343,
     "tag": "v.1.0"
   },
   "vita:848": {
     "base_total": 0,
-    "release_downloads": 92516,
+    "release_downloads": 92527,
     "tag": "v1.3"
   },
   "vita:850": {
     "base_total": 0,
-    "release_downloads": 6113,
+    "release_downloads": 6114,
     "tag": "ST4"
   },
   "vita:858": {
     "base_total": 0,
-    "release_downloads": 20704,
+    "release_downloads": 20710,
     "tag": "1.1"
   },
   "vita:860": {
@@ -17216,12 +17221,12 @@
   },
   "vita:865": {
     "base_total": 0,
-    "release_downloads": 10161,
+    "release_downloads": 10163,
     "tag": "1.1.0"
   },
   "vita:866": {
     "base_total": 0,
-    "release_downloads": 10161,
+    "release_downloads": 10163,
     "tag": "1.1.0"
   },
   "vita:867": {
@@ -17231,22 +17236,22 @@
   },
   "vita:868": {
     "base_total": 0,
-    "release_downloads": 3809,
+    "release_downloads": 3811,
     "tag": "0.2"
   },
   "vita:869": {
     "base_total": 0,
-    "release_downloads": 8822,
+    "release_downloads": 8825,
     "tag": "v1.01-PSTV"
   },
   "vita:870": {
     "base_total": 0,
-    "release_downloads": 8822,
+    "release_downloads": 8825,
     "tag": "v1.01-PSTV"
   },
   "vita:871": {
     "base_total": 0,
-    "release_downloads": 10889,
+    "release_downloads": 10891,
     "tag": "3.5-rc5-vita1"
   },
   "vita:875": {
@@ -17261,7 +17266,7 @@
   },
   "vita:877": {
     "base_total": 27154,
-    "release_downloads": 4011,
+    "release_downloads": 4045,
     "tag": "v.2.9"
   },
   "vita:878": {
@@ -17271,7 +17276,7 @@
   },
   "vita:881": {
     "base_total": 0,
-    "release_downloads": 2781,
+    "release_downloads": 2785,
     "tag": "v.1.0.1"
   },
   "vita:9": {
@@ -17281,7 +17286,7 @@
   },
   "vita:928": {
     "base_total": 0,
-    "release_downloads": 1448,
+    "release_downloads": 1451,
     "tag": "v1.2.3"
   },
   "vita:985": {
@@ -17311,12 +17316,12 @@
   },
   "vita:997": {
     "base_total": 0,
-    "release_downloads": 144757,
+    "release_downloads": 144778,
     "tag": "v.1.2"
   },
   "vita:999": {
     "base_total": 0,
-    "release_downloads": 12406,
+    "release_downloads": 12413,
     "tag": "v1.3"
   }
 }
