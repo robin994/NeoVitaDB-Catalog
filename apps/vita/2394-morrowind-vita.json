@@ -1,0 +1,22 @@
+{
+  "id": 2394,
+  "name": "The Elder Scrolls III: Morrowind - Vita",
+  "author": "Proper Ports",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "PPMW00001",
+  "repo": "proper-ports/morrowind-vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2394-morrowind-vita.png",
+  "description": "Morrowind on the Vita through OpenMW and vitaGL, built on TheLostPantheon's OpenMW Vita port with a lot of extra engine, rendering and memory work. One VPK that installs as its own app: Morrowind Optimization Patch, Project Atlas, prebuilt shaders and distant Vivec and Red Mountain stand-ins are built in. Saves swap with OpenMW on PC. About 20 fps in towns and up to 30 in the open world; plays a large mod list, Tamriel Rebuilt included.\nExpect bugs: tested by one person on one Vita. Loading can take a minute or more with mods, so give it time before assuming it froze.",
+  "requirements": "- libshacccg.suprx (ShaRKF00D)\n- Game Data Files: PC Morrowind Game of the Year edition, copied to ux0:data/openmw/Data Files/",
+  "screenshots": [
+    "screenshots/2394-1.png",
+    "screenshots/2394-2.png",
+    "screenshots/2394-3.png"
+  ],
+  "trophies": false,
+  "ai": false,
+  "ai_assisted": true
+}
