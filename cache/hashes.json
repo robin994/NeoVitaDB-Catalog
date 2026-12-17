@@ -262,6 +262,11 @@
     "hash": "383c1cb75c6b04819acbf617f8f0e63e",
     "hash2": ""
   },
+  "Buyukcaglar/NFS3@896050646@2026-12-17T13:48:44Z": {
+    "folder": "",
+    "hash": "45e27d66e76447b49b46f73561fb39d8",
+    "hash2": ""
+  },
   "Buyukcaglar/NFSSE@801012754@2026-11-27T15:29:43Z": {
     "folder": "",
     "hash": "163e35026a686f48197cef68c160ec09",
@@ -16528,6 +16533,11 @@
     "hash": "fe36006a1327d46ef8dcb72d2d3fe417",
     "hash2": ""
   },
+  "isledecomp/isle-portable@896798455@2026-12-17T16:49:20Z": {
+    "folder": "",
+    "hash": "554605499f765a799f0ee80207caba33",
+    "hash2": ""
+  },
   "iwannagooutside/thug-vita-port@616810372@2026-10-06T22:20:01Z": {
     "folder": "",
     "hash": "a08446aa9379aa39b5987888a03203c3",
@@ -16912,6 +16922,26 @@
   "malone46/VanishVita@182766131@2024-07-30T14:07:33Z": {
     "hash": "b057e4944d90b0d54007ca1d9c96e6d1",
     "hash2": "e0985f5583d86b6b558e21233fff7dbc"
+  },
+  "marcellomassardo-collab/openlara-vita@896846884@2026-12-17T17:00:51Z": {
+    "folder": "",
+    "hash": "efea7826be6499627c8e1189c0bb4810",
+    "hash2": ""
+  },
+  "marcellomassardo-collab/openlara-vita@896847017@2026-12-17T17:00:52Z": {
+    "folder": "",
+    "hash": "efea7826be6499627c8e1189c0bb4810",
+    "hash2": ""
+  },
+  "marcellomassardo-collab/ps1-vita@892723745@2026-12-16T22:16:54Z": {
+    "folder": "",
+    "hash": "85345dacf3e7c6e46cc88493c6269b60",
+    "hash2": ""
+  },
+  "marcellomassardo-collab/saturn-vita@892790253@2026-12-16T22:35:20Z": {
+    "folder": "",
+    "hash": "953f5125c8aa0a986797b5768560b1ec",
+    "hash2": ""
   },
   "masteroga101/Beat-Banger-PsVita-@301290437@2025-10-06T23:25:47Z": {
     "hash": "71b345b21ab1d23b9e1b83ff289d3501",
@@ -17452,6 +17482,11 @@
     "hash": "86c52e4d17d5587a692898e20da7dc12",
     "hash2": ""
   },
+  "nzp-team/nzportable@896125848@2026-12-17T14:08:47Z": {
+    "folder": "",
+    "hash": "86c52e4d17d5587a692898e20da7dc12",
+    "hash2": ""
+  },
   "oestriot/GcToolKit@462947512@2026-07-01T07:21:09Z": {
     "hash": "59d1ca63addc6800e0fdf0f463dcb7fd",
     "hash2": ""
@@ -17883,6 +17918,11 @@
     "hash": "ae7135ff350b1082cd37e49a71cd3856",
     "hash2": ""
   },
+  "scoobydouche/vitakotor@892784151@2026-12-16T22:33:58Z": {
+    "folder": "",
+    "hash": "9f738d43a6c8f5abc25b7db87cf57b3f",
+    "hash2": ""
+  },
   "seba371375/kof95sr@690754130@2026-10-30T03:12:07Z": {
     "folder": "",
     "hash": "9a2beeaa22b944315b838b9b7fb4973b",
@@ -18101,6 +18141,11 @@
   "thegh0stship/renegadevita@593725412@2026-09-27T20:36:45Z": {
     "folder": "",
     "hash": "bc7abaa7c3509f155c75a6c4d35c9bca",
+    "hash2": ""
+  },
+  "thegh0stship/renegadevita@893924058@2026-12-17T04:12:07Z": {
+    "folder": "",
+    "hash": "6465d02c7bde92148c9cdfcad7eb4651",
     "hash2": ""
   },
   "theheroGAC/Digital-Clock-Vita@498660521@2026-08-02T06:58:03Z": {
