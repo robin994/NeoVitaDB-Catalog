@@ -1,0 +1,22 @@
+{
+  "id": 2399,
+  "name": "Saturn Vita",
+  "author": "marcellomassardo-collab",
+  "category": "emulator",
+  "platform": "vita",
+  "titleid": "SATV00001",
+  "repo": "marcellomassardo-collab/saturn-vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2399-saturn-vita.png",
+  "description": "Sega Saturn games at up to 60 fps and at the Vita's own 960x544. The resolution steps down by itself when a scene is too heavy, and the sound is stretched instead of crackling. Based on ReST-V by Reyanon.",
+  "requirements": "- libshacccg.suprx\n- Your own Saturn BIOS in ux0:data/saturn",
+  "screenshots": [
+    "screenshots/2399-1.png",
+    "screenshots/2399-2.png",
+    "screenshots/2399-3.png"
+  ],
+  "trophies": false,
+  "ai": true,
+  "trusted": false
+}

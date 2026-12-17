@@ -1,0 +1,23 @@
+{
+  "id": 2398,
+  "name": "PS1 Vita",
+  "author": "marcellomassardo-collab",
+  "category": "emulator",
+  "platform": "vita",
+  "titleid": "PS1VITA01",
+  "repo": "marcellomassardo-collab/ps1-vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2398-ps1-vita.png",
+  "description": "PlayStation games sharper than the original and at 60 fps. The 3D is drawn by the Vita's GPU at up to the console's own resolution, with a game list with covers, save states and two players from a PC. Core: PCSX-ReARMed.",
+  "requirements": "- libshacccg.suprx\n- Your own PlayStation BIOS in ux0:data/ps1v/bios",
+  "screenshots": [
+    "screenshots/2398-1.png",
+    "screenshots/2398-2.png",
+    "screenshots/2398-3.png",
+    "screenshots/2398-4.png"
+  ],
+  "trophies": false,
+  "ai": true,
+  "trusted": false
+}

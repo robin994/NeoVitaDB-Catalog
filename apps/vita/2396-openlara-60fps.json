@@ -1,0 +1,23 @@
+{
+  "id": 2396,
+  "name": "OpenLara",
+  "author": "marcellomassardo-collab",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "OPENLARA1",
+  "repo": "marcellomassardo-collab/openlara-vita",
+  "asset": "OpenLara1.vpk",
+  "prerelease": false,
+  "icon": "2396-openlara-60fps.png",
+  "description": "Tomb Raider, native on the PS Vita: 960x544 and 60 fps, smooth edges, shadows, real water and Lara's braid. Based on XProger's OpenLara.",
+  "requirements": "- The files of your own PlayStation disc in ux0:data/OPENLARA1 (the README lists the folders)",
+  "screenshots": [
+    "screenshots/2396-1.png",
+    "screenshots/2396-2.png",
+    "screenshots/2396-3.png"
+  ],
+  "trophies": false,
+  "ai": false,
+  "ai_assisted": true,
+  "trusted": false
+}

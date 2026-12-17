@@ -1,0 +1,24 @@
+{
+  "id": 2397,
+  "name": "OpenLara 2",
+  "author": "marcellomassardo-collab",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "OPENLARA2",
+  "repo": "marcellomassardo-collab/openlara-vita",
+  "asset": "OpenLara2.vpk",
+  "prerelease": false,
+  "icon": "2397-openlara-2.png",
+  "description": "Tomb Raider II, native on the PS Vita: 960x544 and 60 fps, smooth edges, shadows and real water. Based on XProger's OpenLara.",
+  "requirements": "- The files of your own PlayStation disc in ux0:data/OPENLARA2 (the README lists the folders)",
+  "screenshots": [
+    "screenshots/2397-1.png",
+    "screenshots/2397-2.png",
+    "screenshots/2397-3.png",
+    "screenshots/2397-4.png"
+  ],
+  "trophies": false,
+  "ai": false,
+  "ai_assisted": true,
+  "trusted": false
+}
