@@ -1,0 +1,23 @@
+{
+  "id": 2400,
+  "name": "PS Vita UA Hub",
+  "author": "Max Bolhar",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "UAHB00001",
+  "repo": "BolgarMaxym97/ps-vita-ua-hub",
+  "asset": "UAHub.vpk",
+  "prerelease": false,
+  "icon": "2400-ps-vita-ua-hub.png",
+  "description": "Installs Ukrainian fan translations of PS Vita games: pick a game, press one button, play in Ukrainian.\nThe hub finds your games, installs the rePatch plugin if it is missing, downloads a small delta and rebuilds the translated files from your own copy of the game on the console. Game files are never modified or distributed, and removing a translation restores the game. It also installs Ukrainian homebrew from its catalog and updates itself. The interface is in Ukrainian.\nCatalog and translations: https://psvita-ua-hub.bolgar-maxym.workers.dev",
+  "requirements": "- taiHEN with Enable Unsafe Homebrew turned on in HENkaku Settings\n- Wi-Fi\n- Your own copy of the game you want to translate. The hub installs rePatch itself if it is missing",
+  "screenshots": [
+    "screenshots/2400-1.png",
+    "screenshots/2400-2.png",
+    "screenshots/2400-3.png",
+    "screenshots/2400-4.png"
+  ],
+  "trophies": false,
+  "ai": false,
+  "ai_assisted": true
+}
