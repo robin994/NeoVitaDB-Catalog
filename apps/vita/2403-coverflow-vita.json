@@ -17,5 +17,6 @@
     "screenshots/2403-coverflow-vita-3.png"
   ],
   "trophies": false,
-  "ai": true
+  "ai": true,
+  "trusted": false
 }
