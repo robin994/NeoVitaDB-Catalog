@@ -1,0 +1,21 @@
+{
+  "id": 2404,
+  "name": "Need for Speed: Porsche Unleashed",
+  "author": "Buyukcaglar",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "NFSPU0001",
+  "repo": "Buyukcaglar/nfspu",
+  "asset": "*PSVita*.vpk",
+  "prerelease": false,
+  "icon": "2404-need-for-speed-porsche-unleashed.png",
+  "description": "Native PS Vita version of Need for Speed: Porsche Unleashed (Porsche 2000 in Europe; Electronic Arts, 2000) with Verok's unofficial patch v1.0.6 (Verok is the patch's author and owner), made by static recompilation of the patched Windows program to C with native GXM rendering, sound and controls. It is not an emulator.\nThe race is drawn at 960x544 with 4x anti-aliasing and Verok's widescreen view, and the game's graphics settings start at their highest. Evolution, Factory Driver, Quick Race and the other modes are included. Saves are kept apart from the game files; player names are typed with the system keyboard; the rear touch pad's halves are hand brake and horn. On a PlayStation TV a DUALSHOCK 3 or 4 vibrates with the race. LAN races over Wi-Fi with PCs, PS3s and Vitas running the same port. The shaders are built in: no libshacccg.suprx needed.\nThe VPK contains no game data and none of the patch's files: your own copy of the PC game with Verok's patch v1.0.6 unpacked over it is needed.",
+  "requirements": "- Game Data Files: PC. Copy nfs5.exe, nfs5.dll, nfs5.ini and the fedata and gamedata folders of your own Need for Speed: Porsche Unleashed / Porsche 2000 with Verok's patch v1.0.6 unpacked over it to ux0:data/NFSPU/GAME/",
+  "screenshots": [
+    "screenshots/2404-1.png"
+  ],
+  "trophies": false,
+  "ai": false,
+  "ai_assisted": true,
+  "trusted": false
+}
