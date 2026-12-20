@@ -1,0 +1,21 @@
+{
+  "id": 2403,
+  "name": "CoverFlow Vita",
+  "author": "SwaggHeavyy",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "CFVITA001",
+  "repo": "Swaggheavyy/CoverFlowVita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2403-coverflow-vita.png",
+  "description": "The coolest thing on your PS Vita: your whole library as real 3D cases (Vita, PSP, PS1, DS, Game Boy, SNES, N64, homebrew and more) with covers downloaded on the Vita.\nAn all-in-one hub: games start straight in RetroArch, Adrenaline and DSVita; a file manager with VPK installs and FTP; two interfaces (Liquid Glass for touch, Crossbar like the PS3); backgrounds, colours, sound styles and music; 21 languages.\nFree forever. Made by SwaggHeavyy.",
+  "requirements": "HENkaku or Enso, and libshacccg.suprx (install it once with ShaRKF00D).",
+  "screenshots": [
+    "screenshots/2403-coverflow-vita-1.png",
+    "screenshots/2403-coverflow-vita-2.png",
+    "screenshots/2403-coverflow-vita-3.png"
+  ],
+  "trophies": false,
+  "ai": true
+}
