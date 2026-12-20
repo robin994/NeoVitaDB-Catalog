@@ -10,5 +10,6 @@
   "icon": "2402-vitabrowser-2.png",
   "description": "2.0 Alpha 3, rebuilt from scratch. Easier pairing, adaptive video streaming, improved touch and keyboard input, tabs and bookmarks, Roll20 map and Dice Roller controls, and audio on the Vita for compatible media. Optional keep-alive while the phone is locked. Installs alongside Public Beta 1. Setup and full release notes: https://github.com/Kristyncredible/VitaBrowser/releases/tag/v2.0.0-alpha3",
   "requirements": "Android 10 or newer, matching Alpha 3 Android companion, and trusted shared Wi-Fi. Android APK: https://github.com/Kristyncredible/VitaBrowser/releases/download/v2.0.0-alpha3/VitaBrowser2-Host-2.0-alpha3.apk",
-  "ai": true
+  "ai": true,
+  "trusted": false
 }
