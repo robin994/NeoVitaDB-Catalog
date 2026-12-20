@@ -1,0 +1,23 @@
+{
+  "id": 2401,
+  "name": "Metal Cleats",
+  "author": "Freshfrenz",
+  "category": "game",
+  "platform": "vita",
+  "titleid": "MCLT00001",
+  "repo": "Freshfrenz/metal-cleats-vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2401-metal-cleats.png",
+  "description": "Metal Cleats: Tactical Autograph Operations. A humorous stealth game without violence.\nMilan is a teenager with one mission: get football star Leon Goldsmit's signature on a pair of boots on match day, without a ticket or a pass. Sneak, hide in lockers, wear disguises, distract guards with cans and radios and help people who can help you, across four levels: the parking, the training complex, the stadium and kick off.\nEarly release (work in progress). Made with the help of AI. Inspired by Hitman, Metal Gear Solid and Japanese RPGs.",
+  "requirements": "Needs libshacccg.suprx in ur0:data/external/ (extract it with ShaRKF00D).",
+  "screenshots": [
+    "screenshots/2401-1.png",
+    "screenshots/2401-2.png",
+    "screenshots/2401-3.png",
+    "screenshots/2401-4.png"
+  ],
+  "trophies": false,
+  "ai_assisted": true,
+  "trusted": false
+}
