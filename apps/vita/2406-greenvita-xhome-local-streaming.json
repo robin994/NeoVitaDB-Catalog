@@ -13,5 +13,6 @@
   "requirements": "Xbox account. For xHome: Xbox console on the same local network with Remote Play enabled. For xCloud: Xbox Cloud Gaming access",
   "screenshots": [],
   "trophies": false,
-  "ai": true
+  "ai": true,
+  "trusted": false
 }
