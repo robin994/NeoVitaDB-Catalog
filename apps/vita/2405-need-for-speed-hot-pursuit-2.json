@@ -1,0 +1,21 @@
+{
+  "id": 2405,
+  "name": "Need for Speed: Hot Pursuit 2",
+  "author": "Buyukcaglar",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "NFHP20001",
+  "repo": "Buyukcaglar/nfshp",
+  "asset": "*Vita*.vpk",
+  "prerelease": false,
+  "icon": "2405-need-for-speed-hot-pursuit-2.png",
+  "description": "Native PS Vita version of Need for Speed: Hot Pursuit 2 (Electronic Arts, 2002; the PS2 version), built from the decompiled PS2 engine of NFSHP2_NativePS2Port (Romalu86 and contributors) with a native GXM renderer, a software sound mixer with the PS2 sound chip's Gaussian interpolation and native controls. It is not an emulator.\nAll cars, tracks and modes of the PS2 game are included, with its movies and music. Movies and menus run at 60 fps; races average roughly 25-30 fps, with the PS2's draw distance, effects, rearview mirror and environment map. The rear touch pad stands in for L2, R2, L3 and R3. The shaders are built in: no libshacccg.suprx needed.\nThe VPK contains no game data: a disc image (.iso) of your own PS2 disc is needed (USA, Europe v1.00 or v2.00, Asia or Korea).",
+  "requirements": "- Game Data Files: PS2. Copy a disc image (.iso, about 3 GB) of your own Need for Speed: Hot Pursuit 2 PS2 disc to ux0:data/nfshp2/nfshp2.iso",
+  "screenshots": [
+    "screenshots/2405-1.png"
+  ],
+  "trophies": false,
+  "ai": false,
+  "ai_assisted": true,
+  "trusted": false
+}

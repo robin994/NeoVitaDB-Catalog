@@ -1,0 +1,17 @@
+{
+  "id": 2406,
+  "name": "GreenVita + xHome - Local Streaming",
+  "author": "michalkrol (fork of Day-OS)",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "GREENVITA",
+  "repo": "michalkrol/green-vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2406-greenvita-xhome-local-streaming.png",
+  "description": "Stream your own Xbox to your PS Vita over your home network (xHome / Remote Play) with low latency, smooth video and responsive controls.\nAlso plays Xbox Cloud Gaming (xCloud), with an optional region bypass so it works without region restrictions. The same speed and picture-quality improvements apply there too.\nActively maintained fork of Day-OS/green-vita, which is no longer maintained.",
+  "requirements": "Xbox account. For xHome: Xbox console on the same local network with Remote Play enabled. For xCloud: Xbox Cloud Gaming access",
+  "screenshots": [],
+  "trophies": false,
+  "ai": true
+}

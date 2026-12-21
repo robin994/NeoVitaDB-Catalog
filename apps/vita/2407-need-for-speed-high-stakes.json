@@ -1,0 +1,21 @@
+{
+  "id": 2407,
+  "name": "Need for Speed: High Stakes",
+  "author": "Buyukcaglar",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "NFS400001",
+  "repo": "Buyukcaglar/nfs4",
+  "asset": "*PSVita*.vpk",
+  "prerelease": false,
+  "icon": "2407-need-for-speed-high-stakes.png",
+  "description": "Native PS Vita version of Need for Speed: High Stakes (Road Challenge in Europe; Electronic Arts, 1999) with the community Modern Patch v0.1.0 by VEG, made by static recompilation of the patched Windows program to C with native GXM rendering, sound and controls. It is not an emulator.\nThe race is drawn at 960x544 with 4x anti-aliasing, the view widened to the screen and the HUD kept at its 4:3 shape, and the game's graphics options start at their highest. The whole game is there: its tracks, cars and modes, among them Career, Hot Pursuit and High Stakes. Settings, records, saved games and replays are kept apart from the game files; player names are typed with the system keyboard; the rear touch pad's halves are hand brake and horn. LAN races over Wi-Fi with PCs, PS3s and Vitas running the same port.\nThe VPK contains no game data: your own copy of the PC game with the Modern Patch v0.1.0 applied is needed.",
+  "requirements": "- Game Data Files: PC. Copy nfs4.exe, nfs4.ini and the data and savedata folders of your own Need for Speed: High Stakes / Road Challenge with the Modern Patch v0.1.0 applied to ux0:data/NFS4/GAME/\n- libshacccg.suprx in ur0:data: the shaders are compiled on the Vita at the first start",
+  "screenshots": [
+    "screenshots/2407-need-for-speed-high-stakes-1.png"
+  ],
+  "trophies": false,
+  "ai": false,
+  "ai_assisted": true,
+  "trusted": false
+}
