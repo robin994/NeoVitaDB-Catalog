@@ -1,0 +1,23 @@
+{
+  "id": 2408,
+  "name": "FIFA Street 2 Vita",
+  "author": "vitarchy",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "FIFS00264",
+  "repo": "vitarchy/fifa-street-2-vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2408-fifa-street-2-vita.png",
+  "description": "Native PS Vita port of FIFA Street 2, the 2006 street football game by EA for the PSP. The game's PSP executable is statically recompiled to ARM code with PSPRecomp: it runs natively on the Vita instead of through emulation, with its graphics, sound, music, movies and saves reimplemented for the console.\nMatches run at a locked 60 frames per second (the PSP game ran at 30) at the Vita's native 960x544 resolution with 2x MSAA, and a new ALL VENUES row in the main menu opens every venue for quick matches.\nThe port reads the game from the user's own disc image (ux0:data/fifast/ or ux0:pspemu/ISO/). No game file is included.\nOnly the European version of the game (ULES00264, version 1.01) is supported.\nThe port was written with the help of an AI assistant (Claude Code) and every build was tested on a real PS Vita 1000.",
+  "requirements": "- libshacccg.suprx in ur0:data/ (extract it with ShaRKBR33D)\n- Your own FIFA Street 2 ISO, Europe (ULES00264) version 1.01, in ux0:data/fifast/ or ux0:pspemu/ISO/",
+  "screenshots": [
+    "screenshots/2408-1.png",
+    "screenshots/2408-2.png",
+    "screenshots/2408-3.png",
+    "screenshots/2408-4.png"
+  ],
+  "trophies": false,
+  "ai": true,
+  "ai_assisted": false
+}
