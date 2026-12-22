@@ -6,10 +6,10 @@
   "platform": "vita",
   "titleid": "VBRW20001",
   "repo": "Kristyncredible/VitaBrowser",
-  "direct_url": "https://github.com/Kristyncredible/VitaBrowser/releases/download/v2.0.0-alpha3/VitaBrowser2-2.0-alpha3.vpk",
+  "direct_url": "https://github.com/Kristyncredible/VitaBrowser/releases/download/v2.0.0-alpha5/VitaBrowser2-2.0-alpha5.vpk",
   "icon": "2402-vitabrowser-2.png",
-  "description": "2.0 Alpha 3, rebuilt from scratch. Easier pairing, adaptive video streaming, improved touch and keyboard input, tabs and bookmarks, Roll20 map and Dice Roller controls, and audio on the Vita for compatible media. Optional keep-alive while the phone is locked. Installs alongside Public Beta 1. Setup and full release notes: https://github.com/Kristyncredible/VitaBrowser/releases/tag/v2.0.0-alpha3",
-  "requirements": "Android 10 or newer, matching Alpha 3 Android companion, and trusted shared Wi-Fi. Android APK: https://github.com/Kristyncredible/VitaBrowser/releases/download/v2.0.0-alpha3/VitaBrowser2-Host-2.0-alpha3.apk",
+  "description": "2.0 Alpha 5: in-place update to VitaBrowser 2. QR for companion downloads, easier pairing, adaptive streaming, tabs/bookmarks, Cross + left stick drag, D-pad token movement, independent Dice Roller width and height controls, and audio for compatible media. Experimental iOS 15+ companion available (not hardware-tested). Public Beta 1 remains separate. Full notes: https://github.com/Kristyncredible/VitaBrowser/releases/tag/v2.0.0-alpha5",
+  "requirements": "Requires a phone companion and shared trusted Wi-Fi. Android 10+: matching Alpha 5 APK https://github.com/Kristyncredible/VitaBrowser/releases/download/v2.0.0-alpha5/VitaBrowser2-Host-2.0-alpha5.apk ; installs alongside earlier host. Experimental iOS IPA and AltStore instructions at https://github.com/Kristyncredible/VitaBrowser/releases/tag/v2.0.0-alpha5 (untested on devices).",
   "ai": true,
   "trusted": false
 }
