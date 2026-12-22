@@ -9,8 +9,8 @@
   "asset": "*.vpk",
   "prerelease": false,
   "icon": "2403-coverflow-vita.png",
-  "description": "The coolest thing on your PS Vita: your whole library as real 3D cases (Vita, PSP, PS1, DS, Game Boy, SNES, N64, homebrew and more) with covers downloaded on the Vita.\nAn all-in-one hub: games start straight in RetroArch, Adrenaline and DSVita; a file manager with VPK installs and FTP; two interfaces (Liquid Glass for touch, Crossbar like the PS3); backgrounds, colours, sound styles and music; 21 languages.\nFree forever. Made by SwaggHeavyy.",
-  "requirements": "HENkaku or Enso, and libshacccg.suprx (install it once with ShaRKF00D).",
+  "description": "The coolest thing on your PS Vita: your whole library as real 3D cases (Vita, PSP, PS1, DS, Game Boy, SNES, N64, homebrew and more) with covers downloaded on the Vita.\n1.1: Launcher Mode replaces the LiveArea (games start straight from CoverFlow Vita, the PS button brings you back), starts in about a second, a quick menu on the PS button (Wi-Fi, Bluetooth, brightness, music, battery), its own lock screen and web browser.\nAn all-in-one hub: games start straight in RetroArch, Adrenaline and DSVita; a file manager with VPK installs and FTP; two interfaces (Liquid Glass for touch, Crossbar like the PS3); backgrounds, colours, sound styles and music; 21 languages.\nFree forever. Made by SwaggHeavyy.",
+  "requirements": "HENkaku or Enso. Nothing else: no shader compiler needed since 1.1.",
   "screenshots": [
     "screenshots/2403-coverflow-vita-1.png",
     "screenshots/2403-coverflow-vita-2.png",
