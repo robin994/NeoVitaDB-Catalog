@@ -1,0 +1,24 @@
+{
+  "id": 2409,
+  "name": "NBA Street Showdown Vita",
+  "author": "vitarchy",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "NBSS10010",
+  "repo": "vitarchy/nba-street-showdown-vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2409-nba-street-showdown-vita.png",
+  "description": "Native PS Vita port of NBA Street Showdown, the 2005 street basketball game by EA for the PSP. The game's PSP executable is statically recompiled to ARM code with PSPRecomp: it runs natively on the Vita instead of through emulation, with its graphics, sound, music, movies and saves reimplemented for the console.\nMatches are shown at 60 frames per second (the PSP game runs at 30; the port draws a picture in between every two) at the Vita's native 960x544 resolution with 4x MSAA, and a new UNLOCK EVERYTHING row in EA Extras opens every court, legend and reward.\nThe port reads the game from the user's own disc image (ux0:data/nbass/ or ux0:pspemu/ISO/). No game file is included.\nOnly the USA version of the game (ULUS10010, version 1.00) is supported.\nThe port was written with the help of an AI assistant (Claude Code) and tested on a real PS Vita 1000.",
+  "requirements": "- libshacccg.suprx in ur0:data/ (extract it with ShaRKBR33D)\n- Your own NBA Street Showdown ISO, USA (ULUS10010) version 1.00, in ux0:data/nbass/ or ux0:pspemu/ISO/",
+  "screenshots": [
+    "screenshots/2409-1.png",
+    "screenshots/2409-2.png",
+    "screenshots/2409-3.png",
+    "screenshots/2409-4.png"
+  ],
+  "trophies": false,
+  "ai": true,
+  "ai_assisted": false,
+  "trusted": false
+}
