@@ -9,7 +9,7 @@
   "asset": "*.vpk",
   "prerelease": false,
   "icon": "2392-soccer-physics.png",
-  "description": "Jump and kick with one button in this PS Vita port of Otto-Ville Ojala’s Soccer Physics. Share a Vita with a friend or face the CPU in first-to-five or endless matches. Pitches, balls and goals change between rounds. Press Square in the menu to cycle through Normal, Godlike and Nightmare. Nightmare anticipates the ball’s path and saves which interception timings work best across offline matches.",
+  "description": "Share a Vita with a friend or play solo against Normal, Godlike or adaptive Nightmare CPU opponents. In the Christmas Edition, snow builds up between goals, reduces grip and forms drifts. Toggle snow or choose a series to five or ten match wins in Settings. Press Up or Triangle for the whole team, or use Left, Square or the on-screen GK buttons for keeper-only jumps. Includes Endless mode and a local Nightmare win-streak record.",
   "requirements": "All game data is included in the VPK.",
   "screenshots": [],
   "trophies": false,
