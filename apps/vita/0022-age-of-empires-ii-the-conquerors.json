@@ -1,0 +1,18 @@
+{
+  "id": 22,
+  "name": "Age of Empires II - The Conquerors",
+  "author": "RasterKid",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "AOE200002",
+  "repo": "RasterKid/aoe2-conquerors-vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "0022-age-of-empires-ii-the-conquerors.png",
+  "description": "Age of Empires II - The Conquerors running natively on PlayStation Vita.\n\nThis port runs the genuine Win32 AGE2_X1.EXE (version 1.0c) through an x86-to-ARM runtime based on D2Vita and winx86. Only the Windows layer is replaced: PE loader, import bridge and dynarec. The game itself is not rewritten.\n\nSolo play is supported. Game sound and music work: MP3 music through a built-in decoder, and MIDI through a built-in synthesizer. Your own MP3 or MIDI tracks in ux0:data/AOE2/music/ can be used as in-game music. Physical controls can be remapped with controls.txt, and an on-screen keyboard opens on text fields. Settings and diagnostics use ux0:data/AOE2/env.txt. The optional kubridge kernel plugin lets the JIT memory pool grow past 16 MiB and gives better crash reports.\n\nA pre-game RasterKid cracktro with a Christmas theme and built-in Jingle Bells music plays before the game.\n\nIntro and logo AVI movies are stubbed out by default to keep load times short, because the game's AVI files use an old Indeo format the port cannot read.\n\nThe app is called Age of Empires II - The Conquerors on the LiveArea and uses the title ID AOE200002. It installs beside the Age of Empires II - The Age of Kings package (AOE200001).\n\nNo game file is included. The port needs the user's own copy of Age of Empires II - The Conquerors and the base Age of Kings files.",
+  "requirements": "- Game data required: Your own copy of Age of Empires II - The Conquerors (AGE2_X1.EXE and the CONQUERORS folder) plus the base Age of Kings files in ux0:data/AOE2/. Optional: kubridge.skprx v0.2 or later.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "ai_assisted": true
+}
