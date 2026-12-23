@@ -9,12 +9,13 @@
   "asset": "*.vpk",
   "prerelease": false,
   "icon": "2403-coverflow-vita.png",
-  "description": "The coolest thing on your PS Vita: your whole library as real 3D cases (Vita, PSP, PS1, DS, Game Boy, SNES, N64, homebrew and more) with covers downloaded on the Vita.\n1.1: Launcher Mode replaces the LiveArea (games start straight from CoverFlow Vita, the PS button brings you back), starts in about a second, a quick menu on the PS button (Wi-Fi, Bluetooth, brightness, music, battery), its own lock screen and web browser.\nAn all-in-one hub: games start straight in RetroArch, Adrenaline and DSVita; a file manager with VPK installs and FTP; two interfaces (Liquid Glass for touch, Crossbar like the PS3); backgrounds, colours, sound styles and music; 21 languages.\nFree forever. Made by SwaggHeavyy.",
-  "requirements": "HENkaku or Enso. Nothing else: no shader compiler needed since 1.1.",
+  "description": "Your whole library as real 3D cases (Vita, PSP, PS1, DS, 3DS, Game Boy, SNES, N64 and around 100 consoles and computers), with covers downloaded on the Vita.\n1.11: FLOW PARK, a whole game in your launcher: make your character, live on an island with a story, fight five bosses, play jet skis, golf, table tennis, arm wrestling and two arenas. Plus two skins that change everything (Overworld, Desktop 98), the Emulator Store, your own covers and an optional account.\nLauncher Mode replaces the LiveArea; web browser, file manager with VPK installs and FTP, music, 21 languages.\nFree forever. Made by SwaggHeavyy.",
+  "requirements": "HENkaku or Enso. Nothing else.",
   "screenshots": [
     "screenshots/2403-coverflow-vita-1.png",
     "screenshots/2403-coverflow-vita-2.png",
-    "screenshots/2403-coverflow-vita-3.png"
+    "screenshots/2403-coverflow-vita-3.png",
+    "screenshots/2403-coverflow-vita-4.png"
   ],
   "trophies": false,
   "ai": true,
