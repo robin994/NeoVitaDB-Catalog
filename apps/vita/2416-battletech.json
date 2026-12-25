@@ -1,0 +1,21 @@
+{
+  "id": 2416,
+  "name": "BattleTech: A Game of Armored Combat",
+  "author": "Buyukcaglar",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "BTCH00002",
+  "repo": "Buyukcaglar/battletech",
+  "asset": "*PSVita*.vpk",
+  "prerelease": false,
+  "icon": "2416-battletech.png",
+  "description": "A native PS Vita version of BattleTech: A Game of Armored Combat (Extreme Entertainment Group, 1994), made by static recompilation of the 68000 program of the Sega Genesis version to C, with native GXM rendering, sound and controls. The game's program is not emulated; the sound chips are.\nThe world is drawn at 960x544, 60 pictures a second, with a widened view of the map, smooth motion between the game's own ticks, zoom, and an optional CRT filter (scanlines or full tube). All buttons can be changed.\nThe VPK contains the recompiled program and no game files: the user's own cartridge image is needed. Its icon and LiveArea show the game's title screen.",
+  "requirements": "- Game Data Files: your own cartridge image (.bin, .md or .gen), copied to ux0:data/BattleTech/",
+  "screenshots": [
+    "screenshots/2416-battletech-1.png"
+  ],
+  "trophies": false,
+  "ai": true,
+  "ai_assisted": false,
+  "trusted": false
+}
