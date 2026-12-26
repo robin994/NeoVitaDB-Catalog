@@ -485,7 +485,9 @@ def process_entry(path: Path, entry: dict, categories: dict, cache: dict, truste
         published = release.get("published_at") or release.get("created_at") or ""
         date = published[:10] if published else datetime.now(timezone.utc).strftime("%Y-%m-%d")
         release_downloads = sum(a.get("download_count", 0) for a in release.get("assets", []))
-        version = release.get("tag_name", "")
+        # A repo hosting several projects tags releases "category/slug/version":
+        # only the last part is the version users should see.
+        version = re.sub(r"^[a-z0-9-]+/[a-z0-9-]+/(?=[^/]+$)", "", release.get("tag_name", ""))
         changelog = sanitise_changelog(release.get("body") or "")
         source_url = release.get("html_url", "").rsplit("/releases/", 1)[0]
         release_page = release.get("html_url", "")
