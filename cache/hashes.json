@@ -58,6 +58,11 @@
     "hash": "166ea2af63591f5bf5f9c7d50729fc5f",
     "hash2": ""
   },
+  "AGTS10k/Gish-vita-revibed@947932589@2026-12-26T18:19:47Z": {
+    "folder": "",
+    "hash": "534d44efc35a2f83eaa31c48485b79f4",
+    "hash2": ""
+  },
   "ALVA-Store/MyShell@670598874@2026-10-23T22:32:42Z": {
     "folder": "",
     "hash": "afefddd56247ec707d7ab1b0dffcd780",
@@ -16843,6 +16848,11 @@
     "hash": "06b248f4bbe7935f604157096bb9f00a",
     "hash2": ""
   },
+  "isledecomp/isle-portable@947814195@2026-12-26T17:52:11Z": {
+    "folder": "",
+    "hash": "e8ba9d561292363c49bcb3b232fe181d",
+    "hash2": ""
+  },
   "iwannagooutside/thug-vita-port@616810372@2026-10-06T22:20:01Z": {
     "folder": "",
     "hash": "a08446aa9379aa39b5987888a03203c3",
@@ -17698,6 +17708,11 @@
     "hash": "aa8af97339abcd1f259c79772d89fd05",
     "hash2": ""
   },
+  "nyirsh/vitals@947774536@2026-12-26T17:43:14Z": {
+    "folder": "",
+    "hash": "754bf3ab63a4adf4c6786d4b83ceac77",
+    "hash2": ""
+  },
   "nyorem/vitapong@2328537@2016-09-17T09:50:01Z": {
     "hash": "3f37c4ac3b3194282ede90d50f9b6641",
     "hash2": ""
@@ -18172,6 +18187,26 @@
   "robin994/NeoVitaDB-Downloader@516548825@2026-08-16T07:01:37Z": {
     "folder": "",
     "hash": "8bdb615f5af86564ca832e5585e37061",
+    "hash2": ""
+  },
+  "robin994/PSVita-Releases@933975471@2026-12-24T10:57:27Z": {
+    "folder": "",
+    "hash": "10a9b5c4889032bc5ffeb088c27097e8",
+    "hash2": ""
+  },
+  "robin994/PSVita-Releases@943912398@2026-12-26T02:03:38Z": {
+    "folder": "",
+    "hash": "288d9d24a57afadd5025acec9eec8638",
+    "hash2": ""
+  },
+  "robin994/PSVita-Releases@944054913@2026-12-26T02:40:49Z": {
+    "folder": "",
+    "hash": "6b88fe83d8909cc1d9557b8a2424c3ae",
+    "hash2": ""
+  },
+  "robin994/PSVita-Releases@947654871@2026-12-26T17:17:18Z": {
+    "folder": "",
+    "hash": "8bd8cc06d84b51a272d2166a86bcd09d",
     "hash2": ""
   },
   "robin994/battleship-vita@526511774@2026-08-23T18:34:21Z": {
