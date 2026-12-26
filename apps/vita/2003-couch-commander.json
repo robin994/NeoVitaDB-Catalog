@@ -1,0 +1,17 @@
+{
+  "id": 2003,
+  "name": "Couch Commander",
+  "author": "Justin Greene",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "CCMD00001",
+  "repo": "flloyd401-jpg/couch-commander-vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2003-couch-commander.png",
+  "description": "Universal remote for PS Vita. Control Smart TVs (Roku, LG webOS, Samsung, Fire TV, Android/Google TV) and smart lights (Govee, WiZ, Yeelight, LIFX, Hue, Nanoleaf) over Wi-Fi, plus a Google Home tab (Cast control, Matter view), streaming launch, rooms, discovery, animated themes, and in-app updates.",
+  "requirements": "Unsafe homebrew enabled; Vita and devices on the same Wi-Fi network.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false
+}
