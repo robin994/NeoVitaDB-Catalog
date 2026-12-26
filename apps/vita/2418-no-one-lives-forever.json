@@ -1,0 +1,24 @@
+{
+  "id": 2418,
+  "name": "The Operative: No One Lives Forever",
+  "author": "robin994",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "NOLF10002",
+  "repo": "robin994/PSVita-Releases",
+  "asset": "no-one-lives-forever-v*.vpk",
+  "prerelease": true,
+  "icon": "2418-no-one-lives-forever.png",
+  "description": "The Operative: No One Lives Forever is a first-person shooter by Monolith Productions, first released for PC in 2000. In the 1960s, Cate Archer, a former thief working for the secret agency UNITY, investigates the criminal organization H.A.R.M. Missions in places such as Morocco, Berlin and Hamburg mix gunfights, stealth and spy gadgets, with a humorous take on the spy films of the period.\nThis is an unofficial native PS Vita port of the PC version. It runs at 960 × 544 and includes the single player campaign with saves, cutscenes, voices and interactive music. The original menus are scaled for the Vita screen, the HUD size and opacity are adjustable, and 2× or 4× antialiasing and a 60 FPS limiter are optional.\nThis is a public beta. The campaign has not been played from start to finish on a real console yet. The frame rate drops right after loading and in busy fights, the intro videos do not play, and multiplayer and PlayStation TV are untested.\nMost of the port code was written with AI tools.",
+  "requirements": "- libshacccg.suprx in ur0:data/ (extract it with ShaRKBR33D)\n- Unsafe Homebrew enabled in HENkaku Settings\n- Game Data Files: your own PC copy of The Operative: No One Lives Forever, Game of the Year Edition, English, updated to 1.004, in ux0:data/nolf/. The guide lists the files\n- Setup guide: https://github.com/robin994/PSVita-Releases/blob/main/docs/no-one-lives-forever.md",
+  "screenshots": [
+    "screenshots/2418-1.png",
+    "screenshots/2418-2.png",
+    "screenshots/2418-3.png",
+    "screenshots/2418-4.png"
+  ],
+  "trophies": false,
+  "ai": true,
+  "ai_assisted": false,
+  "trusted": false
+}

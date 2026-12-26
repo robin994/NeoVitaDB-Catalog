@@ -1,0 +1,24 @@
+{
+  "id": 2419,
+  "name": "No One Lives Forever 2: A Spy in H.A.R.M.'s Way",
+  "author": "robin994",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "NOLF20000",
+  "repo": "robin994/PSVita-Releases",
+  "asset": "no-one-lives-forever-2-v*.vpk",
+  "prerelease": true,
+  "icon": "2419-no-one-lives-forever-2.png",
+  "description": "No One Lives Forever 2: A Spy in H.A.R.M.'s Way is a first-person shooter by Monolith Productions, first released for PC in 2002. UNITY agent Cate Archer returns to face the criminal organization H.A.R.M. during the Cold War, in locations such as Japan, Siberia, Ohio and Calcutta. Levels can be approached with weapons, stealth or gadgets, and skill points earned along the way improve the character's abilities.\nThis is an unofficial native PS Vita port of the PC version. It runs at 960 × 544 and includes the single player campaign with saves, story scenes, voices and music, with controls adapted to the Vita. The four opening logos can be shown after conversion from the original game files.\nThis is an open beta. The campaign has not been played from start to finish on a real console yet. Of ten levels measured on a real Vita with CapUnlocker, six averaged 58 to 60 FPS and four 53 to 57, with short drops to about 42-45. Multiplayer is not included and PlayStation TV is untested.\nMost of the port code was written with AI tools.",
+  "requirements": "- libshacccg.suprx in ur0:data/ (extract it with ShaRKBR33D)\n- Unsafe Homebrew enabled in HENkaku Settings\n- CapUnlocker plugin (CapUnlocker.skprx), recommended: gives the game the fourth CPU core. It starts without it, but runs slower\n- Game Data Files: your own PC copy of No One Lives Forever 2, English, updated to 1.3, in ux0:data/nolf2/. The guide lists the files\n- Setup guide: https://github.com/robin994/PSVita-Releases/blob/main/docs/no-one-lives-forever-2.md",
+  "screenshots": [
+    "screenshots/2419-1.png",
+    "screenshots/2419-2.png",
+    "screenshots/2419-3.png",
+    "screenshots/2419-4.png"
+  ],
+  "trophies": false,
+  "ai": true,
+  "ai_assisted": false,
+  "trusted": false
+}
