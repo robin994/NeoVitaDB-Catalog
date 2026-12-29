@@ -63,6 +63,18 @@ jobs:
         run: |
           if [ -d screenshots ]; then cp -r screenshots dist/screenshots; fi
 
+      - name: Stage bootstrap files
+        # Fixed URLs hardcoded in the app (CATALOG_SHARKFOOD_VPK and
+        # CATALOG_KUBRIDGE_* in its source/catalog.h): needed on first boot and
+        # to install kubridge. A missing or altered file must fail the build.
+        # kubridge.md5 has to start with the bare hash, the app compares its
+        # first 32 characters.
+        run: |
+          (cd bootstrap && sha256sum --strict -c SHA256SUMS)
+          mkdir -p dist/bootstrap
+          cp bootstrap/sharkf00d.vpk bootstrap/kubridge.skprx dist/bootstrap/
+          md5sum bootstrap/kubridge.skprx | cut -c1-32 > dist/bootstrap/kubridge.md5
+
       # On pull requests we stop here: the build having succeeded is the check.
       # Besides the checksum cache, the build also rewrites each entry's
       # "trusted" flag in apps/*.json in place when its author's membership in

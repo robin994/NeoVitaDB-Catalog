@@ -182,6 +182,14 @@ title ids and icons were read from each project's own GitHub release.
 Checksums are cached in `cache/hashes.json`, keyed by asset id and upload time, so
 a scheduled run only downloads what actually changed.
 
+### Bootstrap files
+
+`bootstrap/` holds the files the app downloads from fixed URLs, outside of the catalog
+lists: `sharkf00d.vpk` ([ShaRKF00D 1.3](https://github.com/OsirizX/ShaRKF00D/releases/tag/1.3))
+and `kubridge.skprx` ([kubridge v0.3.1_hotfix](https://github.com/bythos14/kubridge/releases/tag/v0.3.1_hotfix)).
+The workflow checks them against `SHA256SUMS`, publishes them and generates `kubridge.md5`.
+When updating one, update `SHA256SUMS` too: `cd bootstrap && shasum -a 256 kubridge.skprx sharkf00d.vpk > SHA256SUMS`.
+
 ### Why the output looks the way it does
 
 `dist/*.json` has a rigid shape: fixed key order, every value a string, `hash2`
