@@ -154,6 +154,14 @@ python tools/import_vitadb.py                  # write apps/ and icons/
 The tool never touches an id that already exists, so re-running it is safe and
 only picks up projects that have since published a usable release.
 
+Entries 2425-2869 were added in December 2026 after comparing this catalog with
+[PS Vita Alive Store (PSVitaAlive)](https://github.com/VegettoSan/PSVitaAlive).
+Their descriptions and requirements are adapted from the PSVitaAlive homebrew
+catalog by its contributors, licensed under
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Modifications:
+shortened, cleaned of markup, partly rewritten or translated. Repositories,
+title ids and icons were read from each project's own GitHub release.
+
 ## How the build works
 
 `tools/build_catalog.py`, on a schedule and on every push:
