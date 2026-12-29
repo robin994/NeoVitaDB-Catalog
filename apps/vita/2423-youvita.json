@@ -1,0 +1,22 @@
+{
+  "id": 2423,
+  "name": "YouVita",
+  "author": "vitaenterprise",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "YOUV00001",
+  "repo": "vitaenterprise/youvita",
+  "asset": "youvita-*.vpk",
+  "prerelease": false,
+  "icon": "2423-youvita.png",
+  "description": "YouVita is an unofficial YouTube client built for the PS Vita: it looks like part of the system and works with buttons only or touch only.\nIt plays video at up to 720p and 60 fps with the console's hardware decoder, next to the list it came from or in full screen. It has Home, search with its own keyboard and suggestions, channels, comments, saved videos, history, subtitles, speed and quality options.\nNo Google account and no companion server: subscriptions are stored on the console and can be imported from Google Takeout or NewPipe. Plugins add colours, Home rows, languages and small scripts such as SponsorBlock. In English, Spanish and Portuguese.\nNo live streams, Shorts or Google sign-in. Tested on a PS Vita 2000 with firmware 3.60; PS TV is untested. Its video engine is based on VivoTube (MIT).",
+  "requirements": "Enable Unsafe Homebrew in HENkaku Settings. Internet connection.",
+  "screenshots": [
+    "screenshots/2423-1.png",
+    "screenshots/2423-2.png",
+    "screenshots/2423-3.png",
+    "screenshots/2423-4.png"
+  ],
+  "trophies": false,
+  "ai": true
+}
