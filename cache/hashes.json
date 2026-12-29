@@ -11646,6 +11646,11 @@
     "hash": "d588f1b557ba2cec0e855852c4815d19",
     "hash2": ""
   },
+  "direct:https://archive.org/download/psvitaalive-opennow-vita/opennow-vita%20v0.3.6.vpk": {
+    "folder": "",
+    "hash": "d79e315e2badf9fb356b42b64049d5cc",
+    "hash2": ""
+  },
   "direct:https://archive.org/download/psxfunkin.-7z/Old%20Versions/PSXFunkin.zip": {
     "folder": "PSXFunkin",
     "hash": "ca8a54ae7735a75052af607f6748adb3",
@@ -16455,6 +16460,11 @@
     "folder": "",
     "hash": "8c62ed300ad7024a8721a82bc5221f82",
     "hash2": "60a241d90b580d16d80252017819ce64"
+  },
+  "direct:https://github.com/DrDecki/VitaDBtoo-db/releases/download/mirror/513-asteroidsvh.VPK": {
+    "folder": "",
+    "hash": "0c91c430c618744af1f84c6e84f68c93",
+    "hash2": "db75909cf1589812a474b2200e8c0e0b"
   },
   "direct:https://github.com/DrDecki/VitaDBtoo-db/releases/download/mirror/514-Bot-R.vpk": {
     "folder": "",
