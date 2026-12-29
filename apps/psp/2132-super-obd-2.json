@@ -1,0 +1,21 @@
+{
+  "id": 2132,
+  "name": "Super OBD 2",
+  "author": "oslov83",
+  "category": "utility",
+  "platform": "psp",
+  "repo": "oslov83/super-obd2",
+  "asset": "SuperOBD2-PSP.zip",
+  "prerelease": false,
+  "icon": "2132-super-obd-2.png",
+  "description": "Car diagnostics over an ELM327 OBD-II Wi-Fi adapter. Reads and clears fault codes, shows live data with graphs, gauges you can rearrange, a shift light and 0-100 / quarter mile timers. A built-in simulator lets you try it without a car. Seven languages.\nWarning: the shift light flashes the screen, it can be turned off in SETUP. Do not operate the console while driving.",
+  "requirements": "ELM327 OBD-II adapter with Wi-Fi (Bluetooth adapters are not supported). The PSP cannot join WPA2 networks. Save the network in the PSP settings first.",
+  "screenshots": [
+    "screenshots/2132-1.png",
+    "screenshots/2132-2.png",
+    "screenshots/2132-3.png",
+    "screenshots/2132-4.png"
+  ],
+  "trophies": false,
+  "ai": true
+}
