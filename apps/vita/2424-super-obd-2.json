@@ -18,5 +18,6 @@
     "screenshots/2424-4.png"
   ],
   "trophies": false,
-  "ai": true
+  "ai": true,
+  "trusted": false
 }
