@@ -1,0 +1,19 @@
+{
+  "id": 2456,
+  "name": "AutoPlugin Rt:3",
+  "author": "SilverCrow",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "RTAP00001",
+  "repo": "SilverCrow2323/AutoPlugin-Rt3",
+  "asset": "AutoPluginRt3-*-standard.vpk",
+  "prerelease": false,
+  "icon": "2456-autoplugin-rt-3.png",
+  "description": "Installs, updates and repairs the plugins of your PS Vita from one app, with a check before anything is written.",
+  "requirements": "- Ensō or HENkaku, with unsafe homebrew enabled\n- Plugin files are downloaded when you install them\n- Plugins can stop the console from starting: keep a copy of config.txt, and hold L at start to skip them",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "ai_assisted": true,
+  "trusted": false
+}

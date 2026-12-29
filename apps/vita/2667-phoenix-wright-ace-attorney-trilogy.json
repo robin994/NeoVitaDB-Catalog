@@ -1,0 +1,19 @@
+{
+  "id": 2667,
+  "name": "Phoenix Wright: Ace Attorney Trilogy",
+  "author": "RetroBoy",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "OBJECTION",
+  "repo": "BekaLife08/Phoenix-Wright-Ace-Attorney-Trilogy-Port-to-PS-Vita",
+  "asset": "*.vpk",
+  "prerelease": true,
+  "icon": "2667-phoenix-wright-ace-attorney-trilogy.png",
+  "description": "PS Vita port of Phoenix Wright: Ace Attorney Trilogy, made from the decompiled PC remake.",
+  "requirements": "Basic plugins like kubridge and libsharcccg. You also need NoTrpDrm to make the unofficial trophies work. But you wouldn't be able to sync your trophies to your PSN account.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "ai_assisted": true,
+  "trusted": false
+}

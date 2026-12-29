@@ -1,0 +1,18 @@
+{
+  "id": 2536,
+  "name": "Extreme Racers",
+  "author": "mctery",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "ERACERS01",
+  "repo": "mctery/extreme-racers-vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2536-extreme-racers.png",
+  "description": "Unofficial PS Vita port of Extreme Racers (2008), with GameTop installer included.\nA 2008 Windows racing game from GameTop. Race three laps against five rivals across five tracks with five cars and nitro boost, unlocking new tracks and cars in a ten-race championship. Game Files include the extreme_racers.exe installer required for setup.",
+  "requirements": "HENkaku/Enso + VitaShell, install VPK, put extreme_racers.exe in ux0:data/ExtremeRacers/ (auto-unpacks on first run, ~45 MB extra free space; PC folder with game.exe also works). Optional: CapUnlocker.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

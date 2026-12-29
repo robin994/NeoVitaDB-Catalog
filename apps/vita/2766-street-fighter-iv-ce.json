@@ -1,0 +1,18 @@
+{
+  "id": 2766,
+  "name": "Street Fighter IV CE",
+  "author": "frangarcj",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "SF4CE0000",
+  "repo": "frangarcj/sf4ce_vita",
+  "asset": "*.vpk",
+  "prerelease": true,
+  "icon": "2766-street-fighter-iv-ce.png",
+  "description": "Port of Street Fighter IV CE (Android) for the PS Vita.",
+  "requirements": "- kubridge.skprx\n- fd_fix.skprx\n- libshacccg.suprx",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

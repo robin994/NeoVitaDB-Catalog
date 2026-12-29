@@ -1,0 +1,18 @@
+{
+  "id": 2572,
+  "name": "Half-Life 2",
+  "author": "LargeVegetable",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "SRCV00001",
+  "repo": "LargeVegetable/source-engine",
+  "asset": "hl2_vita-*.zip",
+  "prerelease": false,
+  "icon": "2572-half-life-2.png",
+  "description": "Half-Life 2 for PS Vita: an unofficial port based on nillerusr's Source engine.",
+  "requirements": "- A PS Vita or PS TV running HENkaku or Ensō. Tested on a PS Vita on firmware 3.65, not yet on a PS TV; for other firmwares, see 'Known issues'.\n- kubridge v0.3.1_hotfix (bythos14's) as a kernel plugin.\n- libshacccg.suprx, extracted on your Vita with ShaRKBR33D.\nHalf-Life 2 from Steam, on the Pre-20th Anniversary build (the Steam beta steam_legacy). Files from the current anniversary build don't work.\n- About 3.9 GB free on ux0 for the hl2 and platform folders.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

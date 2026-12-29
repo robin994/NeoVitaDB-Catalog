@@ -1,0 +1,18 @@
+{
+  "id": 2857,
+  "name": "Wolff's Store",
+  "author": "WolffsRoom",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "WFFS00042",
+  "repo": "WolffsRoom/WolffsStore",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2857-wolffs-store.png",
+  "description": "Official Wolff's Room client for PS Vita and PS TV: browse and install the author's releases on the console.",
+  "requirements": "",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

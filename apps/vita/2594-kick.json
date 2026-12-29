@@ -1,0 +1,18 @@
+{
+  "id": 2594,
+  "name": "Kick",
+  "author": "xbnjx",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "KICK00001",
+  "repo": "xbnjx/kick_vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2594-kick.png",
+  "description": "Unofficial native Kick client for PlayStation Vita and PlayStation TV, written in C with VitaSDK.",
+  "requirements": "- Opción 'Activar homebrew no seguro' (Enable Unsafe Homebrew) habilitada en Ajustes > Ajustes de HENkaku.\n- Entra en Ajustes de HENkaku y asegúrate de que la casilla 'Activar homebrew no seguro' (Enable Unsafe Homebrew) esté marcada. Esto es indispensable para que las aplicaciones multimedia puedan acceder a las funciones de red y aceleración de video por hardware.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

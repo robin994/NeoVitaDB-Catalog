@@ -1,0 +1,19 @@
+{
+  "id": 2559,
+  "name": "GITS: SAC First Assault",
+  "author": "arielxflores",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "GITS00001",
+  "repo": "arielxflores/gitsfa-vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2559-gits-sac-first-assault.png",
+  "description": "Unofficial PS Vita version of Ghost in the Shell: Stand Alone Complex - First Assault Online (offline, bots, multiplayer).\nAn unofficial, fan-made PS Vita version of Ghost in the Shell: Stand Alone Complex - First Assault Online, the PC shooter whose servers closed in 2017. It is a new engine written for the Vita (VitaSDK + vitaGL) that plays the game's content offline, with bots, and with other Vitas over ad-hoc, Wi-Fi or the internet.",
+  "requirements": "- libshacccg.suprx in ur0:data/\n- our own install of the PC game (its Game Files folder with Data/map.dat, model.dat, ...).",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "ai_assisted": true,
+  "trusted": false
+}

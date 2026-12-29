@@ -1,0 +1,18 @@
+{
+  "id": 2472,
+  "name": "Block Puzzle Torture",
+  "author": "PacmanicS",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "BLKPUZPAC",
+  "repo": "pacmanics/Block-Puzzle-Torture-PSVita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2472-block-puzzle-torture.png",
+  "description": "A native PS Vita port of a browser puzzle game about filling the board without gaps.\nFit blocks into the board without leaving gaps. Cut pieces when you need a different shape, and unlock Bin puzzles at level 20. Play with touch or physical controls. Original game by Hyeomgyu; PS Vita edition by PacmanicS. Free to download and play.",
+  "requirements": "Homebrew-enabled PS Vita. No separate game data required.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

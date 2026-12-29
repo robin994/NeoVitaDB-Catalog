@@ -1,0 +1,18 @@
+{
+  "id": 2809,
+  "name": "Vita Auto",
+  "author": "Gavin Walsh",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "VITAUTO01",
+  "repo": "Gavwalsh15/Vita_Auto",
+  "asset": "vita-auto-*-quiet.zip",
+  "prerelease": false,
+  "icon": "2809-vita-auto.png",
+  "description": "Connect a phone to your PS Vita as an in-car display.\nSupports Android Auto. Uses the companion USB kernel plugin and a powered OTG setup.",
+  "requirements": "Requires a homebrew-enabled Vita with unsafe homebrew enabled, powered USB OTG, and the Vita Auto USB kernel plugin. Reboot after the plugin is installed. The user-mode companion is loaded from inside the VPK.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

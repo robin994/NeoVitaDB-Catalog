@@ -1,0 +1,19 @@
+{
+  "id": 2742,
+  "name": "Silent Hill 2",
+  "author": "AngeloGalav",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "SHIL00002",
+  "repo": "AngeloGalav/sh2-vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2742-silent-hill-2.png",
+  "description": "A native PS Vita port of the PC Director's Cut, with menus that follow the original.",
+  "requirements": "- libshacccg.suprx\n- the PC release of Silent Hill 2: Director's Cut, with the Enhanced Edition installed: it is required, and the executable has to be the Director's Cut, whose tables the converters read",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "ai_assisted": true,
+  "trusted": false
+}

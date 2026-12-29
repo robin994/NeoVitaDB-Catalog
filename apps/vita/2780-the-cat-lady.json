@@ -1,0 +1,18 @@
+{
+  "id": 2780,
+  "name": "The Cat Lady",
+  "author": "LK.Alerdate",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "CATLADY01",
+  "repo": "Jack-Rothy/the-cat-lady-psvita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2780-the-cat-lady.png",
+  "description": "A native PS Vita port of The Cat Lady (AGS 3.6.3.17 + SDL2).",
+  "requirements": "- No game assets included — you must supply the data from your own legally purchased PC copy.\n- TheCatLady.vpk — the game application (required; contains no game data).\n- Install TheCatLady.vpk and copy your own PC game data to ux0:data/TheCatLady/game/ (see README).\n- Extract TheCatLady-ChinesePack.zip and copy German.tra and agsfnt0.ttf … agsfnt13.ttf into ux0:data/TheCatLady/game/ (overwrite existing files).\n- You must supply the game data from your own legally purchased PC copy to run this port.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

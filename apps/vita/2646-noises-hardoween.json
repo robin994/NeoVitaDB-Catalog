@@ -1,0 +1,18 @@
+{
+  "id": 2646,
+  "name": "Noise's Hardoween",
+  "author": "WolffsRoom",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "PTNHW0001",
+  "repo": "WolffsRoom/PizzaTowerNoisesHardoween",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2646-noises-hardoween.png",
+  "description": "Pizza Tower (Noise's Hardoween Demo) port to PS Vita.",
+  "requirements": "- This repository and its releases do not include Pizza Tower's proprietary game data. You must obtain the free demo from Noise's Hardoween by Pizza Tower Fan (https://pizza-t0w3rfan.itch.io/noises-hardoween). The VPK cannot run by itself: the user's data.win must be copied to the Vita.\n- A PlayStation Vita running HENkaku / Enso on firmware 3.60 or 3.65;\n- kubridge (https://github.com/bythos14/kubridge) plugin installed;\n- FdFix (https://github.com/TheOfficialFloW/FdFix) plugin installed (or equivalent rePatch file-descriptor handling);\n- You will need both the Vita port VPK and the original PC demo game files:",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

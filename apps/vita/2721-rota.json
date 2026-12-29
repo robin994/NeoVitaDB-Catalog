@@ -1,0 +1,18 @@
+{
+  "id": 2721,
+  "name": "Rota",
+  "author": "ergot-lef",
+  "category": "game",
+  "platform": "vita",
+  "titleid": "ROTA00001",
+  "repo": "ergot-lef/rota",
+  "asset": "*.vpk",
+  "prerelease": true,
+  "icon": "2721-rota.png",
+  "description": "A 2026-style Plague Inc.-like for the PS Vita (homebrew, vita2d). You are the chaos: a randomly drawn strain (virus, rogue AI, crazy crypto, rumour, bank run) spreads across the real world map while the world tries to stop you. On top of that sits an AdVenture Capitalist-style idle layer: chaos generators with racing progress bars, milestones, managers and prestige between runs.",
+  "requirements": "",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

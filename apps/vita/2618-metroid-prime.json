@@ -1,0 +1,19 @@
+{
+  "id": 2618,
+  "name": "Metroid Prime",
+  "author": "CuriousFox446",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "MPPT00001",
+  "repo": "CuriousFox446/Metroid-Prime-Vita-Port",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2618-metroid-prime.png",
+  "description": "A port of Metroid Prime for the PS Vita based on Odrannnn's MetroidPrimePort",
+  "requirements": "- libshacccg.suprx in ur0:data/.\n- Recommended: CapUnlocker. It opens the Vita's fourth CPU core to games.\n- Your own Metroid Prime GameCube disc image, as a plain .iso or .gcm.\n- About 1.6 GB free on ux0:",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "ai_assisted": true,
+  "trusted": false
+}

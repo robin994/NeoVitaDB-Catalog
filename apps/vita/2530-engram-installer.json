@@ -1,0 +1,18 @@
+{
+  "id": 2530,
+  "name": "Engram Installer",
+  "author": "chazzarchibald-ops",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "ENGR00001",
+  "repo": "chazzarchibald-ops/engram-vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2530-engram-installer.png",
+  "description": "Customize the Vita home screen, lock screen, animations, and fonts.\nEngram adds home-screen effects and custom fonts throughout the system, including the on-screen keyboard. It also brings a lock-screen music player with visualizer, album artwork in the quick menu, loading animations, and a Google Fonts browser in the installer.",
+  "requirements": "- Supported by the developer on retail firmware 3.60 and 3.65 with HENkaku Ensō.\n- Install the VPK, open Engram Installer, select Install or update Engram, and restart. Both Engram plugins are included; the installer backs up the previous taiHEN configuration.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

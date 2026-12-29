@@ -1,0 +1,18 @@
+{
+  "id": 2625,
+  "name": "mofa-vita - Witch on the Holy Night",
+  "author": "ATSPwang618, lisen (SpriteLisen), DeQxJ00",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "KNIF00540",
+  "repo": "ATSPwang618/mofa-vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2625-mofa-vita-witch-on-the-holy-night.png",
+  "description": "Unofficial PS Vita port of Witch on the Holy Night. Version 1.23 adds English and Japanese language switching. English is included with the main assets; Japanese requires separate story and UI add-ons. Requires the matching three-volume PAK set.",
+  "requirements": "A homebrew-enabled PS Vita with ur0:data/libshacccg.suprx already installed. Install the 1.23 VPK and the matching three-volume PAK asset set (data00.pak, data01.pak and data02.pak) under ux0:data/WitchontheHolyNight/assets/. Installing the VPK alone is not sufficient.\nThe main asset set includes Simplified Chinese and English. Japanese language switching also requires the separately built language-ja.mrg and language-ja-ui add-ons beside assets/. See the linked asset preparation guide. Back up saves before replacing assets and keep the parent directory, which contains saves and settings.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

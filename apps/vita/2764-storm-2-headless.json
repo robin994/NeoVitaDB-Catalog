@@ -1,0 +1,18 @@
+{
+  "id": 2764,
+  "name": "Storm 2 (headless)",
+  "author": "Kruvyy",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "RXGT00006",
+  "repo": "Kruvyy/naruto-storm2-vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2764-storm-2-headless.png",
+  "description": "Port of Naruto Shippuden: Ultimate Ninja Storm 2 (Xbox 360 version) to PlayStation Vita / PS TV via HENkaku / Vita3K.",
+  "requirements": "- The original game assets are not included — you must own a legal copy of the game.\n- Original game assets (extracted from Xbox 360 version)",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

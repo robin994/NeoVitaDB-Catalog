@@ -1,0 +1,18 @@
+{
+  "id": 2517,
+  "name": "Dragon Quest IV",
+  "author": "frangarcj",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "DQIVN0001",
+  "repo": "frangarcj/dqiv_vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2517-dragon-quest-iv.png",
+  "description": "Dragon Quest IV (Android) native Unity-free port for PS Vita\nA port of Dragon Quest IV: Chapters of the Chosen (Android) for the PlayStation Vita, based on the original ARMv7 game. Like FF3 Vita and FF6 Vita, it loads the Android game files instead of including them in the download. Everything the Unity engine did is reimplemented natively. You'll need your own copy of the game.",
+  "requirements": "- A port of Dragon Quest IV: Chapters of the Chosen (Android) for the PlayStation Vita, based on the original ARMv7 game. Like FF3 Vita (https://github.com/frangarcj/ff3_vita) and FF6 Vita (https://github.com/frangarcj/ff6_vita), it loads the Android game files instead of including them in the download. Everything the Unity engine did is reimplemented natively. You'll need your own copy of the game.\n- Install kubridge (https://github.com/bythos14/kubridge/releases/) and FdFix (https://github.com/TheOfficialFloW/FdFix/releases/) in your Vita's active taiHEN plugins folder. Add them under KERNEL in config.txt, adjusting the paths if necessary:\n- Note: If you already use rePatch, don't install FdFix.\n- Copy the contents of the converted folder to ux0:data/dqiv/ on your Vita. It's about 380 MB in total.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

@@ -1,0 +1,18 @@
+{
+  "id": 2770,
+  "name": "Super Mario Galaxy",
+  "author": "CBOC-Vita-Lab",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "SMGV00001",
+  "repo": "CBOC-Vita-Lab/galaxy-vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2770-super-mario-galaxy.png",
+  "description": "Super Mario Galaxy, running natively on PS Vita. Rear touch Star Bit aiming, touch and tilt controls.\nThis is Super Mario Galaxy running natively on a PS Vita. There's no emulator and no streaming involved: the game itself was rebuilt to run on the Vita's own processor and graphics chip.",
+  "requirements": "- ur0:data/libshacccg.suprx\n- You'll need your own copy of the game (Wii, USA, RMGE01).",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

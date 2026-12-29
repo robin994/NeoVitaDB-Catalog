@@ -1,0 +1,18 @@
+{
+  "id": 2434,
+  "name": "Alien Hominid",
+  "author": "Jah Jah",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "AHHD00001",
+  "repo": "unclejahjah/ahhd-vita",
+  "asset": "*.vpk",
+  "prerelease": true,
+  "icon": "2434-alien-hominid.png",
+  "description": "Alien Hominid Vita\nA native PS Vita port of Alien Hominid HD. It runs the game's own Flash content and ActionScript from your copy of the game on a PS Vita, at 60 fps.",
+  "requirements": "- You need your own copy of Alien Hominid HD; see the README for the data files to copy.\n- No game data is included, and none may ever be committed (see .gitignore). You need your own copy of Alien Hominid HD. The app reads the data files from it at runtime.\n- You need a PS Vita with HENkaku or Ensō and VitaShell, plus your own copy of Alien Hominid HD on a PC. The Steam release is the one this was tested with.\n- Copy the VPK to the Vita, for example to ux0:downloads/.\n- What is sent: a random player ID made on your Vita (player_id.txt), your Vita account name (first 16 characters), the difficulty, the score and the time. To stay off the board, put an empty file named offline in ux0:data/AlienHominidHD/.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

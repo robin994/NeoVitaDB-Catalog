@@ -1,0 +1,18 @@
+{
+  "id": 2497,
+  "name": "Conociendo Hokkaido",
+  "author": "Bunkai",
+  "category": "game",
+  "platform": "vita",
+  "titleid": "BUNKAI008",
+  "repo": "Bunkai9448/ConociendoHokkaido_renpyVita",
+  "asset": "*.vpk",
+  "prerelease": true,
+  "icon": "2497-conociendo-hokkaido.png",
+  "description": "A Visual Novel Demo for PS Vita made with Ren'Py and the Ren'Py PSVita Distribution Tool",
+  "requirements": "",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

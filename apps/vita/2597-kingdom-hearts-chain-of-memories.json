@@ -1,0 +1,18 @@
+{
+  "id": 2597,
+  "name": "Kingdom Hearts: Chain of Memories",
+  "author": "ggdrn",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "KHCOM0001",
+  "repo": "ggdrn/KH_COM_VITA",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2597-kingdom-hearts-chain-of-memories.png",
+  "description": "Kingdom Hearts: Chain of Memories decomp port to vita\nA native PS Vita port of Kingdom Hearts: Chain of Memories (Game Boy Advance), built on top of the community decompilation of the game (Pheenoh/khcom).",
+  "requirements": "- Copy your own ROM dump to ux0:data/khcom/ (rom.gba or any .gba name):\n- it must end up at ur0:data/libshacccg.suprx. It is Sony software and is not distributed here.\n- functions the port needs, and the handler stays off with them. If ux0:tai/config.txt exists, taiHEN\n- Copy your own ROM dump of Kingdom Hearts: Chain of Memories to ux0:data/khcom/rom.gba\n- Your own ROM dump: Kingdom Hearts: Chain of Memories (USA), B8CE, SHA-1",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

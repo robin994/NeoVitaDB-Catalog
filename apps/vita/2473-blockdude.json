@@ -1,0 +1,18 @@
+{
+  "id": 2473,
+  "name": "Blockdude",
+  "author": "Willems Davy",
+  "category": "game",
+  "platform": "vita",
+  "titleid": "JOYR00003",
+  "repo": "joyrider3774/blockdude_embedded",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2473-blockdude.png",
+  "description": "Blokdude is a remake of the well known TI Caluculator game from Brandon Sterner as well as the blockman game from Soleau Software. This version of the game is based on the GP2X port of blockdude i made over a decade ago.",
+  "requirements": "",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

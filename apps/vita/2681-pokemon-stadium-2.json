@@ -1,0 +1,19 @@
+{
+  "id": 2681,
+  "name": "Pokémon Stadium 2",
+  "author": "Akiko Kumagara",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "PS2P00001",
+  "repo": "AkikoKumagara/GSBall",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2681-pokemon-stadium-2.png",
+  "description": "Port of the Nintendo 64 classic to PS Vita hardware.\nExperience the Nintendo 64 classic game on your PS Vita hardware for the first time with upscaled 3D graphics, native rendering, and native code!\nFeatures include: Functional Game Boy (Transfer Pak) support, multiplayer (LAN/AD-HOC/ONLINE), and much more!",
+  "requirements": "libshacccg.suprx (required), Game Files in ux0:data/GSBall-Vita/",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "ai_assisted": true,
+  "trusted": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": 2724,
+  "name": "RuffleLoader",
+  "author": "KiddRwxSsj",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "RUFFLELDR",
+  "repo": "KiddRwxSsj/ruffleloader",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2724-ruffleloader.png",
+  "description": "Flash game launcher and custom input mapper for Ruffle on PS Vita.\nRuffleLoader is a lightweight terminal-based GUI for the PS Vita. It automates the process of loading .swf files into the Ruffle emulator and allows users to create persistent, per-game control mappings using the console's physical buttons.",
+  "requirements": "- A modded PS Vita (HENkaku/Enso).\n- Games must be placed in ux0:data/FlashGames/.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "ai_assisted": true,
+  "trusted": false
+}

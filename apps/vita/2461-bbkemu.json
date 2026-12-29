@@ -1,0 +1,18 @@
+{
+  "id": 2461,
+  "name": "BBKEmu",
+  "author": "KoWming",
+  "category": "emulator",
+  "platform": "vita",
+  "titleid": "BBKE00001",
+  "repo": "KoWming/BBKEmu-Vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2461-bbkemu.png",
+  "description": "Emulator of the BBK A4980/A4988 electronic dictionaries, ported natively to PS Vita in Rust.",
+  "requirements": "- Vita3K 模拟器：通过菜单 File → Install .vpk 选择下载的 .vpk 文件安装。覆盖升级不会清除 ux0:/data/bbkemu/ 下的游戏、配置与存档。",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

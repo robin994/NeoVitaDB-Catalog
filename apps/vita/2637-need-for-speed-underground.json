@@ -1,0 +1,18 @@
+{
+  "id": 2637,
+  "name": "Need for Speed Underground",
+  "author": "NDRW",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "NFSUG1VTA",
+  "repo": "NDRWhun/UG1VITA",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2637-need-for-speed-underground.png",
+  "description": "Need for Speed Underground, on the PS Vita\nA fan port of the PC version of Need for Speed Underground (2003, US and European versions)",
+  "requirements": "- Need for Speed Underground for PC, US or European, version 1.4 (your own copy)\n- The game's Speed.exe must have the no-DVD patch applied\n- PS Vita with HENkaku / Ensō and VitaShell\n- About 1.5 GB free on the memory card\n- Overclocking is mandatory, for example with PSVshell\n- CapUnlocker is highly recommended",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

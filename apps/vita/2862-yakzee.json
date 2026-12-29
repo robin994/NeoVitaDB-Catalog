@@ -1,0 +1,18 @@
+{
+  "id": 2862,
+  "name": "Yakzee",
+  "author": "dragaron",
+  "category": "game",
+  "platform": "vita",
+  "titleid": "YAKZEE000",
+  "repo": "dragaron/Yakzee",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2862-yakzee.png",
+  "description": "A dice and scorecard game for PS Vita.\nRoll dice and choose scoring combinations on a Yahtzee-style scorecard.",
+  "requirements": "Install on a homebrew-enabled PS Vita.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

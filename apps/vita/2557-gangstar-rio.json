@@ -1,0 +1,18 @@
+{
+  "id": 2557,
+  "name": "Gangstar Rio",
+  "author": "Breno Vitório",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "G4HM00001",
+  "repo": "brenu/gangstar-rio-vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2557-gangstar-rio.png",
+  "description": "Gangstar Rio: City of Saints for PlayStation Vita, using the Android ARMv7 version of the game.",
+  "requirements": "",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

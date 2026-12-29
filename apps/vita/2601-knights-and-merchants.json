@@ -1,0 +1,18 @@
+{
+  "id": 2601,
+  "name": "Knights and Merchants",
+  "author": "podlezlpetzr",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "KAMR00001",
+  "repo": "podlezlpetzr/Kinghts-and-Merchants-PSVita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2601-knights-and-merchants.png",
+  "description": "New game engine for Knights and Merchants, written in C++ for the PS Vita. It reads the files of your own copy of the game.",
+  "requirements": "- Settings > Game > Online update. No game data is published here: the game needs your own",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

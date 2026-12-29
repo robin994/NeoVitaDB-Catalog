@@ -1,0 +1,18 @@
+{
+  "id": 2651,
+  "name": "Onemenu for Psvita",
+  "author": "OneLua",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "1MENUVITA",
+  "repo": "ONElua/ONEMenu-for-PSVita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2651-onemenu-for-psvita.png",
+  "description": "OneMenu for PSVita is a simple to use UI which separates the installed games and apps into categories.",
+  "requirements": "- Installing/uninstalling apps/games, vpks (Including Nonpdrm content, you have to install the plugin Nonpdrm).\n- Update the database without lose the IconLayout, very usefull to install PSM games (You have to install the plugins nopsdrm and nonpdrm).\n- Reload Content: Allows to install games in ux0:app (Thanks the plugin Nonpdrm from TheFloW)\n- Reload Content: Allows to install games in ux0:app (Thanks the plugin Nonpdrm from TheFloW)",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

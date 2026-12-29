@@ -1,0 +1,18 @@
+{
+  "id": 2801,
+  "name": "uDraw Vita Sender",
+  "author": "ChopNautilus",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "UDRW00001",
+  "repo": "ChopNautilus/uDraw-GameTablet-Network-Bridge",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2801-udraw-vita-sender.png",
+  "description": "Wireless uDraw GameTablet bridge useing Raspberry Pi Pico 2 W, with PC or PS Vita sernders.\nAn open-source project that brings a THQ uDraw GameTablet for PlayStation 3 back to life by using a Raspberry Pi Pico 2 W as a USB HID receiver and either a Windows PC or a PlayStation Vita as the network input device.",
+  "requirements": "",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

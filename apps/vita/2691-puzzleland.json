@@ -1,0 +1,18 @@
+{
+  "id": 2691,
+  "name": "Puzzleland",
+  "author": "Willems Davy",
+  "category": "game",
+  "platform": "vita",
+  "titleid": "JOYR00008",
+  "repo": "joyrider3774/puzzleland_embedded",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2691-puzzleland.png",
+  "description": "Puzzle Land is a remake of the gameboy game Daedalian opus also known as puzzle road in japan for embedded systems, consoles and handhelds\nPuzzle Land is a remake of the Game Boy game Daedalian Opus, known as Puzzle Road in Japan. The gameplay and the levels are the same, the graphics and the sounds are not. It is a tribute to a game I spent endless hours playing as a child. This version runs on the small handhelds and consoles listed below, and on Windows.",
+  "requirements": "",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

@@ -1,0 +1,18 @@
+{
+  "id": 2779,
+  "name": "Tensy",
+  "author": "ROllerozxa",
+  "category": "game",
+  "platform": "vita",
+  "titleid": "OZXA00010",
+  "repo": "rollerozxa/tensy",
+  "asset": "*.vpk",
+  "prerelease": true,
+  "icon": "2779-tensy.png",
+  "description": "Select numbers that sum to ten\nA simple but addictive puzzle game. Your mission is to match numbers such that they add up to 10. Simply click and drag with your mouse or tap and drag on mobile to make a selection and make sure the numbers add up to 10!",
+  "requirements": "",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

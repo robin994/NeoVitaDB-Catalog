@@ -1,0 +1,18 @@
+{
+  "id": 2445,
+  "name": "Animal Crossing: Wild World",
+  "author": "ayarmz",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "ACWW00001",
+  "repo": "ayarmz/acww-Vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2445-animal-crossing-wild-world.png",
+  "description": "Native Vita port of Animal Crossing : Wild World (DS), based of the decompilation\nNative port running on 60fps, 960 × 544 pixels, multi-lang,ds save support and with a single screen layout.\nVarious qol features and vita specific ones like a sky camera.\nPut your own PAL acww.nds rom under data/acww\n(US rom also supported but its missing the pal languages)",
+  "requirements": "- Required: the CapUnlocker kernel plugin, which lets the game use the Vita's fourth CPU core.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": true,
+  "trusted": false
+}

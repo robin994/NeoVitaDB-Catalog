@@ -1,0 +1,18 @@
+{
+  "id": 2543,
+  "name": "Five Nights at Freddy's 3",
+  "author": "noxgp",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "FNAF30003",
+  "repo": "noxgp/fnaf3_ps_vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2543-five-nights-at-freddys-3.png",
+  "description": "Unofficial native PS Vita port of Five Nights at Freddy's 3 (Android 2.0.4).\nAn unofficial PS Vita port of Five Nights at Freddy's 3 (Android version 2.0.4).",
+  "requirements": "- This VPK contains no game files. You need your own copy of the FNaF 3 Android APK (version 2.0.4). If you already have ux0:data/fnaf3/game from v1.0.0, just install the new VPK over the old one.\n- Copy the folder fnaf3_data/game to ux0:data/fnaf3/, so you have ux0:data/fnaf3/game/game.ccn.\n- This repository contains no game files. You need your own legally obtained copy of the FNaF 3 Android APK.\n- You need a Vita with HENkaku/Ensō and VitaShell. You also need a PC with Python 3.8+.\n- Copy the data to the Vita. Copy the game folder to ux0:data/fnaf3/, so you end up with ux0:data/fnaf3/game/game.ccn.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

@@ -1,0 +1,18 @@
+{
+  "id": 2588,
+  "name": "Interspecies Cave",
+  "author": "Melody Bessinger",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "UDONGCAVE",
+  "repo": "me11yb3an/Interspecies-Cave-Vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2588-interspecies-cave.png",
+  "description": "Native PS Vita port of Udonge in Interspecies Cave (v1.03). Source, PC data converter, and installable VPK. Game data is not included.\nA split build of Udonge in Interspecies Cave for PS Vita. The VPK contains no playable game data: the player must convert their own Steam copy on a PC and copy the result to the Vita. No Unity runtime and no Unity Player are redistributed, and the developer's \"Made with Unity\" splash is not packaged.",
+  "requirements": "- DMR is required. Install DMR.skprx under KERNEL in ur0:tai/config.txt. See PLUGINS.txt.\n- The VPK contains no game data. Convert your own Steam copy before playing.\n- no playable game data: the player must convert their own Steam copy on a PC\n- README.md and PLUGINS.txt — description, install and plugin notes.\n- A PS Vita with HENkaku/Enso and VitaShell.\n- libshacccg.suprx extracted to ur0:/data/libshacccg.suprx (required by\n- ur0:tai/DMR.skprx under KERNEL in ur0:tai/config.txt. The port needs\n- The VPK and data folder contain no plugin files. DMR is required; install\n- in-game copy cannot drift. A per-launch plugin-status.txt report (requested",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

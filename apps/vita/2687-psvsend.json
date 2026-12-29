@@ -1,0 +1,18 @@
+{
+  "id": 2687,
+  "name": "PSVSend",
+  "author": "Eric Chan",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "PSVSEND01",
+  "repo": "LinuxMint-User/PSVSend",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2687-psvsend.png",
+  "description": "LocalSend-compatible client for PS Vita: exchange files with phones, PCs and other LocalSend devices on the same network.",
+  "requirements": "- This project is not affiliated with or endorsed by Sony or PlayStation. It requires a jailbroken console (e.g. HENkaku / Ensō) and must be used in compliance with local laws and platform terms. Use at your own risk; intended for lawful personal use only.\n- Developed and tested on HENkaku / Ensō 3.65. Other firmware / jailbreak versions (3.60, 3.68, 3.73, etc.) have not been individually verified. If you hit a problem, please open an issue with your firmware and jailbreak versions.\n- Copy psvsend.vpk to ux0:data/ on a jailbroken PS Vita.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

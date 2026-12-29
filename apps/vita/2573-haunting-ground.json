@@ -1,0 +1,18 @@
+{
+  "id": 2573,
+  "name": "Haunting Ground",
+  "author": "fenix",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "HGRD00001",
+  "repo": "fenixfelix/DEMENTOforVITA",
+  "asset": "*.vpk",
+  "prerelease": true,
+  "icon": "2573-haunting-ground.png",
+  "description": "Unofficial PS Vita port of Haunting Ground (PS2), built on OpenHuey. Beta. No game data included: you need your own USA copy.",
+  "requirements": "- ⚠️ No game data included. You need your own copy of the game (USA, SLUS-21075).\n- From your own game ISO, copy to ux0:data/hg/:\n- No game data included. Put your own DATA.CVM and SLUS_210.75 (USA disc) in ux0:data/hg/",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

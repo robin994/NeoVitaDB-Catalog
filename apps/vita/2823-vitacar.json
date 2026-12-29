@@ -1,0 +1,18 @@
+{
+  "id": 2823,
+  "name": "VitaCar",
+  "author": "inigosui",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "VCAR00001",
+  "repo": "inigosui/VitaCar",
+  "asset": "*.vpk",
+  "prerelease": true,
+  "icon": "2823-vitacar.png",
+  "description": "Use the Vita as a wireless companion display for a phone.",
+  "requirements": "Follow the developer’s setup instructions for your phone. Requires a shared 2.4 GHz network; iPhone setup can require the ESP32 bridge depending on the mode.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

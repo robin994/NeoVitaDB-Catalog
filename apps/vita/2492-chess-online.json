@@ -1,0 +1,19 @@
+{
+  "id": 2492,
+  "name": "Chess Online",
+  "author": "flowoverflow",
+  "category": "game",
+  "platform": "vita",
+  "titleid": "CHESSONL1",
+  "repo": "flowoverflow/chess-online-vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2492-chess-online.png",
+  "description": "Unofficial PS Vita chess app: its own engine, guest games on the Coolmath Games chess server, lessons, statistics, 18 languages\nAn unofficial homebrew chess app for the PlayStation Vita. Play the computer offline, or play people online as a guest.",
+  "requirements": "",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "ai_assisted": true,
+  "trusted": false
+}

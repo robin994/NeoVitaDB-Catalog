@@ -1,0 +1,18 @@
+{
+  "id": 2856,
+  "name": "Waternet",
+  "author": "Willems Davy",
+  "category": "game",
+  "platform": "vita",
+  "titleid": "JOYR00007",
+  "repo": "joyrider3774/waternet_embedded",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2856-waternet.png",
+  "description": "A Port of my waternet game to embedded systems, consoles and handhelds\nWaternet is a multiplatform puzzle game written for old consoles and handhelds like Game Boy (Color), Game Gear, Master System, Analogue Pocket and Mega Duck. This version runs on the small handhelds listed below and on Windows.",
+  "requirements": "",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

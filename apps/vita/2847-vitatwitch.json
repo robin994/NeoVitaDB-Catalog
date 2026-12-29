@@ -1,0 +1,18 @@
+{
+  "id": 2847,
+  "name": "VitaTwitch",
+  "author": "Dexlei",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "VTWI00001",
+  "repo": "Dexlei/VitaTwitch",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2847-vitatwitch.png",
+  "description": "Twitch client for PS Vita: live streams, login, chat with 7TV emotes.\nNative Twitch client for PS Vita made with VitaSDK. Watch live streams with the hardware H.264/AAC decoders (480p, 720p and 720p60) with Twitch ads skipped, and log in with your Twitch account using a code on twitch.tv/activate (no password typed on the console).\nBrowse your followed channels, the most watched streams and search, with thumbnails. While watching, press Square to show the live chat with Twitch and 7TV emotes and badges (moderator, VIP, subscriber...).\nInterface in Spanish. A diagnostic log is written to ux0:data/VitaTwitch/log.txt.",
+  "requirements": "- Wi-Fi connection",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

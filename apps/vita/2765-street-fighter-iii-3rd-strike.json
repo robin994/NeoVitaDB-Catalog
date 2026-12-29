@@ -1,0 +1,18 @@
+{
+  "id": 2765,
+  "name": "Street Fighter III: 3rd Strike",
+  "author": "Jah Jah",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "TSXV00001",
+  "repo": "unclejahjah/sf3-vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2765-street-fighter-iii-3rd-strike.png",
+  "description": "Street Fighter 3rd Strike Native Vita Port\nA native PS Vita and PS TV port of Street Fighter III: 3rd Strike – Fight for the Future, built on 3SX, the C decompilation of the PlayStation 2 version by the crowded-street team.",
+  "requirements": "- SF33RD.AFS (about 642 MB) from your own PS2 disc, see below\n- About 650 MB on ux0:",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

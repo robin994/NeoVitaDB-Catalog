@@ -1,0 +1,18 @@
+{
+  "id": 2855,
+  "name": "Vreed",
+  "author": "ocelot-oss",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "VITARD001",
+  "repo": "ocelot-oss/Vreed",
+  "asset": "*.vpk",
+  "prerelease": true,
+  "icon": "2855-vreed.png",
+  "description": "Native EPUB and PDF reader for PS Vita, with a bookshelf, a paper or true-black theme and bookmarks.",
+  "requirements": "- Install Vreed.vpk with VitaShell, then launch once to create ux0:/data/VitaReader/books/. Put EPUB/PDF files there and press Triangle in the library to refresh. Updates preserve the existing title ID and data directory.\n- Bookmark screenshot is disabled by default (Français: Capture sur signet). Enable it in reading settings to save a PNG when placing a bookmark. Captures go into ux0:/data/Vreed/screenshots/, created automatically: 960×544 in landscape, or upright 544×960 in portrait. Existing captures are retained when a bookmark is removed. A screenshot failure does not discard a successfully saved bookmark.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

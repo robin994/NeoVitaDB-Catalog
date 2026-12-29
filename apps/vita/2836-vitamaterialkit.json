@@ -1,0 +1,18 @@
+{
+  "id": 2836,
+  "name": "VitaMaterialKit",
+  "author": "AppleIo",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "MKIT00001",
+  "repo": "Applelo/VitaMaterialKit",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2836-vitamaterialkit.png",
+  "description": "C++ framework/boilerplate to create beautiful MaterialDesign app quickly and easily for PSVita",
+  "requirements": "",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

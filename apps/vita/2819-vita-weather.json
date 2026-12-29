@@ -1,0 +1,18 @@
+{
+  "id": 2819,
+  "name": "Vita Weather",
+  "author": "reallootfury",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "VWEA00001",
+  "repo": "reallootfury/vita-weather",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2819-vita-weather.png",
+  "description": "Weather forecasts on PS Vita.\nView current conditions and forecasts, with cached data available after the initial online lookup.",
+  "requirements": "Internet access for the first live forecast.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": true,
+  "trusted": false
+}

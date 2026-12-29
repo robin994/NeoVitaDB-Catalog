@@ -1,0 +1,18 @@
+{
+  "id": 2799,
+  "name": "Twitch",
+  "author": "xbnjx",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "TWTC00001",
+  "repo": "xbnjx/twitch_vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2799-twitch.png",
+  "description": "Unofficial native Twitch client for PlayStation Vita and PlayStation TV.",
+  "requirements": "- Entra en Ajustes de HENkaku y asegúrate de que la casilla 'Activar homebrew no seguro' (Enable Unsafe Homebrew) esté marcada. Esto es indispensable para que las aplicaciones multimedia puedan acceder a las funciones de red y aceleración de video por hardware.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

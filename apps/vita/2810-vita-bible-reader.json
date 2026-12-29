@@ -1,0 +1,19 @@
+{
+  "id": 2810,
+  "name": "Vita Bible Reader",
+  "author": "Eurycake",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "VBIB00001",
+  "repo": "Eurycake/Vita-Bible-Reader",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2810-vita-bible-reader.png",
+  "description": "Read, search and annotate Bible translations on PS Vita.",
+  "requirements": "Download an open-licensed translation in the app or import a compatible XML or text file; no translations are bundled.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "ai_assisted": true,
+  "trusted": false
+}

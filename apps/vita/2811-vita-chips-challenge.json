@@ -1,0 +1,18 @@
+{
+  "id": 2811,
+  "name": "Vita Chips Challenge",
+  "author": "TheGh0stShip",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "VITA00001",
+  "repo": "TheGh0stShip/VitaChipsChallenge",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2811-vita-chips-challenge.png",
+  "description": "Native PS Vita port of the Windows 3.x version of Chip's Challenge\nA native PS Vita port of the Microsoft Windows 3.x version of Chip's Challenge, rebuilt in C from the original 16-bit Windows program.",
+  "requirements": "- The VPK contains no game data. You need your own copy of the Windows release of Chip's Challenge.\n- Copy the resulting VitaChipsChallenge folder to ux0:data/.\n- The VPK contains no Chip's Challenge game data. You need the Windows 3.x\n- Copy that VitaChipsChallenge folder to ux0:data/ on the Vita, for",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

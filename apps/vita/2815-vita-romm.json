@@ -1,0 +1,18 @@
+{
+  "id": 2815,
+  "name": "Vita RomM",
+  "author": "Denis Puzik",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "ROMM00001",
+  "repo": "denkacn/vita-romm",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2815-vita-romm.png",
+  "description": "Vita RomM is a PS Vita homebrew client for browsing a self-hosted RomM library and downloading your own backed-up games directly on the Vita.\nIt is made for a simple handheld workflow: open the app, pick a platform, browse games with cover art, download or install a title, and keep your Vita/Adrenaline/RetroArch folders organized through one configurable client.",
+  "requirements": "- A homebrew-enabled PS Vita or PSTV.\n- VitaShell.\n- Network access from the Vita to your RomM server.\n- A RomM API token.\n- Enough free space on ux0:.\n- Adrenaline for PSP and PSX EBOOT.PBP games.\n- RetroArch or another emulator for retro ROM folders.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

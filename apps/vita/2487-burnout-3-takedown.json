@@ -1,0 +1,18 @@
+{
+  "id": 2487,
+  "name": "Burnout 3: Takedown",
+  "author": "gt5juanpiquer-star",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "BRNV00003",
+  "repo": "gt5juanpiquer-star/Burnout-3-Takedown-Vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2487-burnout-3-takedown.png",
+  "description": "An unofficial PS Vita port of Burnout 3: Takedown (Xbox PAL), built from a decompilation of the game, with its own renderer written for the Vita GPU. Races run at a steady 30 fps in Fidelity mode (4x MSAA, anisotropic filtering, more particles) or close to 50 fps on average in Performance mode. A GRAPHICS OPTIONS menu offers Fidelity, Performance and Custom settings (MSAA, fps cap, bloom, motion blur, detail, shadows, particles, 4:3). Right-stick orbit camera, digital manual and trophies included. No game data is included: you need your own PAL Xbox ISO (Europe En,Es,Nl,Sv edition) copied to ux0:data/burnout3/, with the XMV videos converted to MP4 (see the README). No Xbox Live.",
+  "requirements": "- Your own PAL Xbox ISO of Burnout 3: Takedown, Europe (En,Es,Nl,Sv) edition (default.xbe SHA-1 0c1a7e6fa5b8ab75178c428cbe3443903715836d)\n- default.xbe, Data, Graphics, Sound, ovid, pveh and tracks copied to ux0:data/burnout3/, with the XMV videos converted to MP4 (steps in the README)\n- About 4 GB free on ux0:\n- Optional: libshacccg.suprx (shaders come precompiled; only used if one is missing)",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

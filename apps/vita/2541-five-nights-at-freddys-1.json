@@ -1,0 +1,18 @@
+{
+  "id": 2541,
+  "name": "Five Nights at Freddy's 1",
+  "author": "nox",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "FNAFSCN01",
+  "repo": "noxgp/fnaf1_ps_vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2541-five-nights-at-freddys-1.png",
+  "description": "Unofficial native PS Vita port of Five Nights at Freddy's.\nA native PS Vita port based on Android 2.0.7, featuring Nights 1–6, Custom Night, touch controls, remappable buttons, local saves, and subtitles.",
+  "requirements": "Homebrew-enabled PS Vita. Game data prepared locally from a supported Android 2.0.7 copy using the PC Data Tool. The installation guide covers Windows, macOS, and Linux.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

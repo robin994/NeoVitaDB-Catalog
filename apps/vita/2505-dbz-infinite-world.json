@@ -1,0 +1,19 @@
+{
+  "id": 2505,
+  "name": "DBZ Infinite World",
+  "author": "arielxflores",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "DBIW00001",
+  "repo": "arielxflores/DBZ-Infinite-World-Vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2505-dbz-infinite-world.png",
+  "description": "PS Vita port of Dragon Ball Z: Infinite World (PS2), its code recompiled for the Vita\nA native PS Vita port of Dragon Ball Z: Infinite World (PlayStation 2, USA release, SLUS-21842). The game's executable is recompiled to C and runs on the Vita with the PS2's hardware replaced: a renderer for the Vita's GPU (vitaGL), sound, films through the Vita's video decoder, and controls written for the handheld. It is not an emulator.",
+  "requirements": "- A PS Vita or PS TV running HENkaku / Ensō\n- Recommended: libshacccg.suprx extracted to ur0:data/ (see\n- Recommended: the CapUnlocker (https://github.com/GrapheneCt/CapUnlocker) kernel plugin, which lets the game use\n- About 3 GB free on ux0: for the disc image (more for the films, below)\n- Copy your disc image to the memory card as described below.\n- Then copy the .mp4 files from movies to ux0:data/iw/movies/ on the Vita.\n- Copy the files from movies/hd to ux0:data/iw/movies/hd/; the game plays those first.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "ai_assisted": true,
+  "trusted": false
+}

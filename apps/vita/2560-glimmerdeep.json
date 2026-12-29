@@ -1,0 +1,18 @@
+{
+  "id": 2560,
+  "name": "Glimmerdeep",
+  "author": "Faraaz Jan",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "GLMD00001",
+  "repo": "faqro/glimmerdeep-psvita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2560-glimmerdeep.png",
+  "description": "A PlayStation Vita homebrew port of Glimmerdeep (16-bit top-down action roguelike), built with VitaSDK and Wiistero for cross-play online co-op with the Phaser/browser version.",
+  "requirements": "- PS Vita / PS TV: install glimmerdeep.vpk with VitaShell (custom firmware required).\n- Not yet tested on real hardware; online play needs Wi-Fi and the PS button (suspend) drops the room connection, so rejoin after resuming.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

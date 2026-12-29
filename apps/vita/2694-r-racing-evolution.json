@@ -1,0 +1,19 @@
+{
+  "id": 2694,
+  "name": "R: Racing Evolution",
+  "author": "Anvi",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "RREV00001",
+  "repo": "Anvi097/rre-vita-port",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2694-r-racing-evolution.png",
+  "description": "Unofficial PS Vita port of R: Racing Evolution (GameCube, 2003).\nUnofficial PS Vita port of the North American GameCube version of R: Racing Evolution. It is a static recompilation, not an emulator: a tool translates the program from your own disc into code that runs directly on the Vita.\n- Races run at full speed at about 25 to 35 pictures a second at the recommended 1.25x resolution, measured on one Vita.\n- Smoothed movies, an optional CRT filter and saves.\nControls: left stick or D-pad steers, R accelerates, L brakes, Cross confirms, Circle goes back, Square changes the view, Start pauses. Select + L switches the screen filter.\nThis is a free fan project, not affiliated with or endorsed by Bandai Namco or Sony. Most of the code was written with an AI assistant (Claude).",
+  "requirements": "HENkaku/Enso with unsafe homebrew enabled\nlibshacccg.suprx\nYour own disc of the North American version (GRJEAF) as a plain ISO, in ux0:data/rre/\nA PC with VitaSDK to build the VPK\nAbout 1.5 GB free",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "ai_assisted": true,
+  "trusted": false
+}

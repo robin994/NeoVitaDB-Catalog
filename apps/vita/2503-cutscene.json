@@ -1,0 +1,18 @@
+{
+  "id": 2503,
+  "name": "Cutscene",
+  "author": "Dadcap",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "REEL00001",
+  "repo": "dadcapgamer/Cutscene",
+  "asset": "*.vpk",
+  "prerelease": true,
+  "icon": "2503-cutscene.png",
+  "description": "A touch-first video player for the PS Vita: library and folders, resume, MP4/H.264 up to 720p.\nCutscene is a video player for the PS Vita. Copy MP4 videos to the memory card and play them, with thumbnails, resume and Up next. Decoding runs on the Vita's hardware decoder.",
+  "requirements": "- Cutscene is a video player for the PS Vita. Copy MP4 videos to the memory card and play them, with thumbnails, resume and Up next. Decoding runs on the Vita's hardware decoder.\n- Put your videos in ux0:data/video/. Cutscene creates this folder the first time it runs. Folders inside it are fine (for example Show/Season 1/). You can pick a different folder in Settings → Library.\n- the log, ux0:data/Cutscene/cutscene.log (VitaShell's FTP server is the quickest way to copy it).\n- If a video won't play, Cutscene can test it in several decoder setups. Put the video's full path (for example ux0:data/video/clip.mp4) on a line in ux0:data/Cutscene/selftest.txt and launch Cutscene. It plays each listed video for 6 seconds, writes the results to the log and renames the file selftest.done. Include that log.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

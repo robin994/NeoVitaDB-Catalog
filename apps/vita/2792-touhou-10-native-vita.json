@@ -1,0 +1,19 @@
+{
+  "id": 2792,
+  "name": "Touhou 10 Native Vita",
+  "author": "kan8223-dotcom",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "TH10V0000",
+  "repo": "kan8223-dotcom/th10-vita-native",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2792-touhou-10-native-vita.png",
+  "description": "Unofficial native PS Vita port of Touhou 10: Mountain of Faith, drawn directly with GXM. No game data included.",
+  "requirements": "- Copy th10.dat and thbgm.dat of the original game (Windows, 1.00a) to ux0:data/touhou/TH10V0000/.\n- No original game data is included. You need the files of your own copy of the original game (Windows, version 1.00a).\n- A PS Vita with custom firmware (HENkaku / Ensō) and VitaShell\n- The original game: 東方風神録 ～ Mountain of Faith. 1.00a (Windows)\n- Copy these files from the original game's folder to ux0:data/touhou/TH10V0000/ (create the folder if it is missing; starting the game once creates it).\n- Copy C:/Windows/Fonts/msgothic.ttc from your Windows to ux0:data/touhou/TH10V0000/. At the next start the Vita makes the text table (th10_font32.bin, in the same folder) from it, and the text looks like the original (under a second on the device).\n- See the project page for the full list.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "ai_assisted": true,
+  "trusted": false
+}

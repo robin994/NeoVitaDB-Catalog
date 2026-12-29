@@ -1,0 +1,18 @@
+{
+  "id": 2494,
+  "name": "COCKPIT",
+  "author": "ghostmeson",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "COCKPIT01",
+  "repo": "ghostmeson/vitacockpit",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2494-cockpit.png",
+  "description": "A live system dashboard and taiHEN config.txt manager for the PS Vita — every number is real.",
+  "requirements": "- Enable Unsafe Homebrew in HENkaku Settings. The default eboot needs it\n- Copy cockpit-v01.04-b172.vpk to ux0:data.\n- Requires a PS Vita on 3.65 with permanent Enso. PSTV is not supported.\n- Copy it to ux0:data.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

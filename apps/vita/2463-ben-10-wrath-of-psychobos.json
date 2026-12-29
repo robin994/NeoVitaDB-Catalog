@@ -1,0 +1,18 @@
+{
+  "id": 2463,
+  "name": "Ben 10: Wrath of Psychobos",
+  "author": "Parindraaa",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "BTWP00001",
+  "repo": "parindraaa867/Ben10-Wrath-of-Psychobos-Vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2463-ben-10-wrath-of-psychobos.png",
+  "description": "A port of \"Ben 10: Wrath of Psychobos\" to the Vita\nA native PS Vita port of Ben 10: Wrath of Psychobos, the 2013 iOS/Android game.",
+  "requirements": "- Install Ben10_Stub.vpk, apply Ben10Data.xdelta to your own copy of the original OBB, then copy the data to ux0:app/BTWP00001/\n- The VPK is only a stub without the game data. The data comes as an xdelta patch that must be\n- applied to your own copy of the original game.\n- Extract Ben10Data.zip and copy its contents into ux0:app/BTWP00001/",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

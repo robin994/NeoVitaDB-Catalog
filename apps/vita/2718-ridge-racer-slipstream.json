@@ -1,0 +1,18 @@
+{
+  "id": 2718,
+  "name": "Ridge Racer Slipstream",
+  "author": "gmejia11",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "RRSS00001",
+  "repo": "gmejia11/ridgeracer_slipstream_vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2718-ridge-racer-slipstream.png",
+  "description": "PS Vita port of the Android game Ridge Racer Slipstream (based on soloader-boilerplate)\nThe port works by loading the official Android ARMv7 executables in memory, resolving its imports with native functions and patching it in order to properly run. By doing so, it's basically as if we emulate a minimalist Android environment in which we run natively the executable as is.",
+  "requirements": "- ux0:tai/kubridge.skprx\n- libshacccg.suprx",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

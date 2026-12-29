@@ -1,0 +1,18 @@
+{
+  "id": 2626,
+  "name": "Monster Hunter 4 Ultimate",
+  "author": "SaNch0sE",
+  "category": "emulator",
+  "platform": "vita",
+  "titleid": "AZAHMH4UB",
+  "repo": "SaNch0sE/azahar-vita-mh4u",
+  "asset": "Azahar-MH4U-*.vpk",
+  "prerelease": true,
+  "icon": "2626-monster-hunter-4-ultimate.png",
+  "description": "A port of the Azahar 3DS emulator, built on Grarak's PS Vita port and tuned for one game: Monster Hunter 4 Ultimate.",
+  "requirements": "- ur0:tai/mh4unative.skprx\n- ur0:tai/CapUnlocker.skprx\n- Monster Hunter 4 Ultimate, USA, decrypted (.3ds, .cci or .cxi)",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

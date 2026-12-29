@@ -1,0 +1,19 @@
+{
+  "id": 2659,
+  "name": "PaRappa the Rapper 2",
+  "author": "PKpro4",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "PRPA00002",
+  "repo": "PKpro4/parappa2-vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2659-parappa-the-rapper-2.png",
+  "description": "Unofficial native PS Vita port of PaRappa the Rapper 2 (2001 prototype build only). Bring your own game files.\nAn unofficial native PS Vita port of PaRappa the Rapper 2. It is not an emulator: the game code is compiled for the Vita and drawn with vitaGL.",
+  "requirements": "- No game files are included. You need your own dump of the prototype disc, copied to ux0:data/parappa2/. You also need libshacccg.suprx installed.\n- libshacccg.suprx installed at ur0:data/libshacccg.suprx (follow any libshacccg install guide). Without it the\n- Copy the whole contents of your disc dump to ux0:data/parappa2/ on the Vita, keeping the folder layout:\n- (○ confirms), put a file swap_confirm.txt containing 0 into ux0:data/parappa2/.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "ai_assisted": true,
+  "trusted": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": 2734,
+  "name": "Shadow of the Colossus",
+  "author": "HenryKun55",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "CELO00001",
+  "repo": "HenryKun55/celosia",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2734-shadow-of-the-colossus.png",
+  "description": "Native port of Shadow of the Colossus (PS2) to macOS and PS Vita\nA native port of Shadow of the Colossus (PS2, USA, SCUS-97472) to macOS (Apple Silicon) and the PS Vita, built by statically recompiling the game's MIPS code to C++ with PS2Recomp.",
+  "requirements": "",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "ai_assisted": true,
+  "trusted": false
+}

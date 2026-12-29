@@ -1,0 +1,18 @@
+{
+  "id": 2460,
+  "name": "Battleship (disp06)",
+  "author": "disp06",
+  "category": "game",
+  "platform": "vita",
+  "titleid": "BTLSHP001",
+  "repo": "disp06/battleships",
+  "asset": "*.vpk",
+  "prerelease": true,
+  "icon": "2460-battleship-disp06.png",
+  "description": "A dark naval-radar Battleship made for the PCH-1000 OLED (960×544, 60 FPS). You can play against a Hunt & Target CPU, or against another Vita over Ad-Hoc with no router. Every sound is synthesised in code, so the game needs no audio files.",
+  "requirements": "",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

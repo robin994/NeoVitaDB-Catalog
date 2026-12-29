@@ -1,0 +1,18 @@
+{
+  "id": 2840,
+  "name": "VitaRay",
+  "author": "stevenjc2009-byte",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "RAYV00001",
+  "repo": "stevenjc2009-byte/vitaray",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2840-vitaray.png",
+  "description": "Path-traced Cornell box for the PS Vita\nA simple real-time path tracer for the PS Vita.",
+  "requirements": "",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

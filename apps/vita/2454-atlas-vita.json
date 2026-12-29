@@ -1,0 +1,18 @@
+{
+  "id": 2454,
+  "name": "Atlas Vita",
+  "author": "João Paulo Leandro Teodoro Luz",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "ATLSVITA1",
+  "repo": "Pauloxzak/atlas-vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2454-atlas-vita.png",
+  "description": "Atlas Vita is a PS Vita homebrew app based on TropHAXSE.",
+  "requirements": "- The kernel component uses firmware-specific internal offsets and privileged interfaces inherited from the upstream project. Compatibility and runtime behavior have not yet been validated for this Atlas package.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

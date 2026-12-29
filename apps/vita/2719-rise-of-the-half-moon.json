@@ -1,0 +1,19 @@
+{
+  "id": 2719,
+  "name": "Rise of the Half Moon",
+  "author": "MDashK",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "RHMOON001",
+  "repo": "MDashK/Rise-of-the-half-moon-vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2719-rise-of-the-half-moon.png",
+  "description": "Port of the Google Doodles \"Rise of the Half Moon\" to the PSVita & PC",
+  "requirements": "- On first launch, click Download / update games (an internet connection is only required this once).\n- Create a ux0:/data/rise_half_moon/debug.txt file containing any of the following keywords to enable the corresponding options:",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "ai_assisted": true,
+  "trusted": false
+}

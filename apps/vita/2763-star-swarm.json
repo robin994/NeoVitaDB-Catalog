@@ -1,0 +1,19 @@
+{
+  "id": 2763,
+  "name": "Star Swarm",
+  "author": "AnTaiCa",
+  "category": "game",
+  "platform": "vita",
+  "titleid": "STSW00001",
+  "repo": "AnTaiCa/starswarm-vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2763-star-swarm.png",
+  "description": "An arcade space shooter inspired by Galaga.\nFly through themed stages, fight bosses and unlock ships in this original Vita game. The VPK includes the game data.",
+  "requirements": "No additional files or plugins required. Online features require Wi-Fi.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "ai_assisted": true,
+  "trusted": false
+}

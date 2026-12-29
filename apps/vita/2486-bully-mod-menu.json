@@ -1,0 +1,18 @@
+{
+  "id": 2486,
+  "name": "Bully Mod Menu",
+  "author": "Dustin",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "BMMI00001",
+  "repo": "dustinbeckford/bully-vitamodmenu",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2486-bully-mod-menu.png",
+  "description": "An in-game mod menu for the PS Vita port of Bully: Anniversary Edition: fast travel, weapons, cars, cheats, unlocks, fighting styles, a money multiplier, time and weather, plus a minimap with the real town map, waypoints with directions on the map, and car stealing. Hold D-pad Down in free roam to open it.",
+  "requirements": "- This repository contains no game files. The installer builds what it needs from your own copy of the game.\n- You need a PS Vita with HENkaku/Ensō, taiHEN and VitaShell, and the Bully Vita port with its game data in\n- opacity. The overlay plugin corrects that when the game starts; nothing needs to be switched on.\n- Settings: the same way back. string.format('BM?k', place) goes through the library's sprintf pointer, where the plugin answers with a",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

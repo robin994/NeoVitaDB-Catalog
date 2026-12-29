@@ -1,0 +1,18 @@
+{
+  "id": 2776,
+  "name": "Syncthing",
+  "author": "Geoffrey Métais",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "SYNCTHING",
+  "repo": "GeoffreyMetais/syncthing-vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2776-syncthing.png",
+  "description": "Vita port of the syncthing utility",
+  "requirements": "- You need a PS Vita (or PS TV) running homebrew (HENkaku / Ensō), with Enable Unsafe\n- Homebrew turned on in HENkaku Settings: the app needs full homebrew permissions to read",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

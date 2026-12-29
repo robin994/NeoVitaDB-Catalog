@@ -1,0 +1,18 @@
+{
+  "id": 2839,
+  "name": "VitaPlex",
+  "author": "Breezyslasher",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "VPLEX0001",
+  "repo": "Breezyslasher/Vita_plex",
+  "asset": "*.vpk",
+  "prerelease": true,
+  "icon": "2839-vitaplex.png",
+  "description": "A native Plex client for PlayStation Vita and beyond. Stream movies, TV, music, and live TV from your Plex Media Server directly on your device with full controller and touch support.",
+  "requirements": "- PS Vita: Requires HENkaku/Enso",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

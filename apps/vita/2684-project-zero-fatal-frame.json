@@ -1,0 +1,18 @@
+{
+  "id": 2684,
+  "name": "Project Zero (Fatal Frame)",
+  "author": "Anezium",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "PZEROEU01",
+  "repo": "Anezium/MikuPan-PSVita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2684-project-zero-fatal-frame.png",
+  "description": "Explore Himuro Mansion and use the Camera Obscura to fight ghosts in this native 960 × 544 PS Vita port of the European PS2 game.\nMiku Hinasaki enters Himuro Mansion to find her missing brother. Your only defense is the Camera Obscura. Let a spirit get close, line up the shot and release the shutter.\nThis native PS Vita port runs at 960 × 544 via a custom SCE GXM renderer (71 precompiled shaders) with full MikuPan v1.0.0+ parity, locked 30 FPS across all Story chapters and Battle Mode stages, runtime 3D resolution scaling, GPU-accelerated FMVs, optional gyro aiming, an experimental 60 FPS mode, and an in-game auto-updater.\nChoose English, French, German, Italian or Spanish at startup. With the full EU + JP data pack, you can also enable Japanese voices, Japanese cutscenes, and original PS2 Japanese game text while keeping menus or subtitles in your chosen language.\nUnofficial PS Vita port by Anezium, based on MikuPan and Himuro by Mikompilation.",
+  "requirements": "Requires Project Zero (Europe, SLES-50821) and Zero (Japan, SLPS-25074) for the Japanese pack. Install the VPK and choose ONE of the two identical EU + JP + JP Text servers (ATM.rip or Linx — both include JapaneseText.bin for optional Japanese game text). Allow 11 GB free if downloading and extracting on the Vita. For manual installation, extract psv-project-zero-data.zip directly into ux0:data/MikuPan/ and check for IMG_HD.BIN there. For Japanese audio, go to Settings > Special > Japanese Disc > Search and restart the game; for Japanese text, enable Japanese Text in Settings > Game > Interface. Existing compatible EU installations can update the VPK alone (or use the built-in updater from v1.1.0+). Back up ux0:data/MikuPan/ before removing game data, including saves and albums.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

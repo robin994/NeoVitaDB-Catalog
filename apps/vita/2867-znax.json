@@ -1,0 +1,18 @@
+{
+  "id": 2867,
+  "name": "Znax",
+  "author": "Willems Davy",
+  "category": "game",
+  "platform": "vita",
+  "titleid": "JOYR00001",
+  "repo": "joyrider3774/znax_embedded",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2867-znax.png",
+  "description": "A Remake of the Znax flash game by Nick Kouvaris for embedded systems, consoles and handhelds\nZnax is a remake of a game by Nick Kouvaris. It is a sort of puzzle / arcade game where you as the player need to select 4 blocks of the same color as the corners of rectangles as big as you can.",
+  "requirements": "",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

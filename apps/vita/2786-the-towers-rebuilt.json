@@ -1,0 +1,18 @@
+{
+  "id": 2786,
+  "name": "The Towers Rebuilt",
+  "author": "maxxieheart",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "LOTR00002",
+  "repo": "maxxieheart/towers-rebuilt-vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2786-the-towers-rebuilt.png",
+  "description": "Unofficial readable C rewrite of LOTR: The Two Towers, ported to the PS Vita from XBOX\nAn unofficial, non-commercial port of The Lord of the Rings: The Two Towers (2002) to the PS Vita. The game's code has been rewritten by hand as readable C, function by function, using the PS2 and Xbox releases as references. The Vita runs the rewritten game natively, with its own renderer, sound mixer and controls. It is not an emulator, and it is not a recompilation.",
+  "requirements": "- This download contains no game data. You need your own copy of the game (USA retail; the Xbox disc, and the PS2 disc for the Vita's button pictures) and the steps in the README (https://github.com/maxxieheart/towers-rebuilt-vita#download) to extract it and copy it to your Vita.\n- A trophy pack with 22 trophies and its own icons (needs the NoTrpDrm plugin)\n- No game data and no original code are in this repository. You need your own, legally\n- videos and texts from files you extract from your own disc. Please don't ask for game files\n- with its own icons: still no game data. You still need your own discs and the steps below,\n- Install the downloaded LOTR.vpk and copy for-vita/lotr into ux0:data (step 3 below).\n- To install it, add CapUnlocker.skprx under KERNEL in ur0:tai/config.txt and reboot.\n- Copy for-vita/LOTR.vpk to ux0: and the folder for-vita/lotr into ux0:data.\n- In VitaShell, highlight ux0:LOTR.vpk, press CROSS and choose Install.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

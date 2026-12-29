@@ -1,0 +1,18 @@
+{
+  "id": 2537,
+  "name": "Fear & Hunger",
+  "author": "SweetPalma",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "FNHV00001",
+  "repo": "sweetpalma/fear-and-hunger-vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2537-fear-hunger.png",
+  "description": "Unofficial port of PC version of Fear & Hunger to PS Vita.",
+  "requirements": "- HENkaku 3.65.\n- About 180mb free space on memory card.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

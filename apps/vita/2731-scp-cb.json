@@ -1,0 +1,18 @@
+{
+  "id": 2731,
+  "name": "SCP: CB",
+  "author": "arielxflores",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "SCPV00001",
+  "repo": "arielxflores/scpcb-Vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2731-scp-cb.png",
+  "description": "PS Vita port of SCP - Containment Breach (native, written in C)\nA native PS Vita port of SCP - Containment Breach (v1.3.11, by Joonas \"Regalis\" Rikkonen and contributors). The game is rewritten in C from its Blitz3D source, system by system, with a renderer for the Vita's GPU (vitaGL), sound, controls and menus made for the handheld. It is not an emulator or a wrapper around the PC game.",
+  "requirements": "- Copy scpcb-Vita-data.zip as it is to ux0:data/. The game unpacks it at its first start (about two minutes) and\n- A PS Vita (or PS TV) running HENkaku / Ensō\n- About 450 MB free on ux0: (the game data: 190 MB to copy, 220 MB unpacked)\n- Recommended: the CapUnlocker (https://github.com/GrapheneCt/CapUnlocker) kernel plugin, which lets the game run\n- Copy scpcb-Vita-data.zip as it is to ux0:data/ with VitaShell (USB or FTP).\n- Start SCP: CB from the LiveArea. The first start unpacks the game data (about two minutes; the screen shows the\n- Instead of step 3, the zip can be unpacked on a computer into ux0:data/ (it makes ux0:data/scpcb/data/).\n- 'The game's data was not found': scpcb-Vita-data.zip must be in ux0:data/ (or ux0:data/scpcb/) as it",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

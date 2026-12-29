@@ -1,0 +1,18 @@
+{
+  "id": 2617,
+  "name": "Mazethingie",
+  "author": "Willems Davy",
+  "category": "game",
+  "platform": "vita",
+  "titleid": "JOYR00009",
+  "repo": "joyrider3774/mazethingie_embedded",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2617-mazethingie.png",
+  "description": "A maze generator and player for embedded systems, consoles and handhelds\nMazethingie is a maze generator / game. I initially developed it to learn how to generate mazes for the levels in Waternet.",
+  "requirements": "",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

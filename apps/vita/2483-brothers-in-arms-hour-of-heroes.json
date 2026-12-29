@@ -1,0 +1,18 @@
+{
+  "id": 2483,
+  "name": "Brothers In Arms Hour of Heroes",
+  "author": "MetalSyntax",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "PSVBIAHOH",
+  "repo": "MetalSyntax/Brothers-In-Arms-Hour-of-Heroes-vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2483-brothers-in-arms-hour-of-heroes.png",
+  "description": "Brothers In Arms: Hour of Heroes (iOS) port for PS Vita — native Mach-O loader",
+  "requirements": "- Enso 3.60/3.65, kubridge in ur0:tai/config.txt (KERNEL section), and libshacccg.suprx in ur0:data/.\n- Game files: a decrypted Brothers In Arms: Hour of Heroes 1.3.1 IPA (cryptid 0). Clone the repo, extract Payload/<App>.app/ (the executable is BIA), link it as game_app and run:\n- Copy ux0_data/brothersinarmshourofheroes/ to ux0:data/brothersinarmshourofheroes/ on the Vita (game_app/, rebase.bin). controls.txt, options.txt, saves/ and logs/ are created automatically.\n- libshacccg.suprx (https://github.com/Rinnegatamante/ShaRKBR33D/releases/latest) installed in ur0:data/ (extract it with ShaRKBR33D).\n- Copy to the Vita: copy ux0_data/brothersinarmshourofheroes/ to ux0:data/brothersinarmshourofheroes/ (game_app/, rebase.bin). controls.txt, options.txt, saves/ and logs/ are created automatically.\n- See the project page for the full list.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

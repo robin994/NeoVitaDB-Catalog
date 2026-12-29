@@ -1,0 +1,18 @@
+{
+  "id": 2553,
+  "name": "FunkynFrank-Vita",
+  "author": "SoulTieGames",
+  "category": "game",
+  "platform": "vita",
+  "titleid": "FUNKNFRAN",
+  "repo": "SoulTieGames/FunkynFrank-Vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2553-funkynfrank-vita.png",
+  "description": "Twin-stick shooter port for the PS Vita\nThis is a port of Funky n Frank for the PS Vita.",
+  "requirements": "",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

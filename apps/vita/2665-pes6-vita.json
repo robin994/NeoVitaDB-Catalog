@@ -1,0 +1,18 @@
+{
+  "id": 2665,
+  "name": "PES6 Vita",
+  "author": "germanalvarez15",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "PESV00006",
+  "repo": "germanalvarez15/pes6-vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2665-pes6-vita.png",
+  "description": "PES6 (PSP) port to PS Vita\nAn unofficial port of Pro Evolution Soccer 6 (PSP, Europe, ULES00476) to the PS Vita.",
+  "requirements": "- libshacccg.suprx\n- About 1.3 GB free on the Vita.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

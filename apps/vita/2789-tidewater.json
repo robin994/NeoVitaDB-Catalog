@@ -1,0 +1,18 @@
+{
+  "id": 2789,
+  "name": "Tidewater",
+  "author": "Nick Stein",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "TDWT00001",
+  "repo": "nlwstein/tidewater",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2789-tidewater.png",
+  "description": "A from-scratch Rust reimplementation of the Warcraft II: Battle.net Edition engine (with Beyond the Dark Portal) that runs on your own copy of the game.",
+  "requirements": "- Tidewater is a from-scratch Rust reimplementation of the Warcraft II: Battle.net Edition engine, including Beyond the Dark Portal, that runs on your own copy of the game. You can play both campaigns in single player, start a custom game on any map, and play early LAN multiplayer. Tidewater contains no game data: it reads the files of your own copy.\n- Your own copy of the game. Tidewater needs Warcraft II: Battle.net Edition (for example the GOG release, or the Battle.net Edition CD). No game data is included. The 1995 DOS edition is not supported.\n- See the project page for the full list.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

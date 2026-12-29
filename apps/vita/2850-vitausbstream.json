@@ -1,0 +1,18 @@
+{
+  "id": 2850,
+  "name": "VitaUSBStream",
+  "author": "BMK-Studio",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "VUSC00001",
+  "repo": "BMK-Studio/VitaUSBStream",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2850-vitausbstream.png",
+  "description": "VitaUSBStream Audio & Video over USB allows you to stream both the video and audio from a PS Vita to a computer using a single USB cable.\nThe project is based on the original UDCD-UVC plugin, which streamed video only. This version adds USB Audio Class support so the console audio can be captured directly in OBS without using a 3.5 mm audio cable",
+  "requirements": "- Remove any old configuration lines loading a previous UDCD-UVC audio plugin or audio bridge.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

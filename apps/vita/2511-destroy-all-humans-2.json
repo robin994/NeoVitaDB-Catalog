@@ -1,0 +1,19 @@
+{
+  "id": 2511,
+  "name": "Destroy All Humans! 2",
+  "author": "arielxflores",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "DAHV00002",
+  "repo": "arielxflores/DestroyAllHumans2-Vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2511-destroy-all-humans-2.png",
+  "description": "PS Vita port of Destroy All Humans! 2 (Xbox), statically recompiled with xboxrecomp\nA native PS Vita port of Destroy All Humans!",
+  "requirements": "- then copy it to ux0:data/dah2. See Game files (https://github.com/arielxflores/DestroyAllHumans2-Vita#game-files).\n- libshacccg.suprx must be extracted to ur0:data/ (ShaRKBR33D). The\n- A PS Vita or PS TV running HENkaku / Ensō\n- libshacccg.suprx in ur0:data/ (install it once with ShaRKBR33D, from VitaDB): the game's shaders are compiled\n- on the Vita, the first time each is used, and kept in ux0:data/shader_cache/\n- Recommended: the CapUnlocker (https://github.com/GrapheneCt/CapUnlocker) kernel plugin, which lets the game use\n- Free space on ux0: for the game files: about 2 GB\n- Make the game folder from your disc image and copy it to ux0:data/dah2/ as described below.\n- Then copy the dah2 folder to the Vita (VitaShell, USB or FTP), so that the memory card has:\n- and copy ps2glyphs.bin to ux0:data/dah2/. Nothing from either disc is stored in the script.\n- one at a time to find the one at fault. The game needs no overclocking plugin (see the notes below).",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "ai_assisted": true,
+  "trusted": false
+}

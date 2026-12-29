@@ -1,0 +1,18 @@
+{
+  "id": 2722,
+  "name": "Rubido",
+  "author": "Willems Davy",
+  "category": "game",
+  "platform": "vita",
+  "titleid": "JOYR00005",
+  "repo": "joyrider3774/rubido_embedded",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2722-rubido.png",
+  "description": "A little chinese checkers or solitaire game with four difficulties for embedded systems, consoles and handhelds\nRubido is a little chinese checkers or solitaire game with four difficulties.",
+  "requirements": "",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

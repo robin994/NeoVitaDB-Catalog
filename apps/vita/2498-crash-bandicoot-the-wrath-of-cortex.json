@@ -1,0 +1,18 @@
+{
+  "id": 2498,
+  "name": "Crash Bandicoot: The Wrath of Cortex",
+  "author": "greencalxtal, sebaz07",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "CRWC00001",
+  "repo": "greencalxtal/crashwoc-vita",
+  "asset": "*.vpk",
+  "prerelease": true,
+  "icon": "2498-crash-bandicoot-the-wrath-of-cortex.png",
+  "description": "Unofficial PS Vita port of Crash Bandicoot: The Wrath of Cortex with faster loading, higher frame rates and no PC setup.\nUnofficial native PS Vita port of Crash Bandicoot: The Wrath of Cortex, built on the community decompilation of the GameCube version. This fork of sebaz07's original port focuses on speed and easy installation.\n- Smoother: the opening areas of the hub, castle, jungle, earth and snow levels run at about 60 FPS on a PS Vita without overclock. Some later scenes run slower.\n- Shorter loading: a level loads in about 3 seconds instead of 10 or more.\n- Easy install: the PSVitaAlive client can download and extract the game data for you, or copy your own USA disc image (.iso, .gcm or .ciso) to ux0:data/crashwoc/ and the game installs the files itself.\n- Made for the Vita: screen mode, 30/60 FPS option, FPS counter, language selector for text and voices, PS Vita button prompts, and vibration on PS TV.\n- LiveArea bubble with its own icon, background and startup image.\nThis is a beta (v0.3.1-beta). The VPK does not include game files: install the Game Files package from this page, or use your own USA GameCube disc (GCBE7D).",
+  "requirements": "- A PS Vita or PS TV with HENkaku / Ensō and VitaShell.\n- Enable Unsafe Homebrew in HENkaku Settings.\n- libshacccg.suprx on the console (run ShaRKBR33D once).\n- Install the Game Files package from this page, or place your own USA GameCube disc image (GCBE7D) in .iso, .gcm or .ciso format directly in ux0:data/crashwoc/.\n- About 2.5 GB free on ux0: (1 GB after installation, once the disc image is deleted).",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

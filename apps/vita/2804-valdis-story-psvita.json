@@ -1,0 +1,18 @@
+{
+  "id": 2804,
+  "name": "Valdis Story PSVITA",
+  "author": "Botarguirix",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "VALDIS001",
+  "repo": "Botarguirix/ValdisStoryVita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2804-valdis-story-psvita.png",
+  "description": "ULTRA AI VIBECODED! Native port of Valdis Story: Abyssal City to PlayStation Vita: a custom GameMaker Studio 1.x runner written from scratch in C++17 (VM, events, rooms, rendering, particles, audio). It is not an emulator and does not use YoYo Loader.",
+  "requirements": "- libshacccg.suprx\n- Launch the game. The first boot converts the data (a few minutes, with a progress bar).\n-",
+  "screenshots": [],
+  "trophies": false,
+  "ai": true,
+  "trusted": false
+}

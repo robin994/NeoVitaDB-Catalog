@@ -1,0 +1,19 @@
+{
+  "id": 2854,
+  "name": "Void Trader",
+  "author": "Syncriel",
+  "category": "game",
+  "platform": "vita",
+  "titleid": "VTRD00001",
+  "repo": "Syncriel/void-trader",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2854-void-trader.png",
+  "description": "A space trading game for the PS Vita: trade between real nearby stars, fight pirates, mine asteroids, take missions for the powers and factions of a living galaxy, and dock by hand with spinning stations. An unofficial fan homage to Elite and Frontier.",
+  "requirements": "- Your PS Vita needs homebrew enabled (HENkaku or Ensō) and VitaShell.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "ai_assisted": true,
+  "trusted": false
+}

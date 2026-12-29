@@ -1,0 +1,18 @@
+{
+  "id": 2824,
+  "name": "VitaCell",
+  "author": "shadowmedicis",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "VCEL00001",
+  "repo": "shadowmedicis/VitaCell",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2824-vitacell.png",
+  "description": "Battery health homebrew for the PS Vita: real readings from the battery controller, history, runtime test, 20 languages.",
+  "requirements": "- Install: copy VitaCell-v0.3.0.vpk to ux0: and open it in VitaShell. Your data in ux0:data/vitacell/ is kept when updating.\n- Copy it to ux0: (VitaShell › SELECT for FTP, or USB), open it in VitaShell, confirm.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

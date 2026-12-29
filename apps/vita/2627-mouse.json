@@ -1,0 +1,18 @@
+{
+  "id": 2627,
+  "name": "MoUSE",
+  "author": "isage",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "MUSE00001",
+  "repo": "isage/MoUSE",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2627-mouse.png",
+  "description": "Project M.o.U.S.E. (MIDI over USB Support Effort): driver and sample programs for MIDI input over USB on PS Vita and PS TV.",
+  "requirements": "- Be sure to install libmouse.skprx plugin first.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

@@ -1,0 +1,18 @@
+{
+  "id": 2707,
+  "name": "ReChanVita",
+  "author": "steryo",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "RCHN00684",
+  "repo": "steryo/ReChanVita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2707-rechanvita.png",
+  "description": "A native reimplementation of Jackie Chan Stuntmaster.\nThe port builds its own game data on the Vita from your original disc dump. Original game assets are not included.",
+  "requirements": "Requires libshacccg.suprx in ur0:data/ or ur0:data/external/. Copy your own NTSC-U disc dump (SLUS-00684, BIN and CUE) to ux0:data/rechan/discimage/.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

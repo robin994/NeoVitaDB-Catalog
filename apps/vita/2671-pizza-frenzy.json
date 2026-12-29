@@ -1,0 +1,18 @@
+{
+  "id": 2671,
+  "name": "Pizza Frenzy",
+  "author": "creeperhat4-del",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "PCPF00001",
+  "repo": "creeperhat4-del/pizzafrenzy-popcaps-vita-port",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2671-pizza-frenzy.png",
+  "description": "An unofficial port of the Windows version of Pizza Frenzy (Sprout Games / PopCap Games, 2005) to the PlayStation Vita. It uses static recompilation. The game's x86 program is translated to C ahead of time and built for the Vita's ARM CPU. It is not emulation.",
+  "requirements": "- Make the data folder from your own copy of the game (see the README) and copy release/pizza/ to ux0:data/popcap/.\n- libshacccg.suprx must be at ur0:data/libshacccg.suprx. NoTrpDrm is needed for trophies.\n- executable. It does not run without them. You copy your game's folder to ux0:data/popcap/pizza/ on your Vita (see Installing).\n- Trophies, 28 of them with a platinum, with icons made from the game's own art. This needs the NoTrpDrm plugin, see\n- A PS Vita or PS TV on HENkaku/Ensō.\n- libshacccg.suprx at ur0:data/libshacccg.suprx. The port uses it once, on the first launch, to prepare its drawing\n- About 40 MB of free space on ux0:.\n- Copy the folder release/pizza/ to ux0:data/popcap/ on the Vita, so that the game is in ux0:data/popcap/pizza/.\n- Trophies need the NoTrpDrm (https://github.com/Rinnegatamante/NoTrpDrm) plugin. The VPK has the trophy pack in it:",
+  "screenshots": [],
+  "trophies": false,
+  "ai": true,
+  "trusted": false
+}

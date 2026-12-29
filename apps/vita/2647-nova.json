@@ -1,0 +1,18 @@
+{
+  "id": 2647,
+  "name": "Nova",
+  "author": "Michael Leguizamon",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "NOVA00001",
+  "repo": "michaeldev9910/Nova-Launcher",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2647-nova.png",
+  "description": "Nova is a home screen (launcher) for PS Vita with homebrew.",
+  "requirements": "- Una PS Vita (1000 o 2000) o PS TV con HENkaku, h-encore o Ensō.\n- En los Ajustes de HENkaku, tener activado Enable Unsafe Homebrew.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

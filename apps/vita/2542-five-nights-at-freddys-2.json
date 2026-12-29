@@ -1,0 +1,18 @@
+{
+  "id": 2542,
+  "name": "Five Nights at Freddy's 2",
+  "author": "noxgp",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "FNAF20002",
+  "repo": "noxgp/fnaf2_ps_vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2542-five-nights-at-freddys-2.png",
+  "description": "Unofficial PS Vita port of FNaF 2 (Android 2.0.6)\nAn unofficial PS Vita port of Five Nights at Freddy's 2 (Android version 2.0.7, also works with 2.0.6).",
+  "requirements": "- You need a Vita with HENkaku/Ensō and VitaShell, and a PC with Python 3.8+ and ffmpeg.\n- Prepare the game data. Download FNaF2_Vita_DataTool.zip and extract it.\n- Copy the data to the Vita. Copy the game folder to ux0:data/fnaf2/, so you have ux0:data/fnaf2/game/application.ccn. Watch out for a nested game/game folder.\n- This repository contains no game files. You need your own legally obtained copy of the FNaF 2 Android APK.\n- You need a Vita with HENkaku/Ensō and VitaShell, plus a PC with Python 3.8+ and ffmpeg. Windows, macOS and Linux all work.\n- Copy the data to the Vita. Copy the game folder to ux0:data/fnaf2/, so you end up with ux0:data/fnaf2/game/application.ccn. Watch out for a nested game/game folder.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

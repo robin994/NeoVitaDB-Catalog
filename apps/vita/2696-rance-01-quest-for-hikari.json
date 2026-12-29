@@ -1,0 +1,18 @@
+{
+  "id": 2696,
+  "name": "Rance 01: Quest for Hikari",
+  "author": "Anvi",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "XSRN00001",
+  "repo": "Anvi097/xsystem4",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2696-rance-01-quest-for-hikari.png",
+  "description": "18+ ONLY. Unofficial PS Vita port of xsystem4 (AliceSoft's System 4 engine) that runs Rance 01: Quest for Hikari. Requires your own copy of the game.\nDISCLAIMER: This game is for adults only (18+). It includes explicit adult content.\nAn unofficial PS Vita port of xsystem4, the open-source reimplementation of AliceSoft's System 4 engine, adapted to run Rance 01: Quest for Hikari.\nNo game files are included: you need your own copy of the game (tested with the GOG English release). Copy the contents of the game's install folder (Rance01.ain, Rance01CG.afa, Rance01Font.fnl, ...) to ux0:data/rance01/.\nControls: D-pad moves between buttons and choices, left stick moves the cursor, Cross/Circle click, Triangle/Square right click, L/R scroll the message log (hold R to skip text), Start = Escape/menu, Select zooms in for small text. The touch screens are not used.\nSaves go to ux0:data/rance01/SaveData and are compatible with the PC version. The first start is about 15 s slower while shaders are compiled.\nOnly Rance 01 has been tested; other System 4 games will most likely not work. This is a fan project, not made or endorsed by AliceSoft or MangaGamer.",
+  "requirements": "HENkaku/Enso\nYour own copy of Rance 01: Quest for Hikari (PC); copy its game files to ux0:data/rance01/",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

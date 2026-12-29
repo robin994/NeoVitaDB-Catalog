@@ -1,0 +1,19 @@
+{
+  "id": 2748,
+  "name": "Skater Nation",
+  "author": "MetalSyntax",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "PSVSN0001",
+  "repo": "MetalSyntax/Skater-Nation-vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2748-skater-nation.png",
+  "description": "iOS to PS Vita port of Skater Nation\nAn unofficial native port of Skater Nation (Gameloft, iOS 1.2.1) to the PlayStation Vita.",
+  "requirements": "- Make sure your PS Vita has Henkaku / Enso installed with the following plugin active in ur0:tai/config.txt:\n- libshacccg.suprx in ur0:data/ (Extract using ShaRKBR33D (https://github.com/OsirizX/ShaRKBR33D))\n- Copy the contents of ux0_data/skaternation/ to ux0:data/skaternation/ on your PS Vita via FTP or USB.\n- Game files: a decrypted Skater Nation 1.2.1 .ipa (FairPlay cryptid 0). Open it as a ZIP and extract\n- > Game files are never distributed. You always need your own legally obtained copy of the game.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "ai_assisted": true,
+  "trusted": false
+}

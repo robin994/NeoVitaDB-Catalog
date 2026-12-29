@@ -1,0 +1,18 @@
+{
+  "id": 2690,
+  "name": "Puztrix",
+  "author": "Willems Davy",
+  "category": "game",
+  "platform": "vita",
+  "titleid": "JOYR00010",
+  "repo": "joyrider3774/puztrix_embedded",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2690-puztrix.png",
+  "description": "A Remake of the gravnic game from inside the NES puzznic game for embedded systems, consoles and handhelds\nPuztrix is a remake of the Gravnic game from inside the NES Puzznic game. This version runs on the small handhelds and consoles listed below, and on Windows.",
+  "requirements": "",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

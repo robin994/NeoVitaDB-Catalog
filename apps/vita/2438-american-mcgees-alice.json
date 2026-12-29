@@ -1,0 +1,18 @@
+{
+  "id": 2438,
+  "name": "American McGee's Alice",
+  "author": "Anezium",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "ALICE1001",
+  "repo": "Anezium/American-McGees-Alice-PSVita-Port",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2438-american-mcgees-alice.png",
+  "description": "Return to a twisted Wonderland in this native 960 × 544 SCE GXM PS Vita port of American McGee's Alice (2000), running up to 60 FPS with 7 languages and no libshacccg requirement.\nReturn to a dark, corrupted Wonderland in this unofficial native PlayStation Vita port of American McGee's Alice (2000). Version 2.0 (Title ID ALICE1001) is a ground-up C/C++ rewrite built directly on Wemino's Alice1-decomp source reconstruction, replacing the earlier Looking Glass Rust port (ALICELG01).\nEngineered around a custom Sony SCE GXM renderer and 3-core SMP pipeline, the port runs at the Vita's native 960 × 544 resolution at up to 60 FPS with a live 60 / 30 FPS toggle in Options and automatic 444/222/222/166 MHz clocks. All 18 vertex and fragment shaders are precompiled and embedded in eboot.bin, so neither vitaGL, vitaShaRK, nor libshacccg.suprx is required. Level loads take ~3–4 seconds (down from 20–40 seconds in v1.x), with real-time mirrors and portals, hardware fragment gamma, and preloaded burst audio.",
+  "requirements": "Requires the 2011 PC edition files of American McGee's Alice. Install the VPK and choose ONE of the two identical Multi-7 servers (ATM.rip or Linx), or stage from your own PC copy using vita/stage_data.py. No libshacccg.suprx, vitaGL, or vitaShaRK required. Allow ~2.5 GB free on ux0: when downloading and extracting psv-Alice1-data.zip (1.14 GiB) on the Vita. For manual installation, extract psv-Alice1-data.zip directly into ux0:data/ so ux0:data/Alice1/base/pak0.pk3 exists. Optional language/dub packs live in ux0:data/Alice1/base/loc/ and are selectable under Options > Game > Language (or Auto). Accept the VitaShell extended permissions prompt when installing the VPK (used by the optional native auto-updater). Installs separately from legacy Looking Glass builds (ALICELG01 / ux0:data/alice/); saves live in ux0:data/Alice1/save/. Back up ux0:data/Alice1/save/ before removing game data.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

@@ -1,0 +1,18 @@
+{
+  "id": 2612,
+  "name": "maniaVita",
+  "author": "sadports102",
+  "category": "game",
+  "platform": "vita",
+  "titleid": "MAVT00001",
+  "repo": "sadports102/mania-vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2612-maniavita.png",
+  "description": "a mania for vita 1k -5k\nA homebrew osu!mania-style rhythm game for the PlayStation Vita, written in C with SDL2.",
+  "requirements": "- A PS Vita / PS TV with HENkaku / Ensō (any homebrew-enabled firmware)\n- Put .osz files or song folders in ux0:data/osumania/songs/.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

@@ -1,0 +1,18 @@
+{
+  "id": 2527,
+  "name": "Earn to Die 2",
+  "author": "PKpro4",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "E2D200001",
+  "repo": "PKpro4/EarnToDie2Vita",
+  "asset": "*.vpk",
+  "prerelease": true,
+  "icon": "2527-earn-to-die-2.png",
+  "description": "PS Vita port loader for Earn to Die 2 (so-loader, vitaGL). Bring your own APK; no game files included.\nA fan-made PS Vita port of Earn to Die 2 (Android v1.4.41) built as a so-loader: the port loads the unmodified libEarnToDie2.so and libc++_shared.so from your own APK and supplies the Android runtime layers (bionic libc, FalsoJNI, EGL/GLES via vitaGL, AAssetManager, input bridge and a software audio mixer for the game's Cocos2dxHelper audio calls).",
+  "requirements": "- This VPK contains no game files. It is only the loader. You need your own copy of the Android game (v1.4.41, com.notdoppler.earntodie2).\n- kubridge.skprx under KERNEL in ur0:tai/config.txt\n- libshacccg.suprx in ur0:/data/ (install with ShaRKBR33D)\n- From your own APK, copy lib/armeabi-v7a/.so and the assets/ folder to ux0:data/earntodie2/. See the README for the full layout.\n- PS Vita on firmware 3.60–3.74 with HENkaku / h-encore / Enso.\n- kubridge.skprx enabled in ur0:tai/config.txt under KERNEL.\n- libshacccg.suprx at ur0:/data/libshacccg.suprx (or\n- ur0:/data/external/libshacccg.suprx) — required by vitaGL; ShaRKBR33D is\n- Extract the game data from your APK following\n- game assets. You must own the game to use it.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

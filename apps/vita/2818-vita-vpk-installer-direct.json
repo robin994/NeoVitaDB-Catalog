@@ -1,0 +1,18 @@
+{
+  "id": 2818,
+  "name": "Vita VPK Installer Direct",
+  "author": "theheroGAC",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "VPKDIRECT",
+  "repo": "theheroGAC/Vita-VPKInstaller-Direct",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2818-vita-vpk-installer-direct.png",
+  "description": "Download and install VPKs directly on the Vita.\nDownload a VPK from a direct link, inspect its Title ID and version before installing, and choose whether to keep the downloaded file.",
+  "requirements": "- PasteUnlock is optional for pasting URLs.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

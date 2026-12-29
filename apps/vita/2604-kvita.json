@@ -1,0 +1,19 @@
+{
+  "id": 2604,
+  "name": "KVita",
+  "author": "Daezepam",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "KVIT00001",
+  "repo": "Daezepam/KVita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2604-kvita.png",
+  "description": "Unofficial Kick client for PS Vita: live streams up to 720p60 with hardware decoding.",
+  "requirements": "",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "ai_assisted": true,
+  "trusted": false
+}

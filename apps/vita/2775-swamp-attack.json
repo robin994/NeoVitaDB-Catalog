@@ -1,0 +1,18 @@
+{
+  "id": 2775,
+  "name": "Swamp Attack",
+  "author": "LukeMCPE",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "SWMP00001",
+  "repo": "Lukemcpe/Swamp_Attack_to_Vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2775-swamp-attack.png",
+  "description": "Unofficial PS Vita wrapper/port of Swamp Attack (v3.0.1, Android / Marmalade SDK).",
+  "requirements": "- Note: No copyrighted game files are included in this repository. You must supply your own legitimately obtained Android APK (v3.0.1) of Swamp Attack.\n- PS Vita / PS TV with CFW (HENkaku / h-encore).\n- kubridge.skprx installed and loaded in ur0:tai/config.txt.\n- Copy the game data from your APK's assets/ folder into ux0:data/swampattack/ (you can skip mmadsdk/).\n- Place SwampAttack.s3e into ux0:data/swampattack/ (it is unpacked automatically on first launch).",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

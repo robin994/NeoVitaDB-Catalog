@@ -1,0 +1,18 @@
+{
+  "id": 2561,
+  "name": "Glitch Blocks",
+  "author": "Tobi PJ",
+  "category": "game",
+  "platform": "vita",
+  "titleid": "GLCH00004",
+  "repo": "tobipjuk/glitch-blocks",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2561-glitch-blocks.png",
+  "description": "8x8 block-placement puzzle for PS Vita homebrew (VitaSDK, MIT)\nAn 8x8 block-placement puzzle for the PS Vita, as homebrew for consoles running HENkaku (or another taiHEN-based homebrew enabler). Drop pieces from a tray of three onto the grid, fill rows and columns to clear them, and keep going as long as anything still fits. Neon-on-black look, synthesised chiptune audio, no network, no ads.",
+  "requirements": "- Install: copy GlitchBlocks.vpk to your Vita and install it with VitaShell (needs HENkaku/Ensō). Title ID GLCH00004.\n- Copy it to the Vita's memory card, for example over VitaShell's FTP or USB mode.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

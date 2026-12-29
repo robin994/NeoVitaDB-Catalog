@@ -1,0 +1,19 @@
+{
+  "id": 2747,
+  "name": "Skate 3 Vita",
+  "author": "irolup",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "SKTV00001",
+  "repo": "irolup/skate-3-vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2747-skate-3-vita.png",
+  "description": "A PS Vita Skate 3 port of the skate-3-rust-engine from the Xbox 360 Skate 3.",
+  "requirements": "",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "ai_assisted": true,
+  "trusted": false
+}

@@ -1,0 +1,18 @@
+{
+  "id": 2749,
+  "name": "Snails",
+  "author": "xesf",
+  "category": "game",
+  "platform": "vita",
+  "titleid": "SNAI00001",
+  "repo": "xesf/snails",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2749-snails.png",
+  "description": "Snails is a 2D platformer and puzzle game where the main objective is to help the snails reach the level exit.\nThey are slow and dumb, and they sure need you!",
+  "requirements": "- The game's source assets (images, sounds and data files) are not GPL and are not in this repository. assets/src, assets/legacy and the legacy replays are git-ignored and must never be pushed to a public remote. docs/ASSETS.md records where each file comes from.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

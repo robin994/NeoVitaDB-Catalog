@@ -1,0 +1,18 @@
+{
+  "id": 2769,
+  "name": "Sumvita",
+  "author": "stevenjc2009-byte",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "SUMV00001",
+  "repo": "stevenjc2009-byte/sumvita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2769-sumvita.png",
+  "description": "A calculator for the PS Vita that shows its working. Sumvita has normal, scientific and graphing calculators, an algebra mode, and 92 GCSE question tools. Every answer can open a step-by-step page that sets out the working the way a maths teacher would.",
+  "requirements": "",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

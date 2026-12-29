@@ -1,0 +1,18 @@
+{
+  "id": 2523,
+  "name": "Dungeon Hunter 2",
+  "author": "MetalSyntax",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "PSVDH0002",
+  "repo": "MetalSyntax/Dungeon-Hunter-2-vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2523-dungeon-hunter-2.png",
+  "description": "Dungeon Hunter 2 native port for PS Vita via so-loader\nA native port of Gameloft's Dungeon Hunter 2 (Android) to the PlayStation Vita, built on TheFloW's so-loader technique: the original Android .so libraries are relocated and run directly on the Vita, with a from-scratch FalsoJNI-based bridge standing in for the parts of the Android runtime the game calls into (rendering surface, touch input, asset loading, audio), rendering through vitaGL built from source.\n- PsVitaAlive -",
+  "requirements": "",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

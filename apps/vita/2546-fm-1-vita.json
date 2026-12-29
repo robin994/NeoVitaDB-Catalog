@@ -1,0 +1,18 @@
+{
+  "id": 2546,
+  "name": "FM-1 Vita",
+  "author": "jorgehontoriaj",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "FMVT00001",
+  "repo": "jorgehontoriaj/m-vave-fm1-psvita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2546-fm-1-vita.png",
+  "description": "Open firmwares for the M-VAVE FM-1 synthesizer running natively on PS Vita. The touch screen shows the FM-1 panel with its real layout.",
+  "requirements": "- Una PS Vita o PS TV con HENkaku o Ensō (firmware 3.60–3.74).",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

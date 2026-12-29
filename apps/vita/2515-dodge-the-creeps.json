@@ -1,0 +1,18 @@
+{
+  "id": 2515,
+  "name": "Dodge the Creeps",
+  "author": "WolffsRoom",
+  "category": "game",
+  "platform": "vita",
+  "titleid": "GDDC40001",
+  "repo": "WolffsRoom/DodgeTheCreeps-PSVita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2515-dodge-the-creeps.png",
+  "description": "Godot's 2D dodge-and-survive demo on PS Vita.\nAvoid waves of enemies and survive as long as possible in this Vita build of the Godot demo.",
+  "requirements": "Install on a homebrew-enabled PS Vita.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

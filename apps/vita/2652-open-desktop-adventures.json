@@ -1,0 +1,18 @@
+{
+  "id": 2652,
+  "name": "Open Desktop Adventures",
+  "author": "sergiou87",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "ODAA00001",
+  "repo": "sergiou87/open-desktop-adventures",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2652-open-desktop-adventures.png",
+  "description": "Accurate portable re-implementation of Indiana Jones and his Desktop Adventures and Star Wars: Yoda Stories\nA highly accurate portable version of Indiana Jones and his Desktop Adventures and Star Wars: Yoda Stories, based on the byte-matching decompilations in indydesk-decomp and yodesk-decomp.",
+  "requirements": "- Original game files are not included. You must supply your own copy of Indiana Jones and his Desktop Adventures and/or Star Wars: Yoda Stories.\n- Nintendo Switch: copy open-desktop-adventures-v1.0.0-switch.nro to sdmc:/switch/ and place original game files in sdmc:/indydesk and/or sdmc:/yodesk.\n- PS Vita: install open-desktop-adventures-v1.0.0-vita.vpk and place original game files in ux0:/data/indydesk and/or ux0:/data/yodesk.\n- PSP: extract open-desktop-adventures-v1.0.0-psp.zip into ms0:/PSP/GAME/ and place original game files in ms0:/indydesk and/or ms0:/yodesk.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": 2743,
+  "name": "Silent Hill 3",
+  "author": "AngeloGalav",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "SILH00003",
+  "repo": "AngeloGalav/sh3-vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2743-silent-hill-3.png",
+  "description": "Experimental recompilation of the PC version of Silent Hill 3 for the PS Vita",
+  "requirements": "- libshacccg.suprx",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "ai_assisted": true,
+  "trusted": false
+}

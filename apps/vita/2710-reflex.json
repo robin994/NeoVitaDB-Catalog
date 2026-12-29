@@ -1,0 +1,18 @@
+{
+  "id": 2710,
+  "name": "Reflex",
+  "author": "snØwz",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "RXVW00001",
+  "repo": "jnavesnow/MX-vs-ATV-Reflex-PS-Vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2710-reflex.png",
+  "description": "Full MX VS ATV Reflex port for PS Vita with replay saving and wifi transfer to PC.\nA fan-made port of MX vs. ATV Reflex (2009) to the PlayStation Vita: the game's own riding through the OpenReflex core, drawn by a renderer written for the Vita, with the original menus.",
+  "requirements": "- Fixes online play and adds first-person camera options. No game files are included: you need your own copy of MX vs. ATV Reflex for PC.\n- Updating from 1.16: install only the new reflex-vita.vpk over the old one. No data files changed. Everyone who plays together needs 1.17.\n- Installing for the first time: install the .vpk with VitaShell, run the data builder, then copy the folder reflex it makes to ux0:data/ on the Vita.\n- Not affiliated with or endorsed by THQ Nordic, Rainbow Studios or any rights holder. No game files are included. You need your own copy of the PC version, and data files made from it.\n- See the project page for the full list.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

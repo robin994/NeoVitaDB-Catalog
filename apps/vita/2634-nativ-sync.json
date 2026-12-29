@@ -1,0 +1,18 @@
+{
+  "id": 2634,
+  "name": "Nativ Sync",
+  "author": "KingTorro",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "NSYN00001",
+  "repo": "TheLostPantheon/nativ-sync",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2634-nativ-sync.png",
+  "description": "Nativ's companion for the PS Vita: save sync with Project Nativ\nThe PlayStation Vita side of Project Nativ's save sync: play a game on your Vita, carry on in Nativ on your computer, and back again.",
+  "requirements": "",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

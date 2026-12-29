@@ -1,0 +1,18 @@
+{
+  "id": 2859,
+  "name": "World of Warcraft",
+  "author": "Raizhald",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "WOWV00001",
+  "repo": "Raizhald/WoWVita",
+  "asset": "*.vpk",
+  "prerelease": true,
+  "icon": "2859-world-of-warcraft.png",
+  "description": "World of Warcraft 1.12.1 (Vanilla) on the PS Vita - a native Vita client that plays on private servers.",
+  "requirements": "- A 1.12.1 private server without Warden anticheat (for example Microbot WoW, logon.microbot-wow.net)\n- Your own WoW 1.12.1 game files (the Data folder with terrain.MPQ, model.MPQ, ...)\n- A PS Vita with HENkaku / h-encore / Enso and VitaShell",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

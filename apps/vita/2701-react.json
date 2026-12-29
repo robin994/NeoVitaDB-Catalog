@@ -1,0 +1,18 @@
+{
+  "id": 2701,
+  "name": "reAct",
+  "author": "Freakler",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "REACT0000",
+  "repo": "Freakler/vita-reAct",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2701-react.png",
+  "description": "Re-Activate Vita Dev/Testkits by tricking the clock",
+  "requirements": "",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

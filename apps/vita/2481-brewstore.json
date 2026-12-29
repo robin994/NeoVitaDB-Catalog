@@ -1,0 +1,18 @@
+{
+  "id": 2481,
+  "name": "BrewStore",
+  "author": "theheroGAC",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "BREWSVITA",
+  "repo": "theheroGAC/BrewStoreVita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2481-brewstore.png",
+  "description": "A homebrew store front-end for the PlayStation Vita that browses the Brewology catalog directly on the console.",
+  "requirements": "",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

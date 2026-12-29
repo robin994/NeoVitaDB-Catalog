@@ -1,0 +1,18 @@
+{
+  "id": 2853,
+  "name": "ViViD",
+  "author": "isage",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "VVID00001",
+  "repo": "isage/vivid",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2853-vivid.png",
+  "description": "Use a PS Vita as a wired DualShock 3 controller.\nMaps extra controller buttons to the rear touchpad. Supports wired USB connections to compatible hosts.",
+  "requirements": "USB cable and a compatible PS3, PSTV or PC.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

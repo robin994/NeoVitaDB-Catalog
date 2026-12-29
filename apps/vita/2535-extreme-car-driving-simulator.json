@@ -1,0 +1,18 @@
+{
+  "id": 2535,
+  "name": "Extreme Car Driving Simulator",
+  "author": "franciscoclou",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "ECDS00001",
+  "repo": "franciscoclou/extremecardriving-vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2535-extreme-car-driving-simulator.png",
+  "description": "Vita port of Extreme Car Driving Simulator 4.17.6 by AxesInMotion. Free-roam driving with analog stick, buttons, touch or tilt.\nPS Vita port of the Android game Extreme Car Driving Simulator (version 4.17.6) by AxesInMotion, made with a loader that runs the game's original ARM libraries.\nFeatures:\nTouch menus\nDriving with the analog stick and buttons, in all three control modes\nTilt steering using the motion sensor\nHold Select to show or hide the on-screen driving buttons\nSound, and around 60 fps while driving\nThe loader builds on work by TheFloW and the Bladeslinger Vita port.",
+  "requirements": "kubridge.skprx v0.3.1 or newer under *KERNEL\nlibshacccg.suprx in ur0:data/\nFdFix or rePatch recommended\nData files extracted to ux0:data/ecds/",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

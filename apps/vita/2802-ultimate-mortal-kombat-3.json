@@ -1,0 +1,19 @@
+{
+  "id": 2802,
+  "name": "Ultimate Mortal Kombat 3",
+  "author": "gmejia11",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "UMKT00003",
+  "repo": "gmejia11/UMK3-Vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2802-ultimate-mortal-kombat-3.png",
+  "description": "A native PlayStation Vita port of Ultimate Mortal Kombat 3 for iOS, built from the decompilation of the iOS release (v1.2.59).",
+  "requirements": "- libshacccg.suprx\n- kubridge is not needed\n- The game's data, from your .ipa",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "ai_assisted": true,
+  "trusted": false
+}

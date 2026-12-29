@@ -1,0 +1,18 @@
+{
+  "id": 2644,
+  "name": "NFS Underground 2 (danos-x5)",
+  "author": "danos-x5",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "NFSU2VITA",
+  "repo": "danos-x5/NFSUG2_VITA",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2644-nfs-underground-2-danos-x5.png",
+  "description": "Need for Speed Underground 2 port for the PS VITA\nA fan project that enables you to play your own PC copy of Need For Speed Underground 2 (Version 1.2) on your PS VITA.",
+  "requirements": "- PS Vita with HENkaku / Ensō and VitaShell\n- About 2.5 GB free on the memory card\n- CapUnlocker is recommended: it lets the port use the Vita's fourth CPU core.\n- PSVshell is optional but recommended in this playtest state: overclocking the CPU to 500 MHz with it increases performance.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

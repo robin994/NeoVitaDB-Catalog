@@ -1,0 +1,19 @@
+{
+  "id": 2735,
+  "name": "Sheep, Dog 'n' Wolf reVITAlized",
+  "author": "maxxieheart",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "SDWR00001",
+  "repo": "maxxieheart/Sheep-Dog-n-Wolf-reVITAlized",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2735-sheep-dog-n-wolf-revitalized.png",
+  "description": "Unofficial PS Vita port of Sheep, Dog 'n' Wolf, built on Rewooled. No game data included: you need your own copy of the PC game.\nSheep, Dog 'n' Wolf reVITAlized is an unofficial, non-commercial port of Sheep, Dog 'n' Wolf (Sheep Raider, 1999), the PC game, to the PS Vita.",
+  "requirements": "- No game data is included. You need your own copy of the PC game. SheepD3D.vpk holds only the port's own program, its own bubble and LiveArea pictures (no game art) and a trophy pack with its own badges. SheepDogWolfVitaInstaller.exe holds only the installer's own code, two of the repository's tools, Python and one open font.\n- Make sure ur0:data/libshacccg.suprx is on the Vita.\n- No game data is in this repository. You need your own, legally owned copy of the PC game. The port reads all\n- levels, pictures, sounds, music and movies from your copy's files. Please don't ask for game files or open issues\n- its own badges: still no game data. You need your own copy of the PC game, copied to the Vita as the wiki's\n- Copy the sheepdogwolf folder it made into ux0:data/ on the Vita, and install SheepD3D.vpk with VitaShell.\n- You need to provide your own files from the original game version, this project does not include any assets",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "ai_assisted": true,
+  "trusted": false
+}

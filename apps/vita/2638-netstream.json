@@ -1,0 +1,18 @@
+{
+  "id": 2638,
+  "name": "NetStream",
+  "author": "GrapheneCt",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "GRVA00024",
+  "repo": "GrapheneCt/NetStream",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2638-netstream.png",
+  "description": "Video player for streaming and local playback.\nPlay compatible online video or open media from HTTP, FTP or local storage.",
+  "requirements": "Internet or local network access when streaming.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

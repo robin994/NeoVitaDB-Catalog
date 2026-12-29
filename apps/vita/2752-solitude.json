@@ -1,0 +1,18 @@
+{
+  "id": 2752,
+  "name": "Solitude",
+  "author": "Matt",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "SOLITUDE0",
+  "repo": "mattthw/QuakespasmSolitude",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2752-solitude.png",
+  "description": "Remaster of Solitude for PS Vita\nQuakespasmSolitude is a port of Solitude for the vita, built ontop of Quakespasm-spiked (a Quake engine ported to Vita by Rinnegatamante).",
+  "requirements": "- Solitude-v0.1.0.zip — the game data. Extract its contents into\n- Create ux0:/data/Quakespasm/ and place quakespasm.pak in it.\n- Create ux0:/data/Quakespasm/Solitude/, extract the zip's contents\n- Create the folder ux0:/data/Quakespasm/ and put quakespasm.pak\n- Create ux0:/data/Quakespasm/Solitude/ and extract the contents",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

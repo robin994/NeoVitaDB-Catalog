@@ -1,0 +1,19 @@
+{
+  "id": 2744,
+  "name": "Silent Hill 3 2003",
+  "author": "vallfrr",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "SILHIL003",
+  "repo": "vallfrr/sh3vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2744-silent-hill-3-2003.png",
+  "description": "Native port of Silent Hill 3 for PlayStationVita",
+  "requirements": "- libshacccg.suprx",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "ai_assisted": true,
+  "trusted": false
+}

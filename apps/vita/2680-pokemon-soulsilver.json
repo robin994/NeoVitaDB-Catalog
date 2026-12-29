@@ -1,0 +1,18 @@
+{
+  "id": 2680,
+  "name": "Pokemon SoulSilver",
+  "author": "Arfatnaik0",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "PKMNSS001",
+  "repo": "Arfatnaik0/CLN-Pokemon-HGSS-PSvita",
+  "asset": "Pokemon-SoulSilver-*.vpk",
+  "prerelease": false,
+  "icon": "2680-pokemon-soulsilver.png",
+  "description": "Native single-screen 16:9 widescreen PS Vita port of Pokemon SoulSilver.\nNative-speed single-screen 16:9 widescreen (960x544) PlayStation Vita port of Pokemon SoulSilver (PKMNSS001), powered by static AOT ARMv5->ARMv7-A recompilation, native ARM7 HLE, PlayStation button prompts, hardware-accelerated vitaGL (SGX543MP4+) 3D rendering across all 4 Vita CPU cores, LiveArea dynamic language switching (EN/ES/FR), Fulldex pause menu, RetroAchievements, Action Replay cheats, Display filters, and 60 FPS Companion HUD.",
+  "requirements": "libshacccg.suprx (required), CapUnlocker (recommended for 4-core performance), Game Files in ux0:data/PKMNSS/",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

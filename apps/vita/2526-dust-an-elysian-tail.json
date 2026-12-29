@@ -1,0 +1,18 @@
+{
+  "id": 2526,
+  "name": "Dust: An Elysian Tail",
+  "author": "quangnhat249",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "DUST00001",
+  "repo": "dtwnkhung/dust-an-elysian-tail-vita",
+  "asset": "*.vpk",
+  "prerelease": true,
+  "icon": "2526-dust-an-elysian-tail.png",
+  "description": "This is a wrapper/loader port of Dust: An Elysian Tail (iOS) for the PS Vita.",
+  "requirements": "- Legal / Compliance Notice: This VPK contains only the open-source loader binary and original custom LiveArea assets. It does not include any copyrighted game files, executables, or assets. You must supply your own legally obtained Dust: An Elysian Tail iOS v1.7 .ipa and follow the setup steps in the README (https://github.com/dtwnkhung/dust-an-elysian-tail-vita#setup-instructions-for-end-users).\n- Install kubridge.skprx, fd_fix.skprx (skip if using rePatch), and libshacccg.suprx.\n- Prepare your own iOS .ipa using python3 tools/prepare_dust_data.py --ipa /path/to/Dust.ipa --out dust_data and copy the output into ux0:data/dust/.\n- Install kubridge (https://github.com/bythos14/kubridge/releases) and\n- FdFix (https://github.com/TheOfficialFloW/FdFix/releases): copy kubridge.skprx\n- Note: Do not install fd_fix.skprx if you are already using rePatch (rePatch\n- Copy the contents of dust_data/ into ux0:data/dust/ on your PS Vita so you end up\n- See the project page for the full list.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

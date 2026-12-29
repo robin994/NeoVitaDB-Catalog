@@ -1,0 +1,18 @@
+{
+  "id": 2755,
+  "name": "SoundShaper",
+  "author": "Davide Villa",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "SSHP00001",
+  "repo": "nyirsh/soundshaper",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2755-soundshaper.png",
+  "description": "Mod engine for the VITA and PS3 versions of Sound Shapes!\nMods for Sound Shapes on the PS Vita and the PS3, installed with rePatch on the Vita and r3patch on the PS3.",
+  "requirements": "- A downloaded mod goes into ux0:data/soundshaper/, in the folder of the mod that has its id already (which it replaces), or else in a folder named after its id. Each download is checked against the size and SHA-256 the server gives it, and replaces the old folder only once it is unpacked whole. The mod is then chosen in your list, with what it needs, so START installs it.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

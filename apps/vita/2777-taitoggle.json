@@ -1,0 +1,18 @@
+{
+  "id": 2777,
+  "name": "taiToggle",
+  "author": "jimbob4000",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "TAITOGGLE",
+  "repo": "jimbob4000/taiToggle-Vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2777-taitoggle.png",
+  "description": "PS Vita app: switch taiHEN plugins on and off without editing config.txt by hand\nA PS Vita app that lists the plugins in your taiHEN config and lets you switch each one on or off.",
+  "requirements": "- Lists every plugin in your tai config (ux0:tai/config.txt if you have one, otherwise ur0:tai/config.txt), A to Z, with the section it's under: KERNEL, main, ALL or a title ID.\n- Install the VPK with VitaShell or any VPK installer, open taiToggle, switch plugins on or off, press Square to save, and restart the Vita.\n- If the Vita doesn't start properly after a change, hold L while powering on to start without plugins. Then switch the plugin back, or copy config_taiToggle_backup.txt over the tai config.\n- Test mode: create an empty ux0:data/taiToggle/test and put a copy of your config at ux0:data/taiToggle/taitest/config.txt. The app then edits only the copy.\n- Requires HENkaku/taiHEN. Tested on firmware 3.65.\n- Lists every plugin line in your tai config (ux0:tai/config.txt if you have one, otherwise ur0:tai/config.txt), A to Z, with the section it's under: KERNEL, main (LiveArea), ALL (every app) or a title ID.\n- Requires HENkaku/taiHEN.\n- See the project page for the full list.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": true,
+  "trusted": false
+}

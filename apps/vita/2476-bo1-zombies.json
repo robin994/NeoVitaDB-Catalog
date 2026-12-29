@@ -1,0 +1,18 @@
+{
+  "id": 2476,
+  "name": "BO1 Zombies",
+  "author": "Voyd282",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "BOZM00001",
+  "repo": "Voyd282/bo1-zombies-vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2476-bo1-zombies.png",
+  "description": "Call of Duty: Black Ops (2010) Zombies running natively on a hacked PS Vita: every zombies map of the PC game, plus mods and custom maps from your own PC install.",
+  "requirements": "- ur0:data/libshacccg.suprx (the shader compiler; extract it once with ShaRKF00D if you don't have it yet)\n- Free space on ux0: about 350 MB for Kino der Toten alone, about 2.7 GB for every map and many mods",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

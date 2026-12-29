@@ -1,0 +1,18 @@
+{
+  "id": 2806,
+  "name": "Vector",
+  "author": "franciscoclou",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "VECT00001",
+  "repo": "franciscoclou/vector-vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2806-vector.png",
+  "description": "Loader port of Vector (Android, 1.2.0) to the PS Vita.\nAn unofficial port of Vector 1.2.0 (Nekki) to the PlayStation Vita.\nThis isn't a remake. The game's original ARM code runs unmodified on the Vita, and this project supplies everything underneath it: a loader for the game's Marmalade executable and a replacement for the runtime it was built on.\n- The whole single-player game: Story, Bonus levels and Hunter mode, at 60 fps.\n- The full edition, with no ads.\n- Button controls in runs and in the menus. The touchscreen works everywhere too.\n- The intro and ending videos, if you have ffmpeg when you prepare the game data.\n- Offline only.",
+  "requirements": "- kubridge.skprx\n- libshacccg.suprx\n- Game Data Files: Android (Vector 1.2.0 APK, prepared with make_game_data.py into ux0:data/vector/)\n- About 180 MB free on ux0:",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

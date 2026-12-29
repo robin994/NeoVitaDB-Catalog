@@ -1,0 +1,18 @@
+{
+  "id": 2640,
+  "name": "NFS Carbon",
+  "author": "Swisha33",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "NFSCVITA0",
+  "repo": "Swisha33/NFSCVita",
+  "asset": "*.vpk",
+  "prerelease": true,
+  "icon": "2640-nfs-carbon.png",
+  "description": "Need for Speed Carbon, on the PS Vita\nNeed for Speed Carbon (PC v1.4) on the PS Vita: static recompilation of your own NFSC.exe with a sceGxm renderer. Unofficial fan port.",
+  "requirements": "- PS Vita with HENkaku / Ensō and VitaShell\n- About 5.5 GB free on the memory card\n- CapUnlocker is strongly recommended: it lets the port use the Vita's fourth CPU core.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": true,
+  "trusted": false
+}

@@ -1,0 +1,18 @@
+{
+  "id": 2440,
+  "name": "An Apparently Normal Room",
+  "author": "MaloneCZSD",
+  "category": "game",
+  "platform": "vita",
+  "titleid": "AANR54383",
+  "repo": "MaloneCZSD/AnApparentlyNormalRoom",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2440-an-apparently-normal-room.png",
+  "description": "An Apparently Normal Room for Playstation Vita.",
+  "requirements": "",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": 2677,
+  "name": "poke-survivors vita",
+  "author": "Eurycake",
+  "category": "game",
+  "platform": "vita",
+  "titleid": "POKE30001",
+  "repo": "Eurycake/poke-survivors-vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2677-poke-survivors-vita.png",
+  "description": "A Vampire Survivors style fangame for the PS Vita written in C (vitaGL + VitaSDK). Also builds on Windows for quick testing.",
+  "requirements": "- No ROMs are included here. You need to supply your own Pokemon Emerald (USA/Europe) .gba ROM to extract the maps and tilesets.\n- To install PSVshell: copy PSVshell.skprx to ur0:tai/ and add ur0:tai/PSVshell.skprx under KERNEL in ur0:tai/config.txt, then reboot (or install it via AutoPlugin II).",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "ai_assisted": true,
+  "trusted": false
+}

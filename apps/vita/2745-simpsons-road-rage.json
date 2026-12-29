@@ -1,0 +1,19 @@
+{
+  "id": 2745,
+  "name": "Simpsons Road Rage",
+  "author": "Element 22",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "SMRR00001",
+  "repo": "elmnt22/vita-roadrage",
+  "asset": "*.vpk",
+  "prerelease": true,
+  "icon": "2745-simpsons-road-rage.png",
+  "description": "A native port of The Simpsons Road Rage for the PlayStation Vita.\nA native PlayStation Vita port of The Simpsons Road Rage, built on a C++ decompilation of the GameCube release and running the GameCube disc's own data on the console. That covers the front end, all six starting locations, passengers, traffic, pedestrians, the HUD, movies, sound and music, and saving.",
+  "requirements": "- You need your own copy of the game: The Simpsons Road Rage for GameCube, PAL (GSPP69). No game data is included.\n- Install roadrage.vpk with VitaShell (title ID SMRR00001). libshacccg.suprx must be at ur0:data/external/libshacccg.suprx.\n- Copy your disc image (.rvz, .iso or .gcm) to ux0:data/roadrage/. On the first start the game installs itself from it (a few minutes, about 800 MB free needed) and checks every file. Or copy the disc's extracted files to ux0:data/roadrage/data/ yourself.\n- This repository does not contain any game assets or assembly whatsoever. An existing copy of the game is required.\n- No game data is included. This repository has no game assets. You need\n- HENkaku / Ensō by TheFloW and contributors. Players need them to run",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "ai_assisted": true,
+  "trusted": false
+}

@@ -1,0 +1,18 @@
+{
+  "id": 2843,
+  "name": "VitaSubsonic",
+  "author": "Thomas Radeck",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "VSUB00001",
+  "repo": "radi7777/VitaSubsonic",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2843-vitasubsonic.png",
+  "description": "Navidrome / Subsonic music player for the PS Vita - offline albums, radio, podcasts, lyrics, visualizer\nA music player for the PS Vita, for Navidrome / Subsonic servers, your own music files, internet radio and podcasts. Version 00.40. The Vita sibling of AmiSubsonic, with a look inspired by Feishin.",
+  "requirements": "",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

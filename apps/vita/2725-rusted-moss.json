@@ -1,0 +1,18 @@
+{
+  "id": 2725,
+  "name": "Rusted Moss",
+  "author": "Botarguirix",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "RMSS00001",
+  "repo": "Botarguirix/RustedMossVita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2725-rusted-moss.png",
+  "description": "Unofficial PS Vita port of Rusted Moss, a GameMaker twin-stick metroidvania built around a grappling hook.",
+  "requirements": "",
+  "screenshots": [],
+  "trophies": false,
+  "ai": true,
+  "trusted": false
+}

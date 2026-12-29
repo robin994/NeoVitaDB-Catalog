@@ -1,0 +1,18 @@
+{
+  "id": 2669,
+  "name": "PIB Configuration Tool",
+  "author": "SonicMastr",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "PIGS00001",
+  "repo": "SonicMastr/PIB-Configuration-Tool",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2669-pib-configuration-tool.png",
+  "description": "Installer and Configuration Tool for Pigs in a Blanket on the PSVita",
+  "requirements": "",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

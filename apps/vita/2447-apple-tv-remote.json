@@ -1,0 +1,18 @@
+{
+  "id": 2447,
+  "name": "Apple TV Remote",
+  "author": "withLogic",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "ATVR00001",
+  "repo": "withLogic/apple-tv-remote",
+  "asset": "*.vpk",
+  "prerelease": true,
+  "icon": "2447-apple-tv-remote.png",
+  "description": "Unofficial native Apple TV remote for PlayStation Vita, with pairing, app launcher and Now Playing.\nAn unofficial native homebrew remote for Apple TV HD and Apple TV 4K, built for the PlayStation Vita. Control a paired Apple TV over your local network using the Vita's buttons, analog stick and touchscreen.",
+  "requirements": "- For manual connection, put the actual IPv4 address and advertised Companion TCP port on one line in ux0:data/apple-tv-remote/endpoint.txt, then press L in the device picker. The Companion port is not fixed.\n- External artwork lookup requests send app bundle identifiers and the storefront to Apple's catalog. Create ux0:data/apple-tv-remote/artwork-offline.txt and restart to disable external artwork lookups. Pairing and local remote control do not require those lookups.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

@@ -1,0 +1,18 @@
+{
+  "id": 2540,
+  "name": "first_game_demo",
+  "author": "irolup",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "VSDK00420",
+  "repo": "irolup/baltrogue_engine",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2540-first-game-demo.png",
+  "description": "small psvita game engine\nCross-platform game engine for PS Vita and Linux, with a visual editor on Linux.",
+  "requirements": "",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

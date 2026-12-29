@@ -1,0 +1,19 @@
+{
+  "id": 2695,
+  "name": "Rally Mayhem",
+  "author": "rsn8887",
+  "category": "game",
+  "platform": "vita",
+  "titleid": "RLYM00001",
+  "repo": "rsn8887/RallyMayhem",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2695-rally-mayhem.png",
+  "description": "A top-down racing game inspired by the classic Amiga game Rally Cross Challenge.\nA tiny top-down racing game with 1-5 local players, inspired by Grand Prix Simulator on the Amstrad CPC and Rally Cross Challenge on the Amiga.",
+  "requirements": "",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "ai_assisted": true,
+  "trusted": false
+}

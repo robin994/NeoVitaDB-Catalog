@@ -1,0 +1,18 @@
+{
+  "id": 2614,
+  "name": "MarioKartVita",
+  "author": "Comet Games",
+  "category": "game",
+  "platform": "vita",
+  "titleid": "SMKV54321",
+  "repo": "Comet-Games/SuperMarioKartPSVita",
+  "asset": "*.vpk",
+  "prerelease": true,
+  "icon": "2614-mariokartvita.png",
+  "description": "A Super Mario Kart style game for the PS Vita",
+  "requirements": "",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

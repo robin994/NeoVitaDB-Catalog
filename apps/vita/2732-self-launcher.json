@@ -1,0 +1,18 @@
+{
+  "id": 2732,
+  "name": "Self Launcher",
+  "author": "M Ibrahim",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "SELF00001",
+  "repo": "Ibrahim778/SelfLauncher",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2732-self-launcher.png",
+  "description": "PAF application to browse the vita and launch self files directly with optional arguments",
+  "requirements": "",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

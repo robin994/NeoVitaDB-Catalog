@@ -1,0 +1,18 @@
+{
+  "id": 2610,
+  "name": "Loader Companion Loader",
+  "author": "M Ibrahim",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "LOADCOMP0",
+  "repo": "Ibrahim778/LoaderCompanionLoader",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2610-loader-companion-loader.png",
+  "description": "App that will load my 2 plugins loaderCompanion and loaderCompanionKernel for use with VitaFTPI-Core. Use if you don't know how to install plugins or are scared and want to prevent bricks.",
+  "requirements": "- App that will load my 2 plugins loaderCompanion and loaderCompanionKernel for use with VitaFTPI-Core. Use if you don't know how to install plugins or are scared and want to prevent bricks.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

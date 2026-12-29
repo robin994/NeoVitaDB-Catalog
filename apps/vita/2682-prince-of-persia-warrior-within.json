@@ -1,0 +1,18 @@
+{
+  "id": 2682,
+  "name": "Prince of Persia Warrior Within",
+  "author": "MetalSyntax",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "PSVPOPWW1",
+  "repo": "MetalSyntax/Prince-of-Persia-Warrior-Within-vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2682-prince-of-persia-warrior-within.png",
+  "description": "Android to PS Vita port of Prince fo Persia Warrior Within for iOS",
+  "requirements": "- No game files are included. rebase.bin is still derived from your own copy of the game executable (see v1.0 notes below).\n- Enso 3.60/3.65, ur0:tai/kubridge.skprx under KERNEL, and libshacccg.suprx in ur0:data/.\n- Assets: from your FairPlay-decrypted v1.0.7 .ipa, copy the contents of Payload/<App>.app/ to ux0:data/princeofpersiawarriorwithin/game_app/. Put rebase.bin in ux0:data/princeofpersiawarriorwithin/.\n- Verified on PS Vita console. VPK version 01.11; install over v1.1.0, game data unchanged.\n- No game files are included. rebase.bin is derived from the game executable, so you generate it yourself from your own copy (see below).\n- The port has 13 trophies + platinum, mapped from the game's own achievements. The trophy set installs on the first launch. It needs NoTrpDrm.suprx under main in ur0:tai/config.txt (reboot after\n- libshacccg.suprx in ur0:data/ (extract it with ShaRKBR33D).\n- See the project page for the full list.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

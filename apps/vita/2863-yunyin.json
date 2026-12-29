@@ -1,0 +1,18 @@
+{
+  "id": 2863,
+  "name": "Yunyin",
+  "author": "ATSPwang618",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "PF2A47F97",
+  "repo": "ATSPwang618/YUNYIN",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2863-yunyin.png",
+  "description": "Modern-style NetEase Cloud Music player for PS Vita. The interface is in Chinese.",
+  "requirements": "",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

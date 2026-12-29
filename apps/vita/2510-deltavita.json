@@ -1,0 +1,18 @@
+{
+  "id": 2510,
+  "name": "DeltaVita",
+  "author": "MetalSyntax",
+  "category": "emulator",
+  "platform": "vita",
+  "titleid": "DLTV00001",
+  "repo": "MetalSyntax/DeltaVita",
+  "asset": "*.vpk",
+  "prerelease": true,
+  "icon": "2510-deltavita.png",
+  "description": "Unofficial native PS Vita port inspired by Delta: libretro cores, .deltaskin skins in portrait and landscape, PlayStation-style UI\nAn unofficial, native PS Vita take on Delta, Riley Testut's multi-system iOS emulator. DeltaVita is not affiliated with Delta or Riley Testut. It is a native launcher (vita2d) plus one libretro core per console, each statically linked into its own app and started with sceAppMgrLoadExec. Its sister project is DeltaDroid (Android).",
+  "requirements": "- Copy your ROMs to ux0:data/DeltaVita/roms/.\n- Copy your ROMs to ux0:data/DeltaVita/roms/ (subfolders are read up to 2 levels deep).\n- Copy the result to ux0:data/DeltaVita/skins//.\n- Games, BIOS files and Delta's skins are never distributed. You always need your own legally obtained copies.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

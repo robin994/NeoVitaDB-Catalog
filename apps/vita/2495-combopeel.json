@@ -1,0 +1,18 @@
+{
+  "id": 2495,
+  "name": "ComboPeel",
+  "author": "Retroaria",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "CPEL00001",
+  "repo": "Retroaria/combo-peel-vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2495-combopeel.png",
+  "description": "PS Vita plugin that unlocks the lock screen by holding the left stick down and pressing X.",
+  "requirements": "- Requer HENkaku/Ensō com 'Enable Unsafe Homebrew' ativado. Para remover, instale o VPK de novo e aperte Triângulo (Desinstalar).\n- Requisitos: HENkaku/Ensō com 'Enable Unsafe Homebrew' ativado nas HENkaku Settings.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

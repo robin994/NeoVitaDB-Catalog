@@ -1,0 +1,18 @@
+{
+  "id": 2488,
+  "name": "Burnout Dominator 2.0",
+  "author": "LAB0ULANGE",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "BRND00001",
+  "repo": "LAB0ULANGE/BurnoutDominator-Vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2488-burnout-dominator-2-0.png",
+  "description": "Native port of Burnout Dominator (PSP) to the PS Vita, by static recompilation\nA native port of Burnout Dominator (PSP) to the PS Vita, made by statically recompiling the game's PSP executable to ARM code with PSPRecomp. This is not an emulator: the game's code runs natively, with its own renderer on the Vita's GXM, and sound, movies and saves rebuilt for the Vita.",
+  "requirements": "- Put your own ISO/CSO (ULES00703) in ux0:pspemu/ISO/, install the VPK with VitaShell, start Burnout Dominator 2.0: the first launch installs the game from your ISO, once. About 1.1 GB free needed on ux0:. See the README (https://github.com/LAB0ULANGE/BurnoutDominator-Vita#readme).\n- A PS Vita / PS TV on HENkaku / Ensō, with VitaShell (https://github.com/TheOfficialFloW/VitaShell)\n- ur0:data/external/. The game's shaders ship compiled; it is only a fallback.\n- ur0:data/external/libshacccg.suprx.\n- About 1.1 GB free on ux0:\n- Put your Burnout Dominator ISO or CSO in ux0:pspemu/ISO/ (where\n- If no ISO is found, the game tells you: copy it to ux0:pspemu/ISO/ and start",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

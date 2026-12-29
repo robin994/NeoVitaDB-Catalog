@@ -1,0 +1,18 @@
+{
+  "id": 2516,
+  "name": "Dragon Ball Z: BT4",
+  "author": "manumastro",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "BTFV00010",
+  "repo": "manumastro/DBZ-BT4-Tag-Team-Decomp-Vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2516-dragon-ball-z-bt4.png",
+  "description": "PS Vita port of Dragon Ball Z: Budokai Tenkaichi 4 (BT4decomp), based on DBZ-BT4-Tag-Team-Decomp and Tenkaichi3Decomp-Vita\nA native PS Vita port of Budokai Tenkaichi 4 (Team BT4's B14 Rev2 of Dragon Ball Z: Budokai Tenkaichi 3), based on NauTaro's DBZ-BT4-Tag-Team-Decomp (BT4decomp, built on z3xox's Tenkaichi3Decomp) and on arielxflores's Tenkaichi3Decomp-Vita, the BT3 port for the Vita, through my fork of it (its optimized branch: the same speed-ups in both). The game's own code is compiled for the Vita, with the renderer for the Vita's GPU (vitaGL), the sound, touch and controls of the BT3 Vita port and all of its speed-ups. It is not an emulator.",
+  "requirements": "- Recommended: the CapUnlocker kernel plugin, which lets the game use the Vita's fourth CPU core.\n- About 6 GB free on ux0: for the game files (the .iso as it is, or the files unpacked from it)",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

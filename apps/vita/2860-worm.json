@@ -1,0 +1,18 @@
+{
+  "id": 2860,
+  "name": "Worm",
+  "author": "Willems Davy",
+  "category": "game",
+  "platform": "vita",
+  "titleid": "JOYR00011",
+  "repo": "joyrider3774/worm_embedded",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2860-worm.png",
+  "description": "a copter / worm game remake with 5 game modes and a seed system written for embedded systems, consoles and handhelds\nWorm is a remake of the classic copter / worm game: hold a button to climb, let go to fall, and fly as far as you can through a cave that never ends. This is the 128x128 version of my SDL3 Worm for small handhelds and consoles, with the same five game modes and fixed levels.",
+  "requirements": "",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

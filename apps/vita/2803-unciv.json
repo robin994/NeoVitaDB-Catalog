@@ -1,0 +1,18 @@
+{
+  "id": 2803,
+  "name": "Unciv",
+  "author": "JAKLI78",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "UNCV00001",
+  "repo": "JAKLI78/Unciv_ps_vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2803-unciv.png",
+  "description": "Turn-based civilization strategy on PS Vita.\nBuild and expand a civilization in the Vita port of this open-source strategy game.",
+  "requirements": "Install on a homebrew-enabled PS Vita.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

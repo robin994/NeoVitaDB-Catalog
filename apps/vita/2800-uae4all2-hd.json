@@ -1,0 +1,18 @@
+{
+  "id": 2800,
+  "name": "UAE4All2 HD",
+  "author": "theheroGAC",
+  "category": "emulator",
+  "platform": "vita",
+  "titleid": "UAE4ALLHD",
+  "repo": "theheroGAC/UAE4ALL2-HD-VITA",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2800-uae4all2-hd.png",
+  "description": "A cleaned PlayStation Vita build of UAE4ALL2 HD, an Amiga emulator based on the UAE4ALL2 project.",
+  "requirements": "- Copy legally obtained Kickstart ROMs to:\n- Copy Amiga disk images to a folder on ux0: or uma0:.\n- For the CD32 preset, both ROMs are required:\n- Copy the .lha files to any accessible folder on your Vita (ux0: or uma0:).",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

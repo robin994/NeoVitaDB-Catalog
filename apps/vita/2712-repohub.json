@@ -1,0 +1,18 @@
+{
+  "id": 2712,
+  "name": "RepoHub",
+  "author": "robDevs",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "REPOHUB01",
+  "repo": "robDevs/RepoHub",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2712-repohub.png",
+  "description": "Browse GitHub repositories and download releases from PS Vita.",
+  "requirements": "Wi-Fi is required. Public browsing does not require a personal access token.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

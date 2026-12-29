@@ -1,0 +1,18 @@
+{
+  "id": 2555,
+  "name": "GameNexumVita",
+  "author": "Paxrisen",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "GNXV00001",
+  "repo": "Paxrisen/GameNexumVita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2555-gamenexumvita.png",
+  "description": "An all-in-one suite and optional LiveArea replacement for the PS Vita, in the design of the GameNexum app.",
+  "requirements": "- PS Vita or PS TV with HENkaku / Ensō (taiHEN). Enable unsafe homebrew in the HENkaku settings.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": true,
+  "trusted": false
+}

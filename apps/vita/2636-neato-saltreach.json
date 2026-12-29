@@ -1,0 +1,18 @@
+{
+  "id": 2636,
+  "name": "Neato Saltreach",
+  "author": "joeyv24-collab",
+  "category": "game",
+  "platform": "vita",
+  "titleid": "NEAT00001",
+  "repo": "joeyv24-collab/neato.veta",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2636-neato-saltreach.png",
+  "description": "A PS Vita homebrew open-world superhero game. Neato survives an accident in the flooded, quarantined island district of Saltreach and comes out able to absorb kinetic energy: every fall, sprint and hit charges her up.",
+  "requirements": "- Needs ur0:data/libshacccg.suprx (install it with ShaRKBR33D if missing).\n- ur0:data/libshacccg.suprx. Most modded Vitas already have it. If yours doesn't, install",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

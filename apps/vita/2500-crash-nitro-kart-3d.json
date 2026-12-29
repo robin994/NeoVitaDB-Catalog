@@ -1,0 +1,18 @@
+{
+  "id": 2500,
+  "name": "Crash Nitro Kart 3D",
+  "author": "MetalSyntax",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "PSVCNK001",
+  "repo": "MetalSyntax/Crash-Nitro-Kart-iOS-vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2500-crash-nitro-kart-3d.png",
+  "description": "iOS to PS Vita port of Crash Nitro Kart\nAn unofficial, native iOS-to-PS Vita wrapper port of Crash Bandicoot Nitro Kart 3D (iOS 1.0, originally developed by Polarbit on its Fuse engine). There is no .so here: the port ships its own Mach-O loader, which maps the original 32-bit ARMv6 iOS executable (iFuse) into Vita RAM and replaces the Apple frameworks it uses (Foundation/UIKit, OpenGL ES 1.1, AudioQueue) with native implementations built on vitaGL and the Vita system libraries. The game engine runs unmodified.",
+  "requirements": "- ur0:tai/kubridge.skprx\n- Shader Compiler: libshacccg.suprx must be in ur0:data/ (extract it with ShaRKBR33D).\n- Game Files: a decrypted Crash Bandicoot Nitro Kart 3D 1.0 .ipa",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

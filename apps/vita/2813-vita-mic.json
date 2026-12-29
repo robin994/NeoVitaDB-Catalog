@@ -1,0 +1,18 @@
+{
+  "id": 2813,
+  "name": "Vita Mic",
+  "author": "M Ibrahim",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "VMIC00001",
+  "repo": "Ibrahim778/VitaMic",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2813-vita-mic.png",
+  "description": "Uses the PS Vita as a microphone for a PC. Connect the Vita's audio output to the PC's audio input with a cable and launch the app.",
+  "requirements": "",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

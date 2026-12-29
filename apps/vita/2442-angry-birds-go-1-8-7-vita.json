@@ -1,0 +1,18 @@
+{
+  "id": 2442,
+  "name": "Angry Birds Go! 1.8.7 Vita",
+  "author": "Masturbeto",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "ABGO00187",
+  "repo": "Masturbeto/abgo-187-vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2442-angry-birds-go-1-8-7-vita.png",
+  "description": "Port of the Android version of Angry Birds Go! 1.8.7 for PS Vita, with all six worlds, the game installs itself on first launch.\nA native PS Vita port of the Android release of Angry Birds Go! 1.8.7, built with the so-loader technique: the loader runs the game's own ARM library (libABK.so) as an Android NativeActivity and translates what it needs to Vita equivalents (vitaGL graphics, OpenSL ES audio, FalsoJNI).\nThe VPK contains no game files. Build abgo187.apk on a PC from your own Angry Birds Go! 1.8.7 \"Full Assets\" APK and its OBB with tools/make_apk187.py (see the repository), copy it to ux0:data/abgo187/ and start the game: a built-in installer unpacks it with a progress bar, only the first time.\nFeatures: worlds 1 to 6, every world unlocks after chapter 1, touch screen plus physical buttons (cursor in menus, steering, abilities, slingshot and pause in races), coins count 1.5x, energy never runs out. Runs fully offline: online features are not available.",
+  "requirements": "- HENkaku / Enso\n- kubridge.skprx installed as a taiHEN plugin (*KERNEL)\n- libshacccg.suprx in ur0:data/ (e.g. ShaRKBR33D)\n- abgo187.apk built from your own Angry Birds Go! 1.8.7 APK and OBB, in ux0:data/abgo187/\n- About 1.5 GB free on ux0:",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

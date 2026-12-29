@@ -1,0 +1,18 @@
+{
+  "id": 2556,
+  "name": "Gangstar Miami Vindication",
+  "author": "MetalSyntax",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "PSVGMV002",
+  "repo": "MetalSyntax/Gangstar-Miami-Vindication-Vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2556-gangstar-miami-vindication.png",
+  "description": "Android to PS Vita port of Gameloft's Gangstar Miami Vindication\nGangstar Miami Vindication is Gameloft's open-world action game, originally released for Android as Gangstar-Miami-Vindication-HD.apk. This port runs the compiled native library (libGangster2.so) from the Android release directly on the PS Vita's ARM Cortex-A9 processor, using a dynamic loader (soloader) and an Android environment emulation layer (FalsoJNI), with vitaGL providing the GLES 1.1 fixed-function rendering backend. The .so has no JNI_OnLoad/RegisterNatives — every JNI entry point is resolved by symbol name and invoked by hand, following the exact lifecycle order of the real Android Activity/Renderer.",
+  "requirements": "- A PS Vita running Custom Firmware (HENkaku or Enso), firmware 3.60/3.65 or later recommended.\n- kubridge installed as a kernel plugin (ur0:tai/config.txt under *KERNEL).\n- libshacccg.suprx installed in ur0:data/.\n- A legally obtained copy of Gangstar Miami Vindication HD (Gangstar-Miami-Vindication-HD.apk, package com.gameloft.android.TBFV.GloftGMHP.ML).",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

@@ -1,0 +1,18 @@
+{
+  "id": 2600,
+  "name": "Kingdom Rush Origins",
+  "author": "Przemek031",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "KROR00001",
+  "repo": "Przemek031/kingdomrush-origins-vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2600-kingdom-rush-origins.png",
+  "description": "Unofficial native PS Vita port of Kingdom Rush Origins (Android version 6.5.04, Ironhide Game Studio).",
+  "requirements": "- Install KingdomRushOrigins.vpk over the old version with VitaShell. Game data in ux0:data/KingdomRushOrigins and saves stay as they are.\n- Requires ur0:data/libshacccg.suprx (run ShaRKF00D once).\n- Copy the created KingdomRushOrigins folder to ux0:data/.\n- taken from your own copy of the game. No game files are included.\n- PS Vita with HENkaku / h-encore / Enso and VitaShell\n- ur0:data/libshacccg.suprx (install and run ShaRKF00D from VitaDB once)\n- About 240 MB free on ux0:\n- Extract the game data on a PC:\n- Copy the KingdomRushOrigins folder to ux0:data/. This file must exist:\n- If the game shows 'game data not found', the files are not in the right place.\n- Ironhide. No game assets or code are distributed here; you must own the game.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

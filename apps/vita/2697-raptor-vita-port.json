@@ -1,0 +1,18 @@
+{
+  "id": 2697,
+  "name": "Raptor Vita Port",
+  "author": "Paxrisen",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "RAPT00001",
+  "repo": "Paxrisen/Raptor-Vita-Port",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2697-raptor-vita-port.png",
+  "description": "Raptor Vita Port is a native PS Vita port of Raptor: Call of the Shadows. It is based on the open-source, reverse-engineered source port skynettx/raptor (itself based on the reverse-engineered codebase by nukeykt), licensed under the GPL-2.0.",
+  "requirements": "- Copy FILE0000.GLB … FILE0004.GLB from your own copy of the game (e.g. GOG) to ux0:data/Raptor/. No game files are included; you need your own copy.\n- Updating from an older version: just install the VPK. Your saves stay in ux0:data/Raptor/.\n- No game data is included. You need your own copy of Raptor (e.g. the GoG version, v1.2 or the old steam version)\n- and copy its data files to your Vita.\n- Fix: open ux0:data/Raptor/SETUP.INI and make sure the [Music] section contains this line:\n- No plugins are required. If you use many plugins, disable the ones listed under ALL in your\n- kubridge 0.3.1 or newer in ur0:tai/config.txt under KERNEL (required)\n- You need the original assets (GLB files) from Raptor Call Of The Shadows shareware or full version 1.2 or higher.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": true,
+  "trusted": false
+}

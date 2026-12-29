@@ -1,0 +1,18 @@
+{
+  "id": 2470,
+  "name": "Block Breaker 3 Unlimited",
+  "author": "MetalSyntax",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "PSVBB3U00",
+  "repo": "MetalSyntax/Block-Breaker-3-Unlimited-vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2470-block-breaker-3-unlimited.png",
+  "description": "iOS to PS Vita port of Block Breaker 3 Unlimited",
+  "requirements": "- Copy its contents to ux0:data/blockbreaker3unlimited/game_app/.\n- Copy rebase.bin to ux0:data/blockbreaker3unlimited/rebase.bin.\n- Game Files: a decrypted Block Breaker 3 Unlimited 1.6.0 iOS .ipa (FairPlay cryptid 0). Open it as a ZIP and extract Payload/BBD3.app/.\n- Copy to the Vita (ux0:data/blockbreaker3unlimited/):\n- This software does NOT contain original game code, binaries, copyrighted graphics, or game assets. The authors do not promote or condone piracy in any way. To play, you must provide your own legally obtained, decrypted copy of the iOS .ipa.\n- Game files are never distributed. You always need your own legally obtained copy of the game.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

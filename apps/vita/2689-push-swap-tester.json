@@ -1,0 +1,18 @@
+{
+  "id": 2689,
+  "name": "Push Swap Tester",
+  "author": "L0Wigh",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "PSTR00000",
+  "repo": "l0wigh/push_swap_tester_vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2689-push-swap-tester.png",
+  "description": "Push Swap Tester for 42 made for the PSVita\nUseless project made to train myself with Vita Dev Suite and push_swap project for 42 school",
+  "requirements": "",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

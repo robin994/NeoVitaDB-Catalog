@@ -1,0 +1,18 @@
+{
+  "id": 2554,
+  "name": "Galaxy on Fire",
+  "author": "Alberwood",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "GOFVITA00",
+  "repo": "Alberwood/gofvita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2554-galaxy-on-fire.png",
+  "description": "Loader port of Galaxy on Fire (iOS) for PS Vita. You need your own copy of the game.",
+  "requirements": "- You must provide your own copy of the IPA (ux0:data/gof/GalaxyOnFire.ipa); it is not included.\n- Nothing else is required: no other plugin, no overclocking tool (the game sets\n- the clocks itself) and no patched files. Install kubridge by copying\n- You also need some free space in ux0: (at least 150 MB) for the IPA and the\n- Extra languages: place a .lang file in ux0:data/gof/lang (same format",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

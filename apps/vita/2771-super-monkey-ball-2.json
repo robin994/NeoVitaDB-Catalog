@@ -1,0 +1,18 @@
+{
+  "id": 2771,
+  "name": "Super Monkey Ball 2",
+  "author": "hypnomalice",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "SVBL00001",
+  "repo": "hypnomalice/Super-Vita-Ball-2",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2771-super-monkey-ball-2.png",
+  "description": "Unofficial native PS Vita port of the Super Monkey Ball 2 Main Game (Story, Challenge, Practice, and Replays) with a custom sceGxm renderer.\nNative ARMv7 PS Vita port of the Super Monkey Ball 2 Main Game from GameCube (Super Vita Ball 2), running with a custom native sceGxm + vitaShaRK renderer.\nIncludes Story Mode, Challenge Mode, Practice Mode, Rankings, and end-to-end Replays (save from Goal Replay pause and watch back in Options > Replay). The HUD and minimap render at native 960 x 544 while 3D stages use automatic per-stage resolution scaling with bounded 60 Hz gameplay catch-up and 1,084 precompiled GXP shaders bundled in the VPK.",
+  "requirements": "Requires ur0:data/libshacccg.suprx (install once via ShaRKBR33D if missing) and the uncompressed USA (NTSC-U) Super Monkey Ball 2 GameCube ISO (GM2E8P, disc 0, rev 0; 1,459,978,240 bytes; SHA-1 36902d42ee1ecea8b2144f3aef2c0fc3a62b71da) at ux0:data/SMBITA/game.iso. Allow ~2.5 GB free if downloading and extracting Game Files directly on the Vita. Works at stock 444 MHz (enable Performance Mode in Vita Options for heaviest stages); 500 MHz via PSVshell recommended for full headroom.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

@@ -1,0 +1,18 @@
+{
+  "id": 2534,
+  "name": "EXP VITA",
+  "author": "lordMagmoon",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "EXPV00001",
+  "repo": "lordMagmoon/EXPVITA",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2534-exp-vita.png",
+  "description": "File manager for PS Vita with Wi-Fi transfers: drag files onto a web page to send them to the console.",
+  "requirements": "- Em Configurações → HENkaku Settings, deixe 'Enable Unsafe Homebrew' ligado (necessário para instalar VPKs).",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

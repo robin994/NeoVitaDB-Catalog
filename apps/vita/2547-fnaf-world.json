@@ -1,0 +1,18 @@
+{
+  "id": 2547,
+  "name": "FNaF World",
+  "author": "noxgp",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "FNAFW0001",
+  "repo": "noxgp/fnafworld_ps_vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2547-fnaf-world.png",
+  "description": "Unofficial native PS Vita port of FNaF World. Clickteam Fusion runtime written in C++, you supply your own game files.\nAn unofficial PS Vita port of FNaF World (Android version 1.0).",
+  "requirements": "- ⚠️ No game files are included. You need your own copy of the FNaF World Android APK.\n- This repository contains no game files. You need your own legally obtained copy of the FNaF World Android APK (and, optionally, the PC version for its extra animations).\n- You need a Vita with HENkaku/Ensō and VitaShell, Python 3 on a computer (Windows, Mac or Linux) or on an Android phone (Termux), and your own FNaF World Android APK.\n- build_data.py writes fnafworld_data/game/ (the game data) and, with --vpk, fnafworld_data/FNaFWorld_Vita_full.vpk. Instead of the full VPK you can also install FNaFWorld_Vita.vpk and copy the game folder to ux0:data/fnafworld/, so that ux0:data/fnafworld/game/game.ccn exists. If the game says 'Game data not found', check that path.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

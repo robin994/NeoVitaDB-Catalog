@@ -1,0 +1,18 @@
+{
+  "id": 2844,
+  "name": "VitaSurf",
+  "author": "Breezyslasher",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "VSRF00001",
+  "repo": "Breezyslasher/VitaSurf",
+  "asset": "*.vpk",
+  "prerelease": true,
+  "icon": "2844-vitasurf.png",
+  "description": "A standalone web browser for the PS Vita.",
+  "requirements": "No separate files are listed by the author.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

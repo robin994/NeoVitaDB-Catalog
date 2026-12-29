@@ -1,0 +1,18 @@
+{
+  "id": 2484,
+  "name": "Bruce Lee: Dragon Warrior",
+  "author": "lferrete",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "BRUCELEE1",
+  "repo": "lferrete/brucelee-vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2484-bruce-lee-dragon-warrior.png",
+  "description": "Unofficial PS Vita port of Bruce Lee: Dragon Warrior (Android). Loader-only; game data not included.\nUnofficial port of the Android game Bruce Lee: Dragon Warrior (Digital Legends / Sony Ericsson / Indiagames, v1.15.26, armeabi) to the PS Vita, using vitaGL and the so_util/FalsoJNI ecosystem.",
+  "requirements": "- PS Vita/PSTV with CFW (HENkaku/Enso).\n- kubridge (https://github.com/TheOfficialFloW/kubridge/releases) kernel\n- plugin.\n- FdFix (https://github.com/TheOfficialFloW/FdFix/releases) (recommended).\n- libshacccg.suprx in ur0:data/ — install via\n- Free space in ux0: for the data (~220 MB) and the VPK.\n- Copy kubridge.skprx and fd_fix.skprx to ux0:tai/ and add to\n- > If you use rePatch, do not install fd_fix.skprx.\n- Reboot the console. Install libshacccg.suprx in ur0:data/.\n- copy its contents to ux0:data/brucelee/.\n- Copy kubridge.skprx and fd_fix.skprx to ux0:tai/ and edit",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

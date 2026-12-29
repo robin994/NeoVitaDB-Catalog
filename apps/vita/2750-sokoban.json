@@ -1,0 +1,18 @@
+{
+  "id": 2750,
+  "name": "Sokoban",
+  "author": "Willems Davy",
+  "category": "game",
+  "platform": "vita",
+  "titleid": "JOYR00006",
+  "repo": "joyrider3774/sokoban_embedded",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2750-sokoban.png",
+  "description": "A Sokoban engine for embedded systems, consoles and handhelds\nSokoban is a remake of the classic sokoban game.",
+  "requirements": "",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

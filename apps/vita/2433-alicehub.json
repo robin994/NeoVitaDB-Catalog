@@ -1,0 +1,18 @@
+{
+  "id": 2433,
+  "name": "AliceHub",
+  "author": "AzusaMoe",
+  "category": "emulator",
+  "platform": "vita",
+  "titleid": "ALHB00001",
+  "repo": "TomorrowX6/AliceHub",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2433-alicehub.png",
+  "description": "Open-source, cross-platform native runtime for AliceSoft System 1-4 games. The interface is in Chinese.",
+  "requirements": "- Android: Install the APK, tap the + FAB (or a catalog entry) to import a game, and tap Start Game. Storage can be switched between app-private and shared (Internal Storage → AliceHub) in Settings.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

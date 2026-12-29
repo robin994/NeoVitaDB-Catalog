@@ -1,0 +1,18 @@
+{
+  "id": 2692,
+  "name": "PVITA",
+  "author": "nockkyJR",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "VHOM00001",
+  "repo": "nockkyJR/PVITA",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2692-pvita.png",
+  "description": "PVITA: a console-style home screen launcher for JB PS Vita (Lua Player Plus)\nYour Vita games, PSP and PS1 games, retro ROMs, apps and a homebrew store, in one big-art home screen that you can make your own.",
+  "requirements": "- PVITA needs Enable Unsafe Homebrew turned on in HENkaku Settings. Without it, game icons and\n- A PS Vita or PS TV jailbroken with HENkaku-family homebrew (HENkaku / Ensō, h-encore², or HENlo).\n- This is a beta, tested on firmware 3.60 so far.\n- You need a PC and your Vita on the same Wi-Fi network (or a USB cable).\n- Copy PVITA_v0.5.0.vpk to a folder on ux0:, for example ux0:VPK/. Create the folder if\n- Choose Install plugin and confirm.\n- Put your games where Adrenaline finds them, on ux0:pspemu, uma0:pspemu or imc0:pspemu:\n- Copy your ROMs to one of these places:\n- Put the game files directly in that folder. For disc-based systems (PS1, Dreamcast, Mega-CD,\n- PVITA can download box art from libretro-thumbnails. You need an internet connection. Downloads\n- Copy it to ux0:data/VitaHome/roms/covers//, using the folder name from the table\n- Copy it to ux0:data/VitaHome/.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

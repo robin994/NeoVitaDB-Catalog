@@ -1,0 +1,18 @@
+{
+  "id": 2602,
+  "name": "Kodi SPDW",
+  "author": "SilverCrow",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "SPDWKODI1",
+  "repo": "SilverCrow2323/kodi-vita",
+  "asset": "*.vpk",
+  "prerelease": true,
+  "icon": "2602-kodi-spdw.png",
+  "description": "Kodi 21.3 \"Omega\" on the PlayStation Vita. Unofficial native port.",
+  "requirements": "- You need a PS Vita that runs homebrew, and libshacccg.suprx in ur0:data/ (not included).",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

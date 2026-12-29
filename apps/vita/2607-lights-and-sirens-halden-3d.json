@@ -1,0 +1,18 @@
+{
+  "id": 2607,
+  "name": "Lights And Sirens Halden 3D",
+  "author": "erinthegato",
+  "category": "game",
+  "platform": "vita",
+  "titleid": "LASH00003",
+  "repo": "erinthegato/Lights-And-Sirens-Halden-3D",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2607-lights-and-sirens-halden-3d.png",
+  "description": "An open-world, low-poly police simulator for the PS Vita, inspired by LSPDFR. You are unit 31-14 on patrol in a made-up, Halden-flavoured Norwegian town: stop people and cars, run names over the radio, search, arrest, book suspects at the station and see how the court rules on your cases.",
+  "requirements": "- Copy LASH3D.vpk to the Vita and install it with VitaShell. Saves go to ux0:data/LASH3D/.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

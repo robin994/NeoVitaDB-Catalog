@@ -1,0 +1,18 @@
+{
+  "id": 2837,
+  "name": "VitaMon",
+  "author": "MrWhite2312-IS",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "VMON00001",
+  "repo": "MrWhite2312-IS/VitaPCMonitor",
+  "asset": "*.vpk",
+  "prerelease": true,
+  "icon": "2837-vitamon.png",
+  "description": "Turn your PS Vita into a wireless hardware monitor for your Windows PC: CPU/GPU load and temps, game FPS, RAM, network and disk.\nCPU, GPU, temperatures, RAM, network and disk on the Vita's screen, updated every second over WiFi.",
+  "requirements": "- A PS Vita (or PS TV) with HENkaku / Ensō and VitaShell.\n- A Windows 10/11 PC on the same network as the Vita (WiFi or Ethernet).\n- WiFi (FTP): press SELECT in VitaShell, then open the ftp://IP:1337 address it shows in your PC's file explorer and copy the VPK to ux0:data/.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

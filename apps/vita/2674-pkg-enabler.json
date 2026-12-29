@@ -1,0 +1,18 @@
+{
+  "id": 2674,
+  "name": "PKG Enabler",
+  "author": "Freakler",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "PKGENABLE",
+  "repo": "Freakler/vita-PKGEnabler",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2674-pkg-enabler.png",
+  "description": "Enable the built-in Package Installer\nA small tool to create a Package Installer bubble and re-enable its functionality via plugin.",
+  "requirements": "- A small tool to create a Package Installer bubble and re-enable its functionality via plugin.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

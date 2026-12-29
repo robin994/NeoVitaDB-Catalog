@@ -1,0 +1,18 @@
+{
+  "id": 2552,
+  "name": "FTPzilla Vita",
+  "author": "DavisDev",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "FTPSZILLA",
+  "repo": "DavisDev/FtpzillaVita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2552-ftpzilla-vita.png",
+  "description": "FTP client for the PS Vita.\nConnect to an FTP server, browse remote folders and download files to the Vita.",
+  "requirements": "Network connection and access to an FTP server.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

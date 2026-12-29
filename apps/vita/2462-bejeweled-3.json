@@ -1,0 +1,18 @@
+{
+  "id": 2462,
+  "name": "Bejeweled 3",
+  "author": "creeperhat4-del",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "BJWL00003",
+  "repo": "creeperhat4-del/bejeweled3-xbox360ver-vita-port",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2462-bejeweled-3.png",
+  "description": "An unofficial, work-in-progress port of the Xbox 360 (XBLA) release of Bejeweled 3 to the PlayStation Vita. It uses static recompilation. The game's PowerPC code is translated to C++ ahead of time and built for the Vita's ARM CPU. It is not emulation.",
+  "requirements": "- The game's data files are not included. You need your own copy of the Xbox 360 version. The script in this repository makes the game data from it, see Installing (https://github.com/creeperhat4-del/bejeweled3-xbox360ver-vita-port/blob/main/README.md#installing).\n- kubridge.skprx\n- Updating from 1.0.0: install the new VPK over the old one. Your saves and the game data in ux0:data/bejeweled3/ stay; nothing else to copy.\n- is a platinum trophy. This needs the NoTrpDrm plugin, see Trophies.\n- A PS Vita or PS TV on HENkaku/Ensō.\n- kubridge (https://github.com/bythos14/kubridge), the stock release, loaded as a kernel plugin.\n- libshacccg.suprx at ur0:data/libshacccg.suprx. The port uses it once, on the first launch, to prepare the game's\n- About 300 MB of free space on ux0:.\n- To make the game data: a Linux PC with Python 3 (with NumPy and Pillow), ffmpeg and rsvg-convert (from librsvg).\n- See the project page for the full list.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": true,
+  "trusted": false
+}

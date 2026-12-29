@@ -1,0 +1,19 @@
+{
+  "id": 2428,
+  "name": "Achtung, die Kurve!",
+  "author": "rsn8887",
+  "category": "game",
+  "platform": "vita",
+  "titleid": "ACHT00001",
+  "repo": "rsn8887/AchtungDieKurve",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2428-achtung-die-kurve.png",
+  "description": "Local multiplayer arcade game inspired by the Amiga classic.\nSteer a growing line and outlast the other players without touching their trails or your own.",
+  "requirements": "Homebrew-enabled PS Vita or PS TV.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "ai_assisted": true,
+  "trusted": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": 2615,
+  "name": "Marvel vs. Capcom 2 (DC Port)",
+  "author": "Samir Herculano",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "MVC200002",
+  "repo": "zSamyMan/mvc2-vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2615-marvel-vs-capcom-2-dc-port.png",
+  "description": "A native PS Vita port of Marvel vs. Capcom 2: New Age of Heroes (Dreamcast/NAOMI version). It is not an emulator: the game's code is natively compiled for the Vita's ARM CPU, and the port supplies what the Dreamcast and Sega's libraries did, with vitaGL drawing on the Vita's GPU.",
+  "requirements": "- Put the USA image of the disc (.chd, .gdi, .cue, or an .iso of track 3), in ux0:data/mvc_2/disc/.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "ai_assisted": true,
+  "trusted": false
+}

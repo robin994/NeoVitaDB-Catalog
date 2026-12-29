@@ -1,0 +1,18 @@
+{
+  "id": 2509,
+  "name": "Delta Squad",
+  "author": "Ian Garnett",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "DLTA00001",
+  "repo": "ianfrombailey/deltasquad",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2509-delta-squad.png",
+  "description": "Delta Squad is a decompilation of Star Wars: Republic Commando for the original Xbox (USA release).",
+  "requirements": "- libshacccg.suprx\n- About 3.5 GB free on ux0:, or about 8 GB free for a full disc image\n- A disc image of the USA Xbox release (full disc image or XISO).",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": 2653,
+  "name": "OpenDollhouse",
+  "author": "Zenaror",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "ODH000001",
+  "repo": "zenaror/opendollhouse",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2653-opendollhouse.png",
+  "description": "Open-source C/C++ engine for playing The Sims Complete Collection on PS Vita.\nOpenDollhouse is an independent, open-source C/C++ engine for the original The Sims and its seven expansion packs. It aims to preserve the gameplay and presentation of the PC game across desktop and portable platforms.\nThe experimental PS Vita build supports neighborhood exploration, household simulation, Buy and Build modes, object interactions, saving and loading. Compatibility is incomplete, and some lots may exhibit slow gameplay and extended loading times.\nThe engine incorporates C++ code from Sims3DS, with origins in FreeSims and FreeSO, and uses Simitone as a behavioral reference. Development is AI assisted. Commercial game files are not distributed with the engine.",
+  "requirements": "Requires a homebrew-enabled PS Vita and game files from your own PC installation of The Sims Complete Collection. Copy the complete game folder contents to ux0:data/OpenDollhouse/game/. No additional plugins are known to be required; a plugin-free hardware test is pending.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "ai_assisted": true,
+  "trusted": false
+}

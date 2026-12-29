@@ -1,0 +1,19 @@
+{
+  "id": 2861,
+  "name": "Worms Armageddon Vita",
+  "author": "Zenaror",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "WAVT00005",
+  "repo": "zenaror/minhocas-armagedom",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2861-worms-armageddon-vita.png",
+  "description": "Native PS Vita port of Worms Armageddon using static x86 recompilation.\nAn unofficial, open-source native port of the PC version of Worms Armageddon for PlayStation Vita, using static x86 recompilation. The project builds on wa-web by dogukanduran and uses recomp-kit by veritr1x for executable translation and Win32 compatibility.\nThe current experimental version supports offline Quick Play against AI opponents, custom matches, missions and replay playback, with fullscreen gameplay and touchscreen support. A complete Quick Play match has been tested on physical Vita hardware. Busy scenes may drop below 30 FPS. Online and ad hoc multiplayer are not supported yet.\nDevelopment is AI assisted. Original commercial game files are not included.",
+  "requirements": "Requires a homebrew-enabled PS Vita and files from your own Worms Armageddon GOG v3.8.1 PC installation. Copy the installation contents to ux0:data/WormsArmageddon/game/, retaining WA.exe and original subdirectories. No additional plugins are known to be required; a plugin-free hardware test is pending.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "ai_assisted": true,
+  "trusted": false
+}

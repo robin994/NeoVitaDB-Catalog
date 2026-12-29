@@ -1,0 +1,19 @@
+{
+  "id": 2642,
+  "name": "NFS Hot Pursuit 2",
+  "author": "Element 22",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "NFSHP2002",
+  "repo": "elmnt22/vita-nfshp2",
+  "asset": "*.vpk",
+  "prerelease": true,
+  "icon": "2642-nfs-hot-pursuit-2.png",
+  "description": "A native port of Need for Speed: Hot Pursuit 2 (PS2) for the PlayStation Vita.\nA native PlayStation Vita port of Need for Speed: Hot Pursuit 2, built on a C++ reimplementation of the PS2 game's engine and running the PS2 disc's own data on the console. That covers the front end, cars, tracks, cops, HUD, movies, speech, sound effects and music.\nThe goal is to play like the PS2 original. Gameplay, physics, AI and handling keep the retail behaviour; every Vita optimisation is checked against the reference code for identical results. There is no emulation and no recompiler: the game runs as native ARM code.",
+  "requirements": "- Need for Speed: Hot Pursuit 2 for PS2, PAL version 1.00 (SLES-50731). Other regions and versions are not supported.\n- libshacccg.suprx extracted to ur0:data/libshacccg.suprx. The renderer compiles some shaders on the console and needs it.\n- About 3.2 GB free on the memory card for the game data.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "ai_assisted": true,
+  "trusted": false
+}

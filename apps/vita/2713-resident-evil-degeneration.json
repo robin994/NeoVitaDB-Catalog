@@ -1,0 +1,18 @@
+{
+  "id": 2713,
+  "name": "Resident Evil: Degeneration",
+  "author": "lferrete",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "REDEGEN01",
+  "repo": "lferrete/redeg-vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2713-resident-evil-degeneration.png",
+  "description": "Unofficial PS Vita port of Resident Evil: Degeneration (iOS 1.03.00). Loader-only; game data not included.\nUnofficial native port of the iOS game Resident Evil: Degeneration (Capcom, v1.03.00, bundle jp.co.capcom.residentevil.en, ARMv6) to the",
+  "requirements": "- Loader-only VPK; game data must be supplied by the user.\n- The LiveArea artwork is derived from the original game and remains the property of its rights holders. Game data is not included; use your own legally acquired, decrypted copy of the iOS game.\n- > or any other game data. You must provide a legally obtained, decrypted\n- PS Vita / PSTV with CFW (HENkaku/Enso).\n- kubridge (https://github.com/TheOfficialFloW/kubridge/releases) kernel\n- plugin.\n- FdFix (https://github.com/TheOfficialFloW/FdFix/releases) (recommended;\n- do not use together with rePatch).\n- libshacccg.suprx in ur0:data/ — install via\n- About 50 MB free in ux0: for the game data, saves, logs and the VPK.\n- Copy kubridge.skprx and fd_fix.skprx to ux0:tai/ and add them to\n- > If you use rePatch, do not install fd_fix.skprx.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

@@ -1,0 +1,18 @@
+{
+  "id": 2851,
+  "name": "VitaVault (theheroGAC)",
+  "author": "theheroGAC",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "VTBK00001",
+  "repo": "theheroGAC/VitaVault-Backup-utility",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2851-vitavault-theherogac.png",
+  "description": "VitaVault is an all-in-one backup utility for the PlayStation Vita, designed to make data preservation simple, fast, and highly customizable. Whether you want to back up save games, trophies, licenses, or specific custom folders, VitaVault provides the tools you need with a native GPU-accelerated interface.",
+  "requirements": "- VitaVault is installed as an UNSAFE homebrew and requires extended permissions to access system partitions (such as ur0:, vd0:, tm0:, etc.). Modifying or restoring system files carries a risk of bricking your console or losing sensitive data.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

@@ -1,0 +1,18 @@
+{
+  "id": 2574,
+  "name": "He-Man",
+  "author": "gmejia11",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "HEMAN0001",
+  "repo": "gmejia11/he-man_vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2574-he-man.png",
+  "description": "PS Vita port of the Android game He-Man: The Most Powerful Game in the Universe\nThe port works by loading the official Android ARMv7 executables in memory, resolving its imports with native functions and patching it in order to properly run. By doing so, it's basically as if we emulate a minimalist Android environment in which we run natively the executable as is.",
+  "requirements": "- kubridge.skprx",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

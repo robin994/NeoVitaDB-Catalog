@@ -1,0 +1,18 @@
+{
+  "id": 2629,
+  "name": "Mushihimesama Bug Panic",
+  "author": "nahucirujano",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "BUGP00004",
+  "repo": "nahucirujano/bugpanic-vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2629-mushihimesama-bug-panic.png",
+  "description": "An unofficial PlayStation Vita port of iOS Mushihimesama Bug Panic (CAVE, 2010, version 1.0.7).",
+  "requirements": "- Install kubridge v0.3.1 Hotfix (by bythos14) and extract libshacccg.suprx to ur0:data/.\n- Extract your own Mushihimesama - Bug Panic v1.0.7.ipa (it is a ZIP) and copy the contents of Payload/BUG PANIC.app/ to ux0:data/bugpanic/app/. If using FTP, use binary transfer mode.\n- This project contains no game files. You need your own copy of the iOS game.\n- A PlayStation Vita with HENkaku / h-encore / Ensō. Tested on PCH-2000 and PCH-1000, both on firmware 3.60 with Ensō.\n- kubridge v0.3.1 Hotfix by bythos14 installed (ur0:tai/kubridge.skprx listed under KERNEL in ur0:tai/config.txt).\n- libshacccg.suprx extracted to ur0:data/ (required by vitaGL).\n- See the project page for the full list.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

@@ -1,0 +1,18 @@
+{
+  "id": 2753,
+  "name": "Sonic Robo Blast 2",
+  "author": "KiddRwxSsj",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "SRBV00001",
+  "repo": "KiddRwxSsj/srb2-vita",
+  "asset": "*.vpk",
+  "prerelease": true,
+  "icon": "2753-sonic-robo-blast-2.png",
+  "description": "PlayStation Vita port of Sonic Robo Blast 2 (v2.2.15) with hardware rendering via vitaGL\nThis is a port of Sonic Robo Blast 2 v2.2.15 to the PlayStation Vita. It uses SRB2's own OpenGL renderer running on top of vitaGL. Menus, levels, saves, music and sound all work on real hardware, and most of the effort went into getting it to run at a playable frame rate.",
+  "requirements": "- Built-in benchmark: put a benchmark.txt in ux0:data/srb2 and the game tours the levels and writes the results. See the README.\n- Install srb2.vpk with VitaShell over the previous version. Game data and saves in ux0:data/srb2 stay as they are. You still need libshacccg.suprx in ur0:data/.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

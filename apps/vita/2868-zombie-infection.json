@@ -1,0 +1,18 @@
+{
+  "id": 2868,
+  "name": "Zombie Infection",
+  "author": "MetalSyntax",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "PSVZI0001",
+  "repo": "MetalSyntax/Zombie-Infection-vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2868-zombie-infection.png",
+  "description": "iOS to PS Vita port of Zombie Infection Gameloft\nAn unofficial, native iOS-to-PS Vita wrapper port of Zombie Infection (originally developed by Gameloft). Unlike the Android ports, there is no .so here: this port ships its own Mach-O loader that maps the official iOS ARM executable (ZombieInfection, from the 1.0.0 IPA) into PS Vita RAM and replaces the Apple frameworks it uses (Foundation, UIKit, CoreGraphics, CoreAudio, OpenGL ES) with native implementations on top of vitaGL, OpenAL Soft, FreeType and the Vita system libraries. The game itself is built on the Irrlicht engine, which the loader runs untouched.",
+  "requirements": "- kubridge.skprx\n- libshacccg.suprx\n- Game Files: a decrypted Zombie Infection 1.0.0 iOS .ipa (FairPlay cryptid 0). Open it as a ZIP and extract Payload/ZombieInfection.app/.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

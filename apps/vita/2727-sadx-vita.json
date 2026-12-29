@@ -1,0 +1,19 @@
+{
+  "id": 2727,
+  "name": "SADX Vita",
+  "author": "Acer_man",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "SADX00001",
+  "repo": "Acer-2006/Sonic-Adventure-DX-PSVita-port",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2727-sadx-vita.png",
+  "description": "Sonic Adventure DX PSVita port, a fan port that allows you to play the Steam version on your psvita! Warning! This is an ai assisted port (if this is an issue, do not use this port) At the time of writing, consider anything in the test branch to be a w.i.p and heavily subject to bugs, glitches and perhaps performance issues.",
+  "requirements": "- Just a pre release alpha, don't expect perfection in any way. As such if you do run into any bugs or glitches, please do let me know, as it would be most helpful. A reminder, this does not contain any game files and you will need to source them yourself from your own legitimate PC copy",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "ai_assisted": true,
+  "trusted": false
+}

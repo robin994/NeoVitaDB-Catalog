@@ -1,0 +1,18 @@
+{
+  "id": 2715,
+  "name": "RetroVault",
+  "author": "Humpelfunftel",
+  "category": "emulator",
+  "platform": "vita",
+  "titleid": "RETROVLT1",
+  "repo": "Humpelfunftel/RetroVault-Vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2715-retrovault.png",
+  "description": "Open-source retro gaming frontend for PS Vita supporting 15 systems, with Retro Arena, Special Challenges, global leaderboards and customizable profiles.",
+  "requirements": "Homebrew-enabled PS Vita. Use your own legally obtained game files. Back up ux0:data/RetroVault/ before updating. Nintendo DS support remains experimental and requires kubridge 0.3.1 or newer and libshacccg.suprx.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

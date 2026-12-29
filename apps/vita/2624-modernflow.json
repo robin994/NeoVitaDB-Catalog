@@ -1,0 +1,18 @@
+{
+  "id": 2624,
+  "name": "ModernFlow",
+  "author": "Eurycake",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "MODFLWC01",
+  "repo": "Eurycake/Modernflow",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2624-modernflow.png",
+  "description": "Native C PS Vita game launcher with PSish, DECKish, Flixish, Cartridge, Xish, and NSWish views.\nModernFlow is a native C game launcher for PlayStation Vita with six customizable view styles (PSish, DECKish, Flixish, Cartridge, Xish, and NSWish), custom-made 3D cartridges and discs, Hidden Games category with 4-digit PIN lock, direct Vita/emulator/Adrenaline launching, Visual Artwork Picker (Libretro, local RetroArch thumbnails, RetroFlow, HexFlow, LaunchBox, and SteamGridDB with QR phone key setup), Easy RetroFlow Migration, Crop & Adjust, and built-in plugin management.",
+  "requirements": "",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

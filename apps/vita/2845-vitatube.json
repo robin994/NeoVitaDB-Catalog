@@ -1,0 +1,18 @@
+{
+  "id": 2845,
+  "name": "VitaTube",
+  "author": "DIGP1",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "VTTB00001",
+  "repo": "DIGP1/VitaTube",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2845-vitatube.png",
+  "description": "Unofficial YouTube homebrew client for PS Vita written in C, featuring video & live stream playback via libmpv/FFmpeg, search, and touch controls.",
+  "requirements": "",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

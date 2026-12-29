@@ -1,0 +1,18 @@
+{
+  "id": 2558,
+  "name": "Ghost Trick Vita",
+  "author": "Liam Sullivan",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "GHTR00001",
+  "repo": "liambsulliva/ghost-trick-vita",
+  "asset": "ghosttrick-*[!g].vpk",
+  "prerelease": false,
+  "icon": "2558-ghost-trick-vita.png",
+  "description": "Unofficial decompilation and port of Ghost Trick: Phantom Detective\nA PS Vita port of Ghost Trick that runs the original DS game logic with a single-screen interface, drawn with either the 2023 remaster's art or the DS cartridge's own.",
+  "requirements": "- ur0:data/libshacccg.suprx.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

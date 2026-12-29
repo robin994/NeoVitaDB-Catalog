@@ -1,0 +1,18 @@
+{
+  "id": 2772,
+  "name": "SuperChix '76",
+  "author": "mctery",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "SCHIX0076",
+  "repo": "mctery/superchix76-vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2772-superchix-76.png",
+  "description": "Unofficial PS Vita port of SuperChix '76 (2000), with CD image (.cue/.bin) included.\nA 2000 Windows racing game by Fiendish Games and Small Rockets. Choose from 8 drivers and 8 muscle cars to race across the Amazon, desert, England, and San Francisco at night in Rally Race or Cop Chase modes. Game Files include the required .cue/.bin CD image.",
+  "requirements": "HENkaku/Enso + VitaShell, install VPK, extract Game Files to ux0:data/SuperChix76/ (auto-installs on first launch), ~220 MB free space. Optional: CapUnlocker.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

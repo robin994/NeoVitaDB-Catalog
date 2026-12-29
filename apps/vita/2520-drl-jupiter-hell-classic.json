@@ -1,0 +1,18 @@
+{
+  "id": 2520,
+  "name": "DRL / Jupiter Hell Classic",
+  "author": "xob0t",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "JHCV00001",
+  "repo": "xob0t/drl-vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2520-drl-jupiter-hell-classic.png",
+  "description": "Two turn-based roguelikes in one PS Vita port.\nPS Vita port by xob0t. The same VPK supports DRL and Jupiter Hell Classic and offers a module selector when both are installed.",
+  "requirements": "- Install the VPK with VitaShell and make sure ur0:data/libshacccg.suprx is installed.\n- Copy data from DRL 0.10.12c or your Steam installation of Jupiter Hell Classic 0.14c (0.14D demo also supported) into ux0:data/jhc/. Game data is not included.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

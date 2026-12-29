@@ -1,0 +1,18 @@
+{
+  "id": 2609,
+  "name": "Live2D Cubism Sample",
+  "author": "GrapheneCt",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "L2DC00001",
+  "repo": "GrapheneCt/LiveRig",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2609-live2d-cubism-sample.png",
+  "description": "Live2D face tracking software PoC for PS Vita",
+  "requirements": "",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

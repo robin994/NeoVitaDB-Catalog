@@ -1,0 +1,18 @@
+{
+  "id": 2740,
+  "name": "ShotgunK2Vita",
+  "author": "Botarguirix",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "SGKV00002",
+  "repo": "Botarguirix/ShotgunK2Vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2740-shotgunk2vita.png",
+  "description": "Experimental Shotgun King port for PS Vita.\nShotgun King Vita+ is an experimental homebrew project adapting Shotgun King to PlayStation Vita through a custom C runtime and a partial implementation of the SUGAR API. It runs Lua scripts and assets prepared from the user's own game files; it does not load the original Android or Windows binaries.",
+  "requirements": "",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

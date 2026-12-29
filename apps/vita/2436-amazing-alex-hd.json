@@ -1,0 +1,19 @@
+{
+  "id": 2436,
+  "name": "Amazing Alex HD",
+  "author": "jwfeniello",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "ALEX00001",
+  "repo": "jwfeniello/Amazing-Alex-Vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2436-amazing-alex-hd.png",
+  "description": "This is a heavily AI-assisted port of the Android version of Amazing Alex HD 1.0.5 to PlayStation Vita. The loader runs the original ARMv7 game engine using vitaGL, so_util and a small Java compatibility layer.",
+  "requirements": "- The Vita needs homebrew support, VitaShell, the kubridge kernel plugin and\n- ur0:data/libshacccg.suprx. The data preparation script requires Python 3.9+\n- Copy dist/data/amazingalex/ to ux0:data/amazingalex/ on the Vita. The\n- result must contain ux0:data/amazingalex/libamazingalex.so and",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "ai_assisted": true,
+  "trusted": false
+}

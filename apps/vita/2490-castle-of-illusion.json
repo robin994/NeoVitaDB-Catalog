@@ -1,0 +1,18 @@
+{
+  "id": 2490,
+  "name": "Castle of Illusion",
+  "author": "usineur",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "OZ0000001",
+  "repo": "usineur/oz",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2490-castle-of-illusion.png",
+  "description": "This is a native port of Castle of Illusion Starring Mickey Mouse (2013) for the PSVita.",
+  "requirements": "- Copy the shaders in OZ0000001.zip to ux0:data/shader_cache (you should end up with ux0:data/shader_cache/OZ0000001/).",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

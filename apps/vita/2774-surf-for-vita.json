@@ -1,0 +1,18 @@
+{
+  "id": 2774,
+  "name": "Surf for Vita",
+  "author": "Juan Manuel",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "SURF00001",
+  "repo": "jmverges/surf-vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2774-surf-for-vita.png",
+  "description": "PS Vita client for the Surf remote browser: Chromium on your computer, streamed to the Vita\nA PS Vita client for Surf: Chromium runs on a computer and streams to the Vita as H.264, with touch, buttons, text input, tabs and audio. Personal project, tested on a Vita 1000 (Ensō, HENkaku). Clone with --recursive (Surf v0.17.0 is the upstream submodule).",
+  "requirements": "- SurfVita-0.1.0.vpk: the Vita app. Install it with VitaShell (HENkaku or Ensō).\n- Install the VPK on the Vita with VitaShell (HENkaku or Ensō needed).",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

@@ -1,0 +1,18 @@
+{
+  "id": 2622,
+  "name": "Mixtape",
+  "author": "Dadcap",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "HUMM00001",
+  "repo": "dadcapgamer/Mixtape",
+  "asset": "*.vpk",
+  "prerelease": true,
+  "icon": "2622-mixtape.png",
+  "description": "A touch-first music player for the PS Vita (and PSP): library, playlists, folders, background play.\nMixtape is a music player for the PS Vita. Copy music to the memory card (ux0:data/music by default) and play it: by playlist, artist, album and song, or straight from your folders.",
+  "requirements": "- Put your music in ux0:data/music/ (Mixtape creates it on first launch). Folders inside are fine; tags and cover art are read. You can pick another folder in Settings → Library.\n- Mixtape is a music player for the PS Vita. Copy music to the memory card (ux0:data/music by default) and play it: by playlist, artist, album and song, or straight from your folders.\n- Put your music in ux0:data/music/. Mixtape creates this folder the first time it runs. Folders inside it are fine, and Mixtape reads the tags. You can pick a different folder in Settings → Library.\n- See the project page for the full list.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

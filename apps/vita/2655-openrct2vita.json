@@ -1,0 +1,18 @@
+{
+  "id": 2655,
+  "name": "OpenRCT2Vita",
+  "author": "Paxrisen",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "ORCV00001",
+  "repo": "Paxrisen/OpenRCT2Vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2655-openrct2vita.png",
+  "description": "OpenRCT2Vita is a new port built on a modern OpenRCT2 version instead of the old OpenRCT2-CE code base. The focus is on performance, Vita-friendly controls and a few Vita-exclusive extras.",
+  "requirements": "- Your own copy of RollerCoaster Tycoon 2 – no game files are included\n- Copy the OpenRCT2 data folder to ux0:data/OpenRCT2/data/.\n- Copy your RCT2 files (Data, ObjData, Landscapes, Scenarios, …) to ux0:data/OpenRCT2/rct2/.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": true,
+  "trusted": false
+}

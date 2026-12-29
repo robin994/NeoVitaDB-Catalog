@@ -1,0 +1,18 @@
+{
+  "id": 2570,
+  "name": "Gyrovault",
+  "author": "stevenjc2009-byte",
+  "category": "game",
+  "platform": "vita",
+  "titleid": "GYRV00001",
+  "repo": "stevenjc2009-byte/gyrovault",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2570-gyrovault.png",
+  "description": "Gyrovault - tilt the PS Vita to roll a steel ball out of the maze. Two levels, saved progress, in-app updater. VitaSDK + vita2d, written in C.\nA PS Vita homebrew tilt maze. Tilt the console to roll a steel ball through the maze and drop it into the glowing vault hole. Avoid the other holes.",
+  "requirements": "- For the built-in updater to install updates, enable Unsafe Homebrew in HENkaku Settings.\n- If VitaShell fails on it — it has known (https://github.com/TheOfficialFloW/VitaShell/issues/280) trouble (https://github.com/TheOfficialFloW/VitaShell/issues/414) with GitHub release links — scan it with Vita VPK Installer Direct (https://github.com/theheroGAC/Vita-VPKInstaller-Direct) instead, which handles the redirect with libcurl. On firmware without TLS 1.2, downloads from GitHub need iTLS-Enso.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

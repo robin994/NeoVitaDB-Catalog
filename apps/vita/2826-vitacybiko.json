@@ -1,0 +1,18 @@
+{
+  "id": 2826,
+  "name": "VitaCybiko",
+  "author": "TheGh0stShip",
+  "category": "emulator",
+  "platform": "vita",
+  "titleid": "VCYB00001",
+  "repo": "TheGh0stShip/VitaCybiko",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2826-vitacybiko.png",
+  "description": "Cybiko Classic and Xtreme emulator for PS Vita. Classic V2 preview verified in Vita3K; other profiles remain experimental.\nCybiko handheld emulation for PlayStation Vita/PSTV, with selectable Classic V1, Classic V2 and Xtreme profiles.",
+  "requirements": "- Install VitaCybiko.vpk, then follow model setup. No firmware, commercial",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

@@ -1,0 +1,18 @@
+{
+  "id": 2650,
+  "name": "OmniBus Demo",
+  "author": "MaloneCZSD",
+  "category": "game",
+  "platform": "vita",
+  "titleid": "DEMO20242",
+  "repo": "MaloneCZSD/OmnibusVita",
+  "asset": "OmnibusDemoBuild.vpk",
+  "prerelease": false,
+  "icon": "2650-omnibus-demo.png",
+  "description": "Play the free OmniBus driving demo on PS Vita.\nMaloneCZSD ported the free demo of OmniBus, a physics-based driving game, to PS Vita. This listing contains the demo, not the full game.",
+  "requirements": "Install the VPK on a homebrew-enabled PS Vita.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

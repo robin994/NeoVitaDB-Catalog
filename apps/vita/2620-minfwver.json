@@ -1,0 +1,18 @@
+{
+  "id": 2620,
+  "name": "MinFWVer",
+  "author": "Electric, TheFloW",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "MINFW0000",
+  "repo": "Electric1447/MinFWVer",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2620-minfwver.png",
+  "description": "Checks the minimum factory firmware version of your PS Vita.\nUtility for checking the factory firmware version of a PS Vita. Published by Electric1447; the factory firmware code is credited to TheFloW in the original README.",
+  "requirements": "- Homebrew-enabled PS Vita with Unsafe Homebrew enabled.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

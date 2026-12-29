@@ -1,0 +1,18 @@
+{
+  "id": 2426,
+  "name": "8BitVita Companion",
+  "author": "M Ibrahim",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "DEBG00002",
+  "repo": "Ibrahim778/8BitVita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2426-8bitvita-companion.png",
+  "description": "Connect 8Bitdo controllers to the PSVita\n1. Just turn on the controller in x-input mode and it will connect to the Vita.",
+  "requirements": "- Enable the plugin:",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

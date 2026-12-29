@@ -1,0 +1,18 @@
+{
+  "id": 2430,
+  "name": "Age of Empires - Gold Edition",
+  "author": "RasterKid",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "RISE00001",
+  "repo": "RasterKid/aoe-gold-vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2430-age-of-empires-gold-edition.png",
+  "description": "Play Age of Empires - Gold Edition on PS Vita. A Win32/x86 runtime runs the real EMPIRESX.EXE. You must supply your own game files.\nAge of Empires - Gold Edition running natively on PlayStation Vita.\nThis port runs the genuine Win32 EMPIRESX.EXE through an x86-to-ARM runtime (based on D2Vita and winx86). Only the Windows layer is replaced: PE loader, import bridge and dynarec. The game itself is not rewritten.\nYou need your own copy of Age of Empires - Gold Edition. No game file is inside this app. Copy EMPIRESX.EXE, EMPIRES.EXE, language.dll, languagex.dll, DATA/, DATA2/, SYSTEM/FONTS/, sound/ and avi/ to ux0:data/AOERO/ on your Vita. See the README for the full file list.\nFeatures:\n- Solo play, saves in ux0:data/AOERO/save/.\n- MIDI background music and game sound through a built-in synthesizer. Optional: use the E-mu 8MBGSFX soundfont, renamed to soundfont.sf2 in ux0:data/AOERO/sound/, for richer music.\n- Pre-game RasterKid cracktro with built-in arpeggio music. X or START ends it at once; D2_CRACKTRO=0 in env.txt skips it.\n- Remappable physical controls via controls.txt (seeded on first boot from controls.reference.txt).\n- Settings and diagnostics via ux0:data/AOERO/env.txt.",
+  "requirements": "PS Vita with HENkaku/enso and VitaShell. Your own copy of Age of Empires - Gold Edition files in ux0:data/AOERO/",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

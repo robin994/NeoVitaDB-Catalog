@@ -1,0 +1,19 @@
+{
+  "id": 2457,
+  "name": "Babel Recomp",
+  "author": "misterota",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "BABL00001",
+  "repo": "mrOt4/babel-recomp",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2457-babel-recomp.png",
+  "description": "Illusion of Gaia (SNES) native port: Linux, Windows, macOS, Switch, Android, 3DS and PS Vita. Bring your own ROM.\nA native PC and console port of Illusion of Gaia (SNES, USA) built on a static-recompilation framework, with languages, an MSU-1 soundtrack, HD scaling, New Game+, RetroAchievements and more.",
+  "requirements": "- Windows: the game now starts from folders whose names have accented or non-Latin characters (1.0 stopped with 'unable to load rom'). Needs Windows 10 1903 or later for those folders.\n- Android: the game always runs full screen. If no ROM is found, a message says where to copy it.\n- No game data is included: you need your own Illusion of Gaia (USA) ROM (SHA-256 32adc048…b2bd). See the README (https://github.com/mrOt4/babel-recomp#readme) for installation on every platform · Instrucciones en castellano (https://github.com/mrOt4/babel-recomp/blob/main/README.es.md).\n- ROM, no graphics, no music and no code generated from the game. You need\n- (Or put it beside the executable as rom.sfc.)\n- Requires a Switch running custom firmware with the Homebrew Menu.\n- Put your ROM there as rom.sfc\n- Copy your ROM as rom.sfc to\n- Requires custom firmware (Luma3DS). Every model runs it; a New 3DS / New\n- card, and put your ROM there as rom.sfc\n- See the project page for the full list.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "ai_assisted": true,
+  "trusted": false
+}

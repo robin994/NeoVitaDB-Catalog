@@ -1,0 +1,18 @@
+{
+  "id": 2508,
+  "name": "Deathsmiles",
+  "author": "nahucirujano",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "DSMS00001",
+  "repo": "nahucirujano/deathsmiles-vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2508-deathsmiles.png",
+  "description": "An unofficial PlayStation Vita port of iOS Deathsmiles (CAVE, version 1.0.9).",
+  "requirements": "- Plugins: kubridge.skprx and libshacccg.suprx must be installed.\n- Game files: No copyrighted game assets are included. You must provide the decrypted contents of deathsmiles.app/ from your own copy of Deathsmiles 1.0.9 for iOS (.ipa) and place them in ux0:data/deathsmiles/app/.\n- The port runs the original iOS game code on the Vita through a custom loader that recreates the parts of iOS the game needs. It runs at a locked 60 FPS on a stock Vita, without overclocking or plugins. You get physical button controls with three control layouts, custom side bezels and a full LiveArea manual.\n- This project contains no game files. You need your own copy of the iOS game.\n- A PlayStation Vita or PlayStation TV with HENkaku / h-encore / Ensō. Tested on PCH-2000 and PCH-1000, both on firmware 3.60 with Ensō.\n- kubridge installed (ur0:tai/kubridge.skprx listed under KERNEL in ur0:tai/config.txt).\n- See the project page for the full list.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

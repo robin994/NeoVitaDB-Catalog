@@ -1,0 +1,18 @@
+{
+  "id": 2632,
+  "name": "MX vs. ATV Unleashed",
+  "author": "CHUTA7X",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "MXVA00001",
+  "repo": "CHUTA7X/-PC-Recomps-for-PS-VITA-",
+  "asset": "*.vpk",
+  "prerelease": true,
+  "icon": "2632-mx-vs-atv-unleashed.png",
+  "description": "A recompilation of the PC version of MX vs. ATV Unleashed so it runs on the PS Vita.",
+  "requirements": "- libshacccg.suprx",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

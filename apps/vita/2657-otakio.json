@@ -1,0 +1,19 @@
+{
+  "id": 2657,
+  "name": "Otakio",
+  "author": "Garry69",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "OTAK00001",
+  "repo": "Garryth69/otakio",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2657-otakio.png",
+  "description": "Manga reader for the PS Vita: library, reader, offline downloads, CBZ import and Lua source extensions\nSources are small Lua files published in an extension repository (an index.json plus .lua files). The project's repository is Garryth69/otakio-extensions, kept separate from the app.",
+  "requirements": "- Your data lives in ux0:data/otakio/ and is kept when you install a new version on top.\n- copy a .lua extension to ux0:data/otakio/extensions/manual/ and it loads on the next start, labelled Manual;\n- If the install can't be done inside the app, the VPK is left in ux0:data/otakio/vpk/ to install with VitaShell.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "ai_assisted": true,
+  "trusted": false
+}

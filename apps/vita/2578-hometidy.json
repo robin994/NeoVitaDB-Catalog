@@ -1,0 +1,18 @@
+{
+  "id": 2578,
+  "name": "HomeTidy",
+  "author": "Renato F Pereira",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "VTDY00001",
+  "repo": "orenatobr/hometidy-vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2578-hometidy.png",
+  "description": "PS Vita homebrew: reorder the LiveArea and the Adrenaline list, and mark finished games with a green check.",
+  "requirements": "- You need a Vita with custom firmware that allows unsafe homebrew.\n- The release ships the author's lists as defaults (data/order.txt, data/psp-order.txt). To use your own, copy them to ux0:data/HomeTidy/ and edit:\n- To undo a reorder: copy backup/app.db.orig (or .last) over ur0:shell/db/app.db with VitaShell, then restart.\n- Renamed from VitaTidy in 1.0.4. The title id is unchanged, so installing the new VPK updates the old app in place. On first launch the app moves ux0:data/VitaTidy to ux0:data/HomeTidy, keeping your backups and original icons.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

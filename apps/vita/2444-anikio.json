@@ -1,0 +1,18 @@
+{
+  "id": 2444,
+  "name": "Anikio",
+  "author": "Abdul Basit Ali",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "ANIK00001",
+  "repo": "basitalitech/anikio",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2444-anikio.png",
+  "description": "Anime player and streaming client for the PlayStation Vita Based on Otakio (forked from NOBORU ), inspired by Aniyomi.",
+  "requirements": "- Install the .vpk using VitaShell on a PS Vita running HENkaku / Ensō.\n- Your library, settings, and backups are stored in ux0:data/anikio/ and remain intact when updating over an older install.\n- Local Videos: Copy video files (alongside matching .srt, .vtt, or .ass subtitles) into ux0:data/anikio/import/ or uma0:data/anikio/import/ via VitaShell FTP/USB, then open the Import tab.\n- AniList & MyAnimeList: Configure in More → Trackers, or run python3 tools/tracker_auth.py on a PC to generate a token file (anilist_token.txt / mal_token.txt) and copy it to ux0:data/anikio/.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

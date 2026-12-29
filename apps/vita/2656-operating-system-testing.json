@@ -1,0 +1,18 @@
+{
+  "id": 2656,
+  "name": "Operating System Testing",
+  "author": "Bunkai",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "BUNKAI010",
+  "repo": "Bunkai9448/GodotVitaSystemTest",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2656-operating-system-testing.png",
+  "description": "A Godot mini tool to test various things so you can debug and tinker with simple parts before doing your big project.",
+  "requirements": "",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

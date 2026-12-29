@@ -1,0 +1,18 @@
+{
+  "id": 2628,
+  "name": "Mushihimesama",
+  "author": "nahucirujano",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "BUGP00001",
+  "repo": "nahucirujano/mushihimesama-vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2628-mushihimesama.png",
+  "description": "An unofficial PlayStation Vita port of iOS Mushihimesama (Bug Princess, CAVE, 2011, version 1.0.8).",
+  "requirements": "- Plugins: kubridge.skprx (0.3.1 hotfix) and libshacccg.suprx must be installed.\n- Game files: No copyrighted game assets are included. You must provide the decrypted contents of deathsmiles.app/ from your own copy of Bug Princess 1.0.9 for iOS (.ipa) and place them in ux0:data/mushihimesama/app/.\n- The port runs the original iOS game code on the Vita through a custom loader that recreates the parts of iOS the game needs. It runs at 60 FPS on a stock Vita, without overclocking or plugins. You can play in landscape (YOKO) with physical buttons and side wallpapers, or in portrait (TATE) with the touch screen, just like on the iPhone. It also includes a controls menu styled after the PC version and a LiveArea manual.\n- This project contains no game files. You need your own copy of the iOS game.\n- A PlayStation Vita with HENkaku / h-encore / Ensō. Tested on PCH-2000 and PCH-1000, both on firmware 3.60 with Ensō.\n- See the project page for the full list.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

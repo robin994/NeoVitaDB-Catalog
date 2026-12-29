@@ -1,0 +1,18 @@
+{
+  "id": 2866,
+  "name": "ZeroVita",
+  "author": "ArchUserDesu",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "DSDSZT003",
+  "repo": "ArchUserDesu/ZeroVita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2866-zerovita.png",
+  "description": "ZeroTier background client for PS Vita\nZeroTier for PS Vita. Join a network from LiveArea and leave the connection running in a background service while you use other apps.",
+  "requirements": "- After a reboot, opening ZeroVita starts the saved network again unless you previously chose Disconnect. ZeroVita uses a user-mode background application and needs no taiHEN plugin. The Vita must stay powered on, and manually putting it to sleep pauses networking. The app uses libzt's userspace networking stack. To reach a separately installed VitaAgentBridge, connect your client to the Vita's ZeroTier IPv4 address on TCP port 1348 with your existing Bridge token.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

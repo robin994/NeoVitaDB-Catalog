@@ -1,0 +1,18 @@
+{
+  "id": 2532,
+  "name": "Eternal Legacy",
+  "author": "MetalSyntax",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "PSVELG001",
+  "repo": "MetalSyntax/Eternal-Legacy-vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2532-eternal-legacy.png",
+  "description": "Android to PS Vita port of Gameloft's Eternal Legacy\nThis port runs the compiled native Android library (libEternalLegacy.so, armeabi) directly on the PS Vita's ARM Cortex-A9 CPU, using a dynamic library loader (soloader) based on TheFloW's architecture, an Android runtime emulation layer (FalsoJNI), and vitaGL for OpenGL ES 2.0 graphics. The engine is Gameloft's glitch engine (derived from Irrlicht) with gameswf for the Flash UI and Vox for audio.",
+  "requirements": "- PS Vita / PS TV running HENkaku or Enso (Firmware 3.60 / 3.65).\n- kubridge.skprx and fd_fix.skprx installed in your taiHEN config.txt under KERNEL.\n- libshacccg.suprx installed in ur0:data/libshacccg.suprx (extractable via ShaRKBR33D).\n- Extract libEternalLegacy.so from lib/armeabi/libEternalLegacy.so in the APK and copy it to ux0:data/eternallegacy/.\n- Copy libEternalLegacy.so to ux0:data/eternallegacy/.\n- Missing data: if the game reports missing data, make sure ux0:data/eternallegacy/GloftELHP/ and\n- > Game files are never distributed. You always need your own legally obtained copy of the game.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

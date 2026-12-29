@@ -1,0 +1,19 @@
+{
+  "id": 2513,
+  "name": "Dinosaur Planet",
+  "author": "vitaslop",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "DPRC00001",
+  "repo": "vitaslop/DinosaurPlanetRecomp-Vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2513-dinosaur-planet.png",
+  "description": "Unofficial PS Vita port of Dinosaur Planet: Recompiled, made with AI assistance; not affiliated with the upstream project\nAn unofficial PS Vita port of Dinosaur Planet: Recompiled, the static recompilation of Rare's unreleased Dinosaur Planet (the December 2000 Nintendo 64 prototype). It runs the game natively on the Vita at 960x544, with 60 fps output, PS Vita button prompts and controls made for the Vita.",
+  "requirements": "- included: you need your own ROM.\n- Install: install the VPK with VitaShell (unsafe homebrew on), have ur0:data/libshacccg.suprx (run ShaRKF00D once),\n- copy your ROM (the December 2000 prototype, unmodified) to ux0:data/DinosaurPlanetRecomp/baserom.z64, and start the\n- No game data is included. You need your own copy of the game's ROM.\n- A PS Vita that runs homebrew (HENkaku, h-encore or Enso), with VitaShell or another way to install VPKs. (PS TV and\n- Unsafe homebrew allowed: Settings > HENkaku Settings > Enable Unsafe Homebrew. The game loads the system's\n- extracts its own. Install and run ShaRKF00D once and it puts the file at ur0:data/libshacccg.suprx.\n- (ur0:data/external/libshacccg.suprx works too.) Many homebrew ports need it, so you may have it already.\n- Free space on ux0:: about 65 MB besides your ROM (the game keeps its own 64 MB copy of it; settings, saves and\n- See the project page for the full list.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "ai_assisted": true,
+  "trusted": false
+}

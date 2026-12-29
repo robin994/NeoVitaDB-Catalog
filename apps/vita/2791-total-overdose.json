@@ -1,0 +1,18 @@
+{
+  "id": 2791,
+  "name": "Total Overdose",
+  "author": "a.ndelo",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "TODR00002",
+  "repo": "andry90120/TODVita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2791-total-overdose.png",
+  "description": "Homebrew port of Total Overdose for PS Vita (BYOF — GOG PC version required).\nAn unofficial, non-commercial PS Vita port of Total Overdose: A Gunslinger's Tale in Mexico (PC, 2005), made by static recompilation of the original PC executable: the game's own code and logic run natively on the Vita, at 960×544 and 30 fps, with PS2-style controls and native PS Vita trophies. On the console the installed game is called Total Overdose (title ID TODR00002).",
+  "requirements": "- Install TODR.vpk via VitaShell (the installed game title on PS Vita appears as Total Overdose) and place your game data files in the expected folder as explained in README.md.\n- You need the GOG PC version of Total Overdose. This repository and its releases contain no game data: the\n- On a PS Vita set up for homebrew (HENkaku/Ensō), copy TODR.vpk to the console and install it with VitaShell.\n- Create the folder ux0:data/tod_claude/ with an empty data/ folder in it. Copy these files from your GOG\n- Trophies need the NoTrpDrm plugin on custom firmware. Without it the game runs normally, without trophies; to opt out,",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

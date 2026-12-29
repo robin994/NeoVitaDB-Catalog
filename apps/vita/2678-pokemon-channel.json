@@ -1,0 +1,18 @@
+{
+  "id": 2678,
+  "name": "Pokemon Channel",
+  "author": "hypnomalice",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "PKCH00001",
+  "repo": "hypnomalice/Pokemon-Channel-Vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2678-pokemon-channel.png",
+  "description": "Unofficial native PS Vita static recompilation port of Pokemon Channel (GameCube) with 16:9 widescreen, 60 FPS gameplay, Pichu Bros. anime, and playable Pokemon Mini.\nUnofficial native ARMv7 PS Vita static recompilation port of Pokemon Channel (GameCube, USA GPAE01), built on gcn-recomp with a custom VitaGXM (sceGxm + vitaShaRK) renderer, VitaInput, and freestanding GCC 15.2 Vita PGO.\nRuns at locked 60 FPS at stock 444 MHz across the Bedroom (including live zoomed-out TV channels), all 6 outdoor stages (including Cobalt Coast), Nice Cards Album, and Pokemon Mini. Features native 16:9 Hor+ widescreen (960 x 544) with proper 4:3 UI/TV framing, custom NEON HVQM4 playback for the full Pichu Bros. anime (locked 30 FPS fullscreen and 60 FPS bedroom with synced 30 FPS TV when zoomed out), and a full-speed C++ S1C88 Pokemon Mini HLE with ergonomic Vita controls.",
+  "requirements": "Requires ur0:data/libshacccg.suprx (install once via ShaRKBR33D if missing) and your legally dumped USA (NTSC-U) Pokemon Channel GameCube disc image (GPAE01; main.dol SHA-1 3523501ee45ea3d84e12096616cb05c1b9733c21) placed at ux0:data/pokechan/GPAE01.iso (also accepts GPAE01.ciso, game.iso, or game.ciso). Runs at stock 444 MHz; no overclock plugin required.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

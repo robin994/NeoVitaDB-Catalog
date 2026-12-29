@@ -1,0 +1,19 @@
+{
+  "id": 2835,
+  "name": "vitaMania!",
+  "author": "lolhop",
+  "category": "game",
+  "platform": "vita",
+  "titleid": "VTMN00002",
+  "repo": "lolhop/vitaMania",
+  "asset": "*.vpk",
+  "prerelease": true,
+  "icon": "2835-vitamania.png",
+  "description": "PS Vita osu!mania-style 4K rhythm game",
+  "requirements": "",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "ai_assisted": true,
+  "trusted": false
+}

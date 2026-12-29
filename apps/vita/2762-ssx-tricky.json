@@ -1,0 +1,18 @@
+{
+  "id": 2762,
+  "name": "SSX Tricky",
+  "author": "aspartam3",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "SSXT00001",
+  "repo": "aspartam3/SSX-Tricky-Vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2762-ssx-tricky.png",
+  "description": "SSX Tricky running natively on the PS Vita\nSSX Tricky, running natively on the PS Vita. An unofficial fan port of the original Xbox game, based on OpenTricky .",
+  "requirements": "- You need your own disc image of the original Xbox game, USA release. No game files are included.\n- It has been tested on one Vita. If something goes wrong, open an issue and attach ux0:data/SSXTricky/boot.log. Copy it before you start the game again.\n- You can also have the files put in a folder, and copy them to ux0:data/SSXTricky/ yourself. On Mac and Linux, use vita/prepare_data.py and vita/prepare_movies.py with Python 3.\n- Updating: install the new .vpk over the old one. The game files stay where they are.\n- Saves are in ux0:data/SSXTricky/save/. Copy that folder to back them up, and don't delete it when you update. The game keeps a second copy in its Vita save folder and restores from it if a save is lost or damaged.\n- Found something else? Open an issue and attach ux0:data/SSXTricky/boot.log. Copy it before you start the game again.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

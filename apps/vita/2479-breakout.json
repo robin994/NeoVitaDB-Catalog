@@ -1,0 +1,18 @@
+{
+  "id": 2479,
+  "name": "BreakOut",
+  "author": "Kion",
+  "category": "game",
+  "platform": "vita",
+  "titleid": "BRKOUT001",
+  "repo": "kion-dgl/VitaBreak",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2479-breakout.png",
+  "description": "A classic Breakout game built in C with SDL2, targeting PS Vita, Linux, Windows, WebAssembly, and PortMaster (Anbernic/handheld devices).",
+  "requirements": "",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

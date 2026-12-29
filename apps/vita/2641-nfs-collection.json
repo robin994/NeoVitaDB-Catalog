@@ -1,0 +1,19 @@
+{
+  "id": 2641,
+  "name": "NFS Collection",
+  "author": "IncidentElectron",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "NFSCOLHUB",
+  "repo": "tmorache/nfs-collection",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2641-nfs-collection.png",
+  "description": "An unofficial PS Vita launcher and encyclopedia for Underground, Underground 2, Most Wanted (2005), and Carbon.\nNFS Collection is an unofficial PS Vita launcher and offline encyclopedia for Underground, Underground 2, Most Wanted (2005), and Carbon. Each game has four wallpapers, with saved selections. Visible Games controls the main pages and encyclopedia.\nBrowse career unlocks, stock car comparisons, Upgrade Unlocks, console releases, sales, and racing strategies. Underground includes a searchable Tracks section. Listen to a local music library or play compatible soundtracks directly from installed game files.\nTo play, install the compatible Vita ports and provide the required original game files separately.",
+  "requirements": "You can browse the hub and encyclopedia without any game ports. To play a game, install its compatible Vita port separately and follow that port’s instructions for any required original files.\nRequires a homebrew-enabled PS Vita that can install VPKs. The project targets firmware 3.65. Local music is optional.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "ai_assisted": true,
+  "trusted": false
+}

@@ -1,0 +1,18 @@
+{
+  "id": 2841,
+  "name": "VitaSim",
+  "author": "Reyanon",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "SIMS00001",
+  "repo": "Reyanon/VitaSim",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2841-vitasim.png",
+  "description": "The Sims Legacy Collection for PS Vita\nVitaSim is a new engine, written from scratch for the PS Vita, that plays The Sims (2000) from the files of your own copy of The Sims Legacy Collection. It aims to look and behave as closely as possible to the original PC game.",
+  "requirements": "- Custom objects, skins, walls and floors (CC) go into ux0:data/vitasim/Downloads/, as on the PC: copy your PC game's\n- bin). To bring a family over, copy its .FAM file into ux0:data/vitasim/UserData/Import/ (or from the PC's\n- You can also install the new VPK with VitaShell. Your saves and settings stay in ux0:data/vitasim/.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

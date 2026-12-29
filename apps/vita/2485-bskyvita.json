@@ -1,0 +1,18 @@
+{
+  "id": 2485,
+  "name": "BskyVita",
+  "author": "David",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "BSKY00001",
+  "repo": "koalabuttz/bsky-vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2485-bskyvita.png",
+  "description": "Bluesky (AT Protocol) homebrew client for PlayStation Vita\nA native Bluesky (AT Protocol) client for the PlayStation Vita, written in Rust. Browse your timeline and custom feeds, post threads with images and alt text, watch video in colour, send DMs, and sign in with OAuth.",
+  "requirements": "- A homebrew-enabled Vita (HENkaku / h-encore / Enso) with VitaShell.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": 2788,
+  "name": "ThePurpleChat",
+  "author": "joaopedr00000",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "VDSC00001",
+  "repo": "joaopedr00000/ThePurpleChat",
+  "asset": "*.vpk",
+  "prerelease": true,
+  "icon": "2788-thepurplechat.png",
+  "description": "Unofficial Discord-compatible client for PS Vita.\nA Cordless-based client for direct messages, servers and channels, with a Vita-friendly interface.",
+  "requirements": "- Internet connection and a Discord account for messaging.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "ai_assisted": true,
+  "trusted": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": 2539,
+  "name": "Fire Pro Wrestling D",
+  "author": "TheFeltedMan",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "WPDB00001",
+  "repo": "TheFeltedMan/world-pro-wrestling-d-vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2539-fire-pro-wrestling-d.png",
+  "description": "A native PlayStation Vita port of Fire Pro Wrestling D (Spike, Dreamcast, 2001), played with KactusKen's English translation.",
+  "requirements": "- No game data is included: you need your own copy of the game.\n- Copy the 'wpd' folder it writes to your Vita as ux0:data/wpd/\n- Copy the wpd folder to your Vita as ux0:data/wpd/, for example with VitaShell over USB or FTP.\n- and its releases contain no disc image and no game files. You need your own copy of the game.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "ai_assisted": true,
+  "trusted": false
+}

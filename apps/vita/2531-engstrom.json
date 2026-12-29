@@ -1,0 +1,18 @@
+{
+  "id": 2531,
+  "name": "Engstrom",
+  "author": "Fatih Doğan",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "ENGS00001",
+  "repo": "fthdgn-gh/Engstrom",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2531-engstrom.png",
+  "description": "A reimplementation of the PC racing game Juiced.\nRace and tune street cars using the original PC game data, which is not included.",
+  "requirements": "Requires your own PC copy of Juiced and libshacccg.suprx in ur0:data/. Copy the contents of the PC installation to ux0:data/Engstrom/.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

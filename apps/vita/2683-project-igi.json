@@ -1,0 +1,18 @@
+{
+  "id": 2683,
+  "name": "Project IGI",
+  "author": "HenryKun55",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "PIGI00001",
+  "repo": "HenryKun55/igi-vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2683-project-igi.png",
+  "description": "Project I.G.I. native PS Vita port - releases (no game files)\nProject I.G.I. (Innerloop, 2000) running natively on the PS Vita / PS TV. This is not an emulator: the original Windows executable was statically recompiled to C and built for the Vita, with Direct3D 7 / DirectSound / DirectInput reimplemented on top of vitaGL and the Vita's own APIs. Hot parts of the game (terrain, meshes, skinning, culling...) have been rewritten by hand for the Vita's CPU.",
+  "requirements": "- A PS Vita or PS TV with HENkaku/Ensō (any firmware supported by them) and\n- The PC game files from the original 2000 CD release. The port is built\n- Updating to a newer version only needs the new vpk; your game data and saves in\n- Installing an update needs Enable Unsafe Homebrew on in Settings > HENkaku",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

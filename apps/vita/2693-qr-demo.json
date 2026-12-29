@@ -1,0 +1,18 @@
+{
+  "id": 2693,
+  "name": "QR Demo",
+  "author": "cxziaho",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "CXZV00003",
+  "repo": "cxziaho/qrdemo",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2693-qr-demo.png",
+  "description": "QR Code Scanner for the PS Vita (PoC)\nDecode QR codes from the camera, in realtime. Uses the QUIRC library, which I ported to Vita here, and uses code from LuaPlayer Plus to init camera. This is a PoC. Hopefully people can make some cool stuff using this library.",
+  "requirements": "",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

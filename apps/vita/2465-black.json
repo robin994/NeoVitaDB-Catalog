@@ -1,0 +1,18 @@
+{
+  "id": 2465,
+  "name": "BLACK",
+  "author": "HenryKun55",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "BLCK00001",
+  "repo": "HenryKun55/black-vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2465-black.png",
+  "description": "BLACK for PS Vita: releases (bring your own copy of the game)\nBLACK (2006) running natively on the PS Vita. No emulator.",
+  "requirements": "- You need your own copy of the game. No game files are included. See the README.\n- No game files are included. You need your own copy of BLACK for the original Xbox (USA or Europe).\n- To install CapUnlocker, copy CapUnlocker.skprx to ur0:tai/, add this line under KERNEL in ur0:tai/config.txt and\n- Copy everything to ux0:data/black/game/ on the Vita.\n- Something failed? The reason is in ux0:data/black/update/update.log. You can always install the new black.vpk",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

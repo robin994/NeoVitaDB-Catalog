@@ -1,0 +1,18 @@
+{
+  "id": 2828,
+  "name": "VitaFin",
+  "author": "watchmakerer",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "VFIN00001",
+  "repo": "watchmakerers/VitaFin",
+  "asset": "*.vpk",
+  "prerelease": true,
+  "icon": "2828-vitafin.png",
+  "description": "Jellyfin client for PS Vita that looks and feels like the Vita's own system apps",
+  "requirements": "- Requires a hacked Vita (HENkaku / h-encore / Ensō, firmware 3.60–3.74).",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

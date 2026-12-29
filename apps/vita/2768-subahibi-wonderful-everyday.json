@@ -1,0 +1,18 @@
+{
+  "id": 2768,
+  "name": "Subahibi (Wonderful Everyday)",
+  "author": "Haskō",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "SHBI00001",
+  "repo": "haskou/subahibi-psvita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2768-subahibi-wonderful-everyday.png",
+  "description": "Wonderful Everyday PS Vita fan port\nPS Vita port of Wonderful Everyday Down the Rabbit-Hole using the prebuilt RenPy-Vita 7 runtime. The port includes editable English compatibility sources, Vita UI, controller mappings and LiveArea files.",
+  "requirements": "- Create ux0:data/Subahibi/ and copy these files into it:\n- Copy Subahibi.vpk to ux0:data/.\n- Do not place the RPA files inside ux0:app/SHBI00001/; reinstalling the VPK\n- Then copy the approximately 44 MB VPK to ux0:data/ and install it with\n- Copy all three RPA files into ux0:data/Subahibi/ by USB or FTP.\n- Copy Subahibi.vpk to ux0:data/. Do not install it directly from\n- uma0:; first copy it onto ux0: so VitaShell reads and extracts it from\n- Do not copy the RPA files into ux0:app/SHBI00001/game/. That application\n- from ux0:data/Subahibi/, so an update requires installing only the new VPK\n- plus any RPA file whose hash in SHA256SUMS differs from the copy on ux0:.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

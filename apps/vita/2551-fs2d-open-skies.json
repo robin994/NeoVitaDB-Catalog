@@ -1,0 +1,18 @@
+{
+  "id": 2551,
+  "name": "FS2D Open Skies",
+  "author": "erinthegato",
+  "category": "game",
+  "platform": "vita",
+  "titleid": "FSTD00001",
+  "repo": "erinthegato/fs2d",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2551-fs2d-open-skies.png",
+  "description": "Side-scrolling vector flight simulator for PS Vita\nA 3D flight simulator for the PS Vita with a PS1 look: chunky low-poly planes and hills, wobbly textures, shaky corners and dithered colours. You fly from inside a cockpit you can touch, or pick a cinematic camera.",
+  "requirements": "- go to ux0:data/VitaDrop/, select fs2d.vpk and press X to install.\n- Your Vita needs HENkaku/Ensō with VitaShell, and VitaDrop (https://github.com/erinthegato/VitaDrop) installed.\n- On the Vita, open VitaShell, go to ux0:data/VitaDrop/, select fs2d.vpk and press X to install.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

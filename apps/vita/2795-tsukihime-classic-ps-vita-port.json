@@ -1,0 +1,18 @@
+{
+  "id": 2795,
+  "name": "Tsukihime Classic (PS Vita Port)",
+  "author": "ATSPwang618",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "BGHD00001",
+  "repo": "ATSPwang618/oldtsik-vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2795-tsukihime-classic-ps-vita-port.png",
+  "description": "A handheld-focused modernization of the classic 2000 Type-Moon Tsukihime UI, with new features and Japanese, Chinese, and English support. Original story routes are retained; this project does not rewrite the story.",
+  "requirements": "A homebrew-enabled PS Vita or PS TV, this VPK, and a locally generated Tsukihime-classic.pak. The VPK does not include game data. On a computer, users must provide legally obtained BlueGlassHD 2.2.1 Windows files and original ONS Tsukihime v1.4 files, then follow the repository guide to build the data pack. Copy it to ux0:data/Tsukihime-classic/Tsukihime-classic.pak. PSVitaAlive does not download or install game data automatically.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

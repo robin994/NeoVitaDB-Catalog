@@ -1,0 +1,19 @@
+{
+  "id": 2676,
+  "name": "Pocket Shelf",
+  "author": "Fatih Doğan",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "POCKTSHLF",
+  "repo": "fthdgn-gh/pocket-shelf",
+  "asset": "*.vpk",
+  "prerelease": true,
+  "icon": "2676-pocket-shelf.png",
+  "description": "Pocket Shelf is an app launcher designed to be used for PS Vita.\nA launcher for the PS Vita. It lists the titles installed on the console (Vita games, homebrew, PlayStation Mobile, PSP and PS1 games, and system applications) and the games in your RetroArch playlists and Emu4Vita++ favourites, in tabs. Each title gets an icon and a backdrop, and it starts with one button press.",
+  "requirements": "- Install pocket-shelf.vpk with VitaShell, or update from SELECT ▸ System ▸ Updates on the Beta channel. Your settings, categories, title changes, artwork and game data carry over. No rescan is needed.\n- PSN-format PSP EBOOTs start: PSP games stored as an EBOOT.PBP that holds a disc image (PlayStation Store games, and EBOOTs made from an ISO by conversion tools, which need the npdrm_free plugin) went back to Adrenaline's XMB and the Vita needed a hard reset. They now start the way the PSP system starts a PSN game, using a PBOOT.PBP update when one sits next to the EBOOT. Homebrew and PS1 EBOOTs start as before.\n- The Adrenaline plugin (ux0:/pspemu/seplugins/pocketshelf.prx) is updated for the EBOOT fix. Pocket Shelf replaces the old copy on the memory stick before the first PSP or PS1 launch after the update; you are not asked again. If Adrenaline is already running in the background, close it once so it loads the new plugin.\n- See the project page for the full list.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "ai_assisted": true,
+  "trusted": false
+}

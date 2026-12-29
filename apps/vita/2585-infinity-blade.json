@@ -1,0 +1,18 @@
+{
+  "id": 2585,
+  "name": "Infinity Blade",
+  "author": "SamTheDev",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "INFB00001",
+  "repo": "samicocm12/infinity-blade-vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2585-infinity-blade.png",
+  "description": "Unofficial PS Vita port of the first Infinity Blade (Android version), with touch screen and button controls. Bring your own game files.\nAn unofficial PS Vita port of the first Infinity Blade. The engine of the Android version runs directly on the console through a loader based on the so-loader method, with vitaGL for the graphics.\n- The whole game: castle, God King, dungeon, later generations, Survival arena mode, magic, equipment and treasures.\n- Touch screen and buttons together. A CONTROLS menu added to the game lets you give any button the action you want.\n- Frame limit of your choice: 30, 60, 90 or 120 fps (the Vita's screen shows 60; higher settings make the controls answer faster).\n- Follows the console's language, or the one chosen in the game's options. Voices are in English.\nNO GAME FILES ARE INCLUDED. The VPK does not work alone: you need your own copy of the Android \"Dev Build\" 1.0.12 APK, which a Windows script from the GitHub page converts for the Vita. Read the installation steps on GitHub first. Requests for links to the game will not be answered.\nNot checked yet: standby and resume, coming back after the PS button, very long sessions, PS TV.",
+  "requirements": "- A modified PS Vita (HENkaku / Enso)\n- kubridge.skprx in ur0:tai/, with its line under *KERNEL in ur0:tai/config.txt\n- libshacccg.suprx in ur0:data/ (extract it with ShaRKBR33D)\n- Your own copy of the Android 'Dev Build' 1.0.12 APK (com.chair.infinityblade.dev). Other versions will not work\n- A Windows PC to convert the game files (see GitHub), then copy the ib1 folder to ux0:data/\n- About 1.5 GB free on ux0:",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

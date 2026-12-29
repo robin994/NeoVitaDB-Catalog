@@ -1,0 +1,18 @@
+{
+  "id": 2716,
+  "name": "Retsend",
+  "author": "Maxim Gorin",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "RTSD00001",
+  "repo": "mxmgorin/retsend",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2716-retsend.png",
+  "description": "LocalSend client for retro handhelds, PS Vita, Android and Linux: transfer files over Wi-Fi",
+  "requirements": "",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

@@ -1,0 +1,18 @@
+{
+  "id": 2431,
+  "name": "AirVita",
+  "author": "hide1983",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "AIRV00001",
+  "repo": "hide1983/air-vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2431-airvita.png",
+  "description": "Homebrew to connect PS vita to a mac using air play\nPS Vita homebrew that turns the console into an AirPlay display for the Mac (screen mirroring with sound) and a controller for the Mac's games.",
+  "requirements": "- By hand: install AirVita.vpk with VitaShell, and replace ur0:tai/vita_ns_controller.skprx. Then restart the Vita.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

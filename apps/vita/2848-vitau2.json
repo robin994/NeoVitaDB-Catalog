@@ -1,0 +1,18 @@
+{
+  "id": 2848,
+  "name": "VitaU2",
+  "author": "badgerfromhell",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "NFSU2PORT",
+  "repo": "badgerfromhell/VitaU2",
+  "asset": "*.vpk",
+  "prerelease": true,
+  "icon": "2848-vitau2.png",
+  "description": "A PS Vita version of Need for Speed: Underground 2, made from the PC game you own.",
+  "requirements": "- You need your own PC copy of Need for Speed Underground 2, patched to 1.2. No game files are included in this release.\n- A PS Vita or PS TV with HENkaku Enso, on any firmware. The guide at\n- 'Enable Unsafe Homebrew' ticked in HENkaku Settings (Settings on the home\n- run it once on Wi-Fi; it works in stages, asks to be started again between\n- Space on the memory card (ux0:): about 3 GB. The game's files take about\n- 1.2 GB (ux0:data/nfsu2/) and the port's folder about 1.7 GB\n- (ux0:data/NFSU2PORT/), plus a few MB for the app, its saves and its log.\n- memory card shows on the PC as a drive. Copy the contents of the output",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

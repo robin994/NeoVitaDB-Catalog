@@ -1,0 +1,18 @@
+{
+  "id": 2760,
+  "name": "Spongebob: Battle for Bikini Bottom",
+  "author": "Rinnegatamante",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "BBVT00002",
+  "repo": "Rinnegatamante/bfbb-vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2760-spongebob-battle-for-bikini-bottom.png",
+  "description": "Port of Spongebob: Battle for Bikini Bottom for PSVita based off the decompilation of the Gamecube version.",
+  "requirements": "- libshacccg.suprx",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

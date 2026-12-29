@@ -1,0 +1,18 @@
+{
+  "id": 2817,
+  "name": "Vita Turbo VPN",
+  "author": "Juan",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "VPNT00001",
+  "repo": "juanjsebgarcia/vita-turbo-vpn",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2817-vita-turbo-vpn.png",
+  "description": "A VPN client for the whole PS Vita: every app and game through your own tunnel server (taiHEN plugin and app, firmware 3.60-3.74)\nA taiHEN plugin (kernel module + Settings and quick-menu pages) and a LiveArea app, for HENkaku/Ensō on firmware 3.60 to 3.74.",
+  "requirements": "- Copy the three .suprx/.skprx plugin files to ur0:tai/.\n- Copy your .conf profiles to ux0:data/vita-turbo-vpn/profiles/, or import them by QR code in the app.\n- The README (https://github.com/juanjsebgarcia/vita-turbo-vpn#install) has the full steps. If anything goes wrong, hold L while the Vita boots to skip all plugins.\n- Copy .conf files to ux0:data/vita-turbo-vpn/profiles/ (the same\n- yours. Keep backups, and make sure you know how to boot without plugins (hold\n- a PS Vita or PS TV with HENkaku or Ensō (taiHEN) on\n- Copy the three plugin files to ur0:tai/, for example over FTP (VitaShell)\n- Copy your .conf files to ux0:data/vita-turbo-vpn/profiles/\n- config file, then copy qmr_plugin.rco to ur0:QuickMenuReborn/.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

@@ -1,0 +1,18 @@
+{
+  "id": 2759,
+  "name": "Spell Sword",
+  "author": "Boggy",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "SPELL0110",
+  "repo": "EnzoBognar/SpellSword-Vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2759-spell-sword.png",
+  "description": "Unofficial PS Vita port of Spell Sword, a pixel-art action platformer featuring arena combat, magic swords, missions and Endless mode.\nSpell Sword is a pixel-art action platformer featuring fast-paced arena combat, magic swords, missions and Endless mode.\nThis unofficial PS Vita port by Boggy features native physical controls, controller-friendly menus, audio and performance improvements, working shop and saves, optional cheats and debug logging.\nOriginal game files are not included. Users must supply their own legally obtained Spell Sword 1.0.5 armeabi APK and prepare the required data using the instructions on GitHub. Tested on real PS Vita hardware.\nThe port is open source under GPL-3.0-only. Original game assets retain their respective copyrights.",
+  "requirements": "Modded PS Vita with kubridge and libshacccg.suprx installed.\nA legally obtained Spell Sword 1.0.5 armeabi APK, Python 3.8+ and FFmpeg are required for manual data preparation. See the GitHub README.\nAt least 300 MB of free storage is recommended for installation.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

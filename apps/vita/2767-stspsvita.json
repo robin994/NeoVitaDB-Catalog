@@ -1,0 +1,18 @@
+{
+  "id": 2767,
+  "name": "STSPSVITA",
+  "author": "mmrmagno",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "STSV00001",
+  "repo": "mmrmagno/stspsvita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2767-stspsvita.png",
+  "description": "Play Slay the Spire on PS Vita",
+  "requirements": "- Copy the contents of out/ to ux0: on the Vita. Over Wi-Fi, press SELECT in VitaShell\n- Install ux0:SlayTheSpire.vpk with VitaShell.\n- Pull the new builder image and do the install again. Your saves in ux0:data/stsvita/ are",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

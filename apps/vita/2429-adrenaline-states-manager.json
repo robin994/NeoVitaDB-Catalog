@@ -1,0 +1,18 @@
+{
+  "id": 2429,
+  "name": "Adrenaline States Manager",
+  "author": "DavisDev",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "ADRSTAMGR",
+  "repo": "DavisDev/AdrenalineStates",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2429-adrenaline-states-manager.png",
+  "description": "Adrenaline States Manager.",
+  "requirements": "",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

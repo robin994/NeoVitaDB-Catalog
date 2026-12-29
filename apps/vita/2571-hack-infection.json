@@ -1,0 +1,18 @@
+{
+  "id": 2571,
+  "name": ".hack//Infection",
+  "author": "Palidino",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "DHACK0003",
+  "repo": "Palidino/vita-dot-hack-imoq",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2571-hack-infection.png",
+  "description": "Native PlayStation Vita port of .hack//Infection (PS2, 2002), played from your own copy of the game.",
+  "requirements": "- libshacccg.suprx at ur0:data/libshacccg.suprx, which vitaGL needs to\n- Copy your disc image to ux0:data/dothack/infection.iso with VitaShell",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

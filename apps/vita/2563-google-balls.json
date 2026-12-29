@@ -1,0 +1,18 @@
+{
+  "id": 2563,
+  "name": "Google Balls",
+  "author": "weenie",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "GBAL00001",
+  "repo": "weeniemount/googleballs-app",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2563-google-balls.png",
+  "description": "port of the remake of the 2010 google doodle for desktop, mobile, PS Vita, 3DS, Tizen, and others, too.",
+  "requirements": "",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

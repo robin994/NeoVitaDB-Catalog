@@ -1,0 +1,19 @@
+{
+  "id": 2480,
+  "name": "Breakout Mayhem",
+  "author": "rsn8887",
+  "category": "game",
+  "platform": "vita",
+  "titleid": "BRMA00001",
+  "repo": "rsn8887/BreakoutMayhem",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2480-breakout-mayhem.png",
+  "description": "A physics-driven bat-and-ball skill game in the spirit of Breakout and Arkanoid, with the free-roaming bat and hole-riddled playfields of Bolo (Dongleware). It's written in C++17 with SDL2 and SDL2_ttf.",
+  "requirements": "- added Vita platform (requires ur0:data/libshacccg.suprx)",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "ai_assisted": true,
+  "trusted": false
+}

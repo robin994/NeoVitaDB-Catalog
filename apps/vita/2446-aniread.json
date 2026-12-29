@@ -1,0 +1,18 @@
+{
+  "id": 2446,
+  "name": "aniread",
+  "author": "sadports102",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "ANIR00001",
+  "repo": "sadports102/anirread-vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2446-aniread.png",
+  "description": "manga/novel reader\nA manga and novel reader for the PS Vita, made to match the look of aniwatch.",
+  "requirements": "- Put your books in ux0:data/aniread/manga/ and ux0:data/aniread/novels/ (see the README for the folder layout).\n- Needs a hacked Vita (HENkaku / Ensō).\n- Version 0.1.0 · Homebrew for PS Vita (needs HENkaku / Ensō)",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

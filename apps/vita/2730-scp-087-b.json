@@ -1,0 +1,18 @@
+{
+  "id": 2730,
+  "name": "SCP-087-B",
+  "author": "MaloneCZSD",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "SCPG12345",
+  "repo": "MaloneCZSD/SCP087BVita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2730-scp-087-b.png",
+  "description": "SCP-087-B Unity Remake for the Playstation Vita. Based on LLFredbear0345LL version.",
+  "requirements": "",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

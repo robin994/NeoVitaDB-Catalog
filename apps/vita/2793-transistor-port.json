@@ -1,0 +1,18 @@
+{
+  "id": 2793,
+  "name": "Transistor (port)",
+  "author": "Botarguirix",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "TRSV00001",
+  "repo": "Botarguirix/TransistorVita",
+  "asset": "*.vpk",
+  "prerelease": true,
+  "icon": "2793-transistor-port.png",
+  "description": "Work-in-progress PS Vita port of Transistor. Check the project page for how much of the game is playable.",
+  "requirements": "",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

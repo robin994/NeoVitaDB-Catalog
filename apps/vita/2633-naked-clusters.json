@@ -1,0 +1,18 @@
+{
+  "id": 2633,
+  "name": "Naked Clusters",
+  "author": "Yoti",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "NKDCLSTRS",
+  "repo": "Yoti/NakedClusters",
+  "asset": "*.vpk",
+  "prerelease": true,
+  "icon": "2633-naked-clusters.png",
+  "description": "PS Vita memory card benchmark",
+  "requirements": "",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

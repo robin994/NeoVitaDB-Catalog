@@ -1,0 +1,18 @@
+{
+  "id": 2591,
+  "name": "Jill-EX",
+  "author": "JJXB",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "JILLEX001",
+  "repo": "JJXB/Jill-EX",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2591-jill-ex.png",
+  "description": "Jill of the Jungle \"Jill-EX\" Engine.",
+  "requirements": "- Install the VPK and the Data Files. This companion ZIP contains the PS Vita settings and profiles for the Jill trilogy only.\n- Copy your own Jill DOS game data to ux0:data/JillEX/jillt/. No original game data is included.\n- For Onesimus, follow the upstream release instructions and provide your own game data.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

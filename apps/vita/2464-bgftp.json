@@ -1,0 +1,18 @@
+{
+  "id": 2464,
+  "name": "BGFTP",
+  "author": "GrapheneCt",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "GRVA00001",
+  "repo": "GrapheneCt/BGFTP",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2464-bgftp.png",
+  "description": "Background FTP server for PS Vita.",
+  "requirements": "- Enlarged memory mode game is started. BGFTP can be relaunched afterwards if you have LowMemMode plugin (https://github.com/GrapheneCt/LowMemMode) installed.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

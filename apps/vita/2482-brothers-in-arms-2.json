@@ -1,0 +1,18 @@
+{
+  "id": 2482,
+  "name": "Brothers in Arms 2",
+  "author": "MetalSyntax",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "PSVBIA002",
+  "repo": "MetalSyntax/Brothers-in-Arms-2-vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2482-brothers-in-arms-2.png",
+  "description": "Android to PS Vita port of Gameloft's Brothers in Arms 2\nBrothers in Arms 2: Global Front HD is Gameloft's acclaimed World War II first-person shooter, originally released for Android (Brothers_In_Arms_2Global_Front_HD_1.0.4, package com.gameloft.android.GAND.GloftBia2.bia2). This port runs the original compiled native library (libbia2.so, armeabi-v7a) directly on the PS Vita's ARM Cortex-A9 processor, using a dynamic loader (soloader) and an Android environment emulation layer (FalsoJNI), with vitaGL handling hardware-accelerated GLES rendering.",
+  "requirements": "- A PS Vita or PS TV on Custom Firmware (HENkaku / h-encore / Enso), firmware 3.60–3.74.\n- kubridge and FdFix installed as kernel plugins in ur0:tai/config.txt under *KERNEL.\n- libshacccg.suprx installed in ur0:data/ (extraction guide).\n- A legally obtained copy of Brothers in Arms 2: Global Front HD v1.0.4 (.apk) and its data cache folder (BIA2/).",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

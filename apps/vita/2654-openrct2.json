@@ -1,0 +1,18 @@
+{
+  "id": 2654,
+  "name": "OpenRCT2",
+  "author": "nas-t",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "ORCT00002",
+  "repo": "nas-t/OpenRCT2-Vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2654-openrct2.png",
+  "description": "OpenRCT2 for the PlayStation Vita\nA playable port of OpenRCT2 v0.5.8, the open-source re-implementation of RollerCoaster Tycoon 2. You need the files of the original game. They are not included.",
+  "requirements": "- You need the files of the original game. They are not included.\n- Copy OpenRCT2.vpk to the memory card, for example to ux0:data/.\n- 2. Copy the original game\n- Update: install the new VPK over the old one. Parks and settings are in ux0:data/OpenRCT2/ and stay.\n- python vita/pack_objdata.py ObjData and copy it to ux0:data/OpenRCT2/.\n- OpenRCT2 requires original files of RollerCoaster Tycoon 2 to play. It can be bought at either Steam (https://store.steampowered.com/app/285330/RollerCoaster_Tycoon_2_Triple_Thrill_Pack/) or GOG.com (https://www.gog.com/game/rollercoaster_tycoon_2). If you have the original RollerCoaster Tycoon and its expansion packs, you can point OpenRCT2 to these (https://github.com/OpenRCT2/OpenRCT2/wiki/Loading-RCT1-scenarios-and-data) in order to play the original scenarios.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

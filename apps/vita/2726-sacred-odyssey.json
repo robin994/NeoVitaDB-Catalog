@@ -1,0 +1,18 @@
+{
+  "id": 2726,
+  "name": "Sacred Odyssey",
+  "author": "MetalSyntax",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "PSVSOTROA",
+  "repo": "MetalSyntax/Sacred-Odyssey-vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2726-sacred-odyssey.png",
+  "description": "Android to PS Vita port of Gameloft's Sacred Odyssey\nNative port of Sacred Odyssey: Rise of Ayden (Android, com.gameloft.android.ANMP.GloftSOHP.ML, Gameloft Glitch engine) to the PS Vita. Runs the original libsacredodyssey.so unmodified through a SoLoader + FalsoJNI bridge — no game logic was reimplemented, only the Android/JNI/OpenGL ES layer underneath it.",
+  "requirements": "- A PS Vita or PSTV on Henkaku/Ensō (or h-encore²/rejuvenate on recent firmware).\n- kubridge installed (kubridge.skprx) — explicitly checked at boot, see source/utils/init.c.\n- libshacccg.suprx installed (required by any homebrew using vitaGL/SceShaccCg to compile GLSL shaders at runtime).",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

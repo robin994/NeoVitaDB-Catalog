@@ -1,0 +1,18 @@
+{
+  "id": 2474,
+  "name": "bloodbornePSX-V",
+  "author": "Maximum-Programmer32, Fuxkhead",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "BBPS00001",
+  "repo": "Fuxkhead/bbpsx-vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2474-bloodbornepsx-v.png",
+  "description": "BloodbornePSX-V Ps Vita Port\nPS vita homebrew of BloodbornePSX but built to feel more like a bloodborne in your pocket. Early days so still doing some little updates regularly. Updated data files are here or can be found on reddit. Currently working on adding the waking world workshop and Spanish support.",
+  "requirements": "",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

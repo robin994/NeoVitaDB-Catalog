@@ -1,0 +1,18 @@
+{
+  "id": 2852,
+  "name": "Vitesin",
+  "author": "isage",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "VIT000001",
+  "repo": "isage/vitesin",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2852-vitesin.png",
+  "description": "Test the PS Vita's inputs.\nCheck controls and motion sensors, including gyroscope and accelerometer readings.",
+  "requirements": "Install on a homebrew-enabled PS Vita.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

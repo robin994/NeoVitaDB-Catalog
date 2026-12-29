@@ -1,0 +1,18 @@
+{
+  "id": 2469,
+  "name": "Blobby Volley 2",
+  "author": "Sanya-arbuz",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "BLOB00001",
+  "repo": "Sanya-arbuz/blobbyvolley2",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2469-blobby-volley-2.png",
+  "description": "Arcade beach volleyball for one or two players.\nPlay against the CPU or share one Vita for local versus. The VPK includes everything the game needs.",
+  "requirements": "Homebrew-enabled PS Vita or PS TV. No additional files or plugins required.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

@@ -1,0 +1,18 @@
+{
+  "id": 2805,
+  "name": "VBackup",
+  "author": "GrapheneCt",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "GRVA00020",
+  "repo": "GrapheneCt/VBackup",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2805-vbackup.png",
+  "description": "Back up Vita applications and saves.\nCreate and manage local application and save backups on PS Vita.",
+  "requirements": "Install on a homebrew-enabled PS Vita.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

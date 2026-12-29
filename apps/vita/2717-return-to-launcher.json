@@ -1,0 +1,18 @@
+{
+  "id": 2717,
+  "name": "Return to Launcher",
+  "author": "jimbob4000",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "RTLCONFIG",
+  "repo": "jimbob4000/Vita-Return-to-Launcher",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2717-return-to-launcher.png",
+  "description": "PS Vita taiHEN plugin that reopens your launcher after a game closes, with a companion app for setup\nA taiHEN plugin for the PS Vita to automatically re-open homebrew launcher apps once a game has been closed. Multiple launchers can be used at once and one app can be launched when the Vita boots up.",
+  "requirements": "- Plugin for manual install (return-to-launcher.suprx).\n- App for easy install and configuration (Return to Launcher, RTLCONFIG): installs, updates and removes the plugin, changing only its own line in the tai config with a backup first. Picks your launchers and startup app from the apps on your Vita, and changes the other settings.\n- With the app: install the VPK, open Return to Launcher, choose Install plugin, pick your launchers, then restart the Vita.\n- By hand: copy return-to-launcher.suprx to ur0:tai/, add ur0:tai/return-to-launcher.suprx under main in your tai config, and restart. The plugin creates ux0:data/ReturnToLauncher/config.txt with a short guide; set launchers= there.\n- Requires HENkaku/taiHEN. Tested on firmware 3.65.\n- You can also install the standalone plugin by hand and edit its settings file yourself.\n- See the project page for the full list.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": true,
+  "trusted": false
+}

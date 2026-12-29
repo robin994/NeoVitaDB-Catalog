@@ -1,0 +1,18 @@
+{
+  "id": 2459,
+  "name": "BALRUM",
+  "author": "Digital33",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "D33B00017",
+  "repo": "Digital33Studios/Balrum_PSVita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2459-balrum.png",
+  "description": "Old-school, isometric, turn-based open-world role-playing game originally on pc, ported to the PSVita\nAn unofficial PlayStation Vita port of BALRUM, originally developed by Balcony Team, brought to the PS Vita by Digital33 Studios.",
+  "requirements": "- libshacccg.suprx installed at ur0:data/libshacccg.suprx.\n- At least 600 MB of free storage.\n- Once preparation is complete, copy the Balrum folder from the prepared directory to ux0:data/ on your Vita.\n- If data preparation fails, use a clean copy of the original game and a new output directory.\n- An original copy of BALRUM is required. The standalone VPK incorporates compiled original game logic but does not include the original PC resource files.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

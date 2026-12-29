@@ -1,0 +1,18 @@
+{
+  "id": 2522,
+  "name": "Dungeon Deathball PSVITA",
+  "author": "Botarguirix",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "DDBV00001",
+  "repo": "Botarguirix/DDVita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2522-dungeon-deathball-psvita.png",
+  "description": "Native PS Vita port of Dungeon Deathball, a dodgeball roguelike.",
+  "requirements": "- Copy Dungeon Deathball_Data/ and UnityPlayer.dll from your Steam folder to ux0:data/ddvita/game/.\n- You need ur0:data/libshacccg.suprx (extract it with ShaRKBR33D). No plugins needed.\n- PS Vita o PS TV con HENkaku / h-encore / Enso (firmware modificado) y VitaShell.\n- ur0:data/libshacccg.suprx: el compilador de shaders que necesita vitaGL. Se extrae con ShaRKBR33D (o SharkF00D) en la propia consola. Es el mismo requisito que el de otros homebrew que usan vitaGL.\n- No hace falta ningún plugin de taiHEN.\n- Unos 300 MB libres en ux0:: unos 155 MB de la copia del juego más unos 105 MB de datos generados.\n- A native Dungeon Deathball port for the PlayStation Vita, written from scratch in C++17 (not an emulator or a Unity wrapper). Every screen is rebuilt from the original game's UI data, which is extracted from your own Steam copy on the console itself.\n- A PS Vita or PS TV with HENkaku / h-encore / Enso (custom firmware) and VitaShell.\n- See the project page for the full list.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": true,
+  "trusted": false
+}

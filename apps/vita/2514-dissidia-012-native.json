@@ -1,0 +1,18 @@
+{
+  "id": 2514,
+  "name": "Dissidia 012 Native",
+  "author": "masterrite",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "DISS00012",
+  "repo": "masterrite/Dissidia-012-PS-Vita-Native-Recomp",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2514-dissidia-012-native.png",
+  "description": "A recompiled version of Dissidia 012 running at native resolution on PS Vita, with a couple QoL additions\nA native PS Vita port of Dissidia 012 Duodecim Final Fantasy (PSP, USA ULUS10566 v1.00). This project is based on Dissidia012-pc by VCKing101 (in port-src/) and on PortableKit (in PortableKit/) by TeamGDB. The original MIPS code is statically recompiled into C++. Claude wrote a new GE-to-GXM renderer.",
+  "requirements": "",
+  "screenshots": [],
+  "trophies": false,
+  "ai": true,
+  "trusted": false
+}

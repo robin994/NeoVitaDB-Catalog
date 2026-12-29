@@ -1,0 +1,18 @@
+{
+  "id": 2616,
+  "name": "Maxim Vita",
+  "author": "disp06",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "MAXM00001",
+  "repo": "disp06/max_idinahuy",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2616-maxim-vita.png",
+  "description": "Offline Russian TXT reader with IVONA Maxim speech and a self-reading mode.\nListen to Russian UTF-8 TXT books on PS Vita with the IVONA Maxim voice. Speech is generated locally after a one-time voice download and continues with the screen off. For reading without audio, the app works offline from first launch and offers full-screen reading, four text sizes and timed page turns. Both modes support bookmarks, portrait and landscape layouts, and light and dark themes.",
+  "requirements": "Requires kubridge.skprx. Put UTF-8 TXT books in ux0:books/. Press X on first launch to use or install the Russian voice, or O to read without it. Allow 250 MiB free and use trusted Wi-Fi for the optional HTTP download. START > Russian TTS lets you install or repair the voice later.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

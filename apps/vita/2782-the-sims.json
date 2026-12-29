@@ -1,0 +1,18 @@
+{
+  "id": 2782,
+  "name": "The Sims",
+  "author": "marcocatena",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "TSVITA001",
+  "repo": "marcocatena/TheSimsVita-release",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2782-the-sims.png",
+  "description": "The Sims (2000) on PS Vita: an unofficial native port that plays from your own Legacy Collection files\nA native PS Vita engine that plays The Sims (2000), with all seven expansion packs, from your own copy of the game's files. It isn't an emulator and not a PC port: a new engine, written for the Vita, that reads the original game's data and runs the game's own code for the Sims and their objects.",
+  "requirements": "- libshacccg.suprx\n- About 3 GB free on the Vita's memory card (ux0:).",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

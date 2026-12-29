@@ -1,0 +1,18 @@
+{
+  "id": 2785,
+  "name": "The Sims Medieval",
+  "author": "MetalSyntax",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "PSVSIMSMD",
+  "repo": "MetalSyntax/The-Sims-Medieval-iOS-vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2785-the-sims-medieval.png",
+  "description": "iOS to PSVita Port of The Sims Medieval\nAn unofficial, native iOS-to-PS Vita wrapper port of The Sims Medieval for iPad (v1.0.1, 32-bit ARMv7 Mach-O). A custom Mach-O loader runs the original executable on the Vita, while Apple's UIKit and Foundation calls are replaced by a high-level emulation (HLE) layer and rendering goes through vitaGL.",
+  "requirements": "- Extract the required game data files into ux0:data/simsmedieval/ as detailed in the README.\n- CFW & plugins: PS Vita on custom firmware, with the kubridge plugin required (the port uses\n- Game files: a decrypted IPA of The Sims Medieval for iPad (v1.0.1, FairPlay cryptid 0). Extract the\n- Stage the game data: put the Payload/<App>.app bundle in the repository root as game_app (a folder or a symlink),\n- Copy to the Vita (ux0:data/simsmedieval/): copy the contents of ux0_data/simsmedieval/ to that folder, with VitaShell\n- Your own decrypted game bundle as game_app (never committed; the repository .gitignore excludes game files).\n- This repository does NOT contain game code, binaries, graphics, or other game assets. To play, you must provide your own\n- Game files are never distributed. You always need your own legally obtained copy of the game.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

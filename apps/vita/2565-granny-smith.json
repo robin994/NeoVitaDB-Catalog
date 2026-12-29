@@ -1,0 +1,18 @@
+{
+  "id": 2565,
+  "name": "Granny Smith",
+  "author": "PKpro4",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "GRSM00001",
+  "repo": "PKpro4/granny-smith",
+  "asset": "*.vpk",
+  "prerelease": true,
+  "icon": "2565-granny-smith.png",
+  "description": "PS Vita port of Granny Smith (so-loader). Requires your own copy of the game.\nAn unofficial port of the Android game Granny Smith (by Mediocre) to the PlayStation Vita. The game's own, unmodified ARMv7 libgrannysmith.so is loaded and run on the Vita (\"so-loader\" port).",
+  "requirements": "- This VPK contains no game data. You need your own copy of the Android game (com.mediocre.grannysmith, version 1.3.8). Extract libgrannysmith.so and assets/ from your APK with extras/scripts/extract_apk.py and copy them to ux0:data/grannysmith/ (see the README for the exact steps).\n- modded Vita with the kubridge plugin and libshacccg.suprx installed.\n- This repository and the VPK contain no game data. You need your own, legally obtained copy of the\n- A PS Vita / PS TV with modded firmware (HENkaku / Ensō or similar).\n- The kubridge plugin (provides RWX memory, needed to load the .so).\n- Extract the game files on a PC with Python 3:\n- Copy the contents of out to ux0:data/grannysmith/ on the Vita, so that you get:\n- No game assets or code are included; you must own the game to use this.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

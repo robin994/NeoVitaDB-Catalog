@@ -1,0 +1,18 @@
+{
+  "id": 2832,
+  "name": "VitaIRC",
+  "author": "LinuxSan",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "VIRC00001",
+  "repo": "ArchelKrozt/VitaIRC",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2832-vitairc.png",
+  "description": "Native IRC client for the PS Vita: SSL, SASL, bouncer support, chat history, ChatGPT translation, Imgur uploads, a camera and an image viewer, in English and Spanish.\nA native, lightweight IRC client for the PlayStation Vita with free translation , image uploads , emoji and reactions , an image viewer and bouncer support.",
+  "requirements": "- Install the new VPK on top of the old one. Only the app in ux0:app/VIRC00001/ is replaced;",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

@@ -1,0 +1,18 @@
+{
+  "id": 2668,
+  "name": "Pi Java Vita",
+  "author": "KoWming",
+  "category": "emulator",
+  "platform": "vita",
+  "titleid": "PJAV00001",
+  "repo": "KoWming/PiJava-Vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2668-pi-java-vita.png",
+  "description": "J2ME / MIDP mobile game emulator running natively on PS Vita. The interface is in Chinese.",
+  "requirements": "- No Bundled Game ROMs / JARs: Neither this repository nor the automated GitHub Release .vpk packages contain any commercial or copyrighted J2ME game files (.jar / .jad). Copy your legally obtained games to ux0:data/PiJava/games/.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

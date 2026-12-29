@@ -1,0 +1,18 @@
+{
+  "id": 2814,
+  "name": "Vita Radio",
+  "author": "stevenjc2009-byte",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "VRAD00001",
+  "repo": "stevenjc2009-byte/vita-radio",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2814-vita-radio.png",
+  "description": "Internet radio player for the PlayStation Vita: browse and stream stations, with an in-app updater. VitaSDK + vita2d, written in C.\nAn internet radio player for the PlayStation Vita. Browse 90 built-in stations or search for your own, press X, and it streams — MP3, AAC and HLS over HTTP and HTTPS, with the ICY track title shown while it plays. Written in C with VitaSDK and vita2d.",
+  "requirements": "- Enable Unsafe Homebrew in HENkaku Settings — the built-in updater needs",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

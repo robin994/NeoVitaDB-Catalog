@@ -1,0 +1,18 @@
+{
+  "id": 2666,
+  "name": "Phantasy Star Zero",
+  "author": "Kion",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "PSZD00001",
+  "repo": "kion-dgl/psz-decomp",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2666-phantasy-star-zero.png",
+  "description": "Native PS Vita port of the Nintendo DS action RPG Phantasy Star Zero.\nA native port with a redesigned single-screen interface, analog movement and camera controls, a live field map, and cross-platform cooperative play. Built on the decompilation project by Kion, with thanks to rozaline for the project's foundation.",
+  "requirements": "Install the VPK with VitaShell. Copy your own North American Phantasy Star 0 (USA) Nintendo DS ROM (game code C24E) to ux0:data/psz/psz-us.nds. European and Japanese ROMs are not supported. No Nintendo DS BIOS or libshacccg.suprx is required.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

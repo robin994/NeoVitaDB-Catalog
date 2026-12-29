@@ -1,0 +1,18 @@
+{
+  "id": 2829,
+  "name": "Vitafy",
+  "author": "Pietro A",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "VTFY00001",
+  "repo": "Pietro00x/vitafy",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2829-vitafy.png",
+  "description": "Native Spotify Connect (Premium) client for PS Vita homebrew",
+  "requirements": "- Requires Spotify Premium and HENkaku/Ensō or h-encore with VitaShell.\n- A PS Vita or PS TV running custom firmware: HENkaku / HENkaku Ensō, or h-encore,\n- Wi-Fi, with the Vita and your phone/computer on the same network.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

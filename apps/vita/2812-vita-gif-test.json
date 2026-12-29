@@ -1,0 +1,18 @@
+{
+  "id": 2812,
+  "name": "Vita Gif Test",
+  "author": "devingDev",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "GIFTEST01",
+  "repo": "devingDev/psvitaGif",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2812-vita-gif-test.png",
+  "description": "old project where i make gif play on psvita homebrew",
+  "requirements": "",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

@@ -1,0 +1,18 @@
+{
+  "id": 2611,
+  "name": "LumiVita UI",
+  "author": "Shimakaze909",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "LUMIVITA2",
+  "repo": "Shimakaze909/lumivita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2611-lumivita-ui.png",
+  "description": "PS button & game-card LED controller with a touch UI: 11 presets, audio-reactive glow, live gauge and themes.\nLumiVita UI is the touch interface for the LumiVita LED driver.\n- 11 presets: stock, off, solid, blink, fast, strobe, heartbeat, double, SOS, audio-reactive and bass-only.\n- Audio-reactive mode drives the LED brightness from live PCM.\n- Touch and stick controls: tap a card to pick a pattern, swipe the row to scroll, switch target between the PS button and the game-card slot.\n- Two themes, remembered between launches.\nThe LED patterns themselves run in the lumivita.skprx kernel plugin. This app is the picker and never touches the driver directly; it writes its request to ux0:data/lumivita/cmd.bin.\nUpdating this app does not update the plugin. lumivita.skprx lives in ux0:tai/, outside the app bubble, so a store update replaces the app and leaves the plugin exactly as it was. When a release changes the plugin you must replace that file and reboot. The plugin is the one part that needs its own update path; the app itself updates normally.\nRequires CFW (HENkaku) with taiHEN and the LumiVita plugin installed.",
+  "requirements": "CFW (HENkaku) with taiHEN and the LumiVita kernel plugin",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

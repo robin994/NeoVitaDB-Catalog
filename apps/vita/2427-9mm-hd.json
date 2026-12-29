@@ -1,0 +1,18 @@
+{
+  "id": 2427,
+  "name": "9mm HD",
+  "author": "iwannagooutside",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "NMHD00001",
+  "repo": "iwannagooutside/9mm-vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2427-9mm-hd.png",
+  "description": "PS Vita port of 9mm HD (Android), running the original ARMv7 binary with native controls\nThis is a wrapper/port of 9mm HD Android for the PS Vita.\nThe port works by loading the official Android ARMv7 executable in memory, resolving its imports with native functions and patching it in order to properly run.",
+  "requirements": "- kubridge.skprx\n- fd_fix.skprx\n- libshacccg.suprx\n- Game Files Android",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

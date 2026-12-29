@@ -1,0 +1,18 @@
+{
+  "id": 2579,
+  "name": "Horizon",
+  "author": "iamkuper",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "VLCH00001",
+  "repo": "iamkuper/horizon-launcher",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2579-horizon.png",
+  "description": "Horizon is a custom PS Vita launcher featuring a unified game library, homebrew store, background downloads, automatic updates, and built-in FTP.\nA custom launcher for PlayStation Vita with a unified library, a homebrew store, and background package management.",
+  "requirements": "- If game data was not extracted, the Install button repeats the extraction.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

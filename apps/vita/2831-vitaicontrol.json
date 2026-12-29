@@ -1,0 +1,18 @@
+{
+  "id": 2831,
+  "name": "VitaIControl",
+  "author": "hide1983",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "VICT00001",
+  "repo": "hide1983/vitaIcontrol",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2831-vitaicontrol.png",
+  "description": "Use a PS Vita as a game controller through an ESP32.\nSends Vita inputs over Wi-Fi to an ESP32 board, which presents itself as a controller to a Mac, iPhone or iPad. Wired and Bluetooth options depend on the board.",
+  "requirements": "Requires a supported ESP32 or ESP32-S3 and the matching firmware from the author. The Vita app alone does not provide controller input on the receiving device.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

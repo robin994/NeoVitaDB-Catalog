@@ -1,0 +1,18 @@
+{
+  "id": 2504,
+  "name": "Daggerfall Unity Vita",
+  "author": "Galvarino",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "DFUV00001",
+  "repo": "GalvarinoDev/daggerfall-unity-vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2504-daggerfall-unity-vita.png",
+  "description": "Play The Elder Scrolls II: Daggerfall on your Vita with this native port of Daggerfall Unity. All eight languages come in one VPK, with optional mods built in. Manual is included with game.\nDaggerfall Unity Vita is a port of Daggerfall Unity, the open source recreation of The Elder Scrolls II: Daggerfall. It runs on the Vita's own Unity player, so nothing is emulated, and it renders at the native 960x544. On my PCH-1000 it averages 59 FPS without mods and 55 FPS with all of them on.\nFEATURES\n- The controls are made for the Vita. Hold L for a quick menu of your weapons, spells and items, or hold D-pad Down for an action ring. You can also put your favorites on four D-pad hotkeys.\n- There are 24 mods built in, including World of Daggerfall, Dynamic Skies, Beautiful Cities, Dragon Rider and Dungeon Variety. They're all off until you turn them on from the Mods button on the setup screen.\n- It comes in English, French, German, Italian, Spanish, Portuguese (Brazil), Russian and Chinese, all in one VPK. The first start asks for your language, and you can change it later from the launcher or the pause menu.",
+  "requirements": "- A Vita with HENkaku or Enso. I test on firmware 3.65.\n- About 1 GB free on ux0: for the install. The game and its data take about 0.8 GB once you delete the VPK.\n- No extra plugins needed.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

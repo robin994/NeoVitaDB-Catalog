@@ -1,0 +1,18 @@
+{
+  "id": 2821,
+  "name": "VitaABS",
+  "author": "Breezyslasher",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "VABS00001",
+  "repo": "Breezyslasher/Vita_abs",
+  "asset": "*.vpk",
+  "prerelease": true,
+  "icon": "2821-vitaabs.png",
+  "description": "A native Audiobookshelf client for PlayStation Vita enabling audiobook and podcast playback from your Audiobookshelf server with full controller support.",
+  "requirements": "- PlayStation Vita with HENkaku/Enso",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

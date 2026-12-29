@@ -1,0 +1,19 @@
+{
+  "id": 2816,
+  "name": "Vita Slim's Editor",
+  "author": "myname24",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "SLMS00001",
+  "repo": "myname24/vita-slims-editor",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2816-vita-slims-editor.png",
+  "description": "PS Vita save editor for Ratchet & Clank HD Collection (R&C 1, 2, 3) with touch and D-pad controls\nA clean, modern save editor for the Ratchet & Clank HD Collection on PS Vita.",
+  "requirements": "- Download vitaslimseditor.vpk and install it with VitaShell. Requires Unsafe Homebrew enabled in HENkaku Settings.\n- HENkaku / Ensō with Unsafe Homebrew enabled (HENkaku Settings)",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "ai_assisted": true,
+  "trusted": false
+}

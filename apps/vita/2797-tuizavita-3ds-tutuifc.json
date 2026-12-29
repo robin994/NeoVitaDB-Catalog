@@ -1,0 +1,18 @@
+{
+  "id": 2797,
+  "name": "TuizaVita 3DS (TutuiFC)",
+  "author": "TutuiFC",
+  "category": "emulator",
+  "platform": "vita",
+  "titleid": "AZHR00001",
+  "repo": "TutuiFC/TuizaVita-3ds-emu",
+  "asset": "*.vpk",
+  "prerelease": true,
+  "icon": "2797-tuizavita-3ds-tutuifc.png",
+  "description": "Port of the Azahar Nintendo 3DS emulator to PS Vita hardware. Early test version.",
+  "requirements": "",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

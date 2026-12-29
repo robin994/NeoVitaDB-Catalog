@@ -1,0 +1,18 @@
+{
+  "id": 2441,
+  "name": "Angry Birds Epic",
+  "author": "DDGL",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "EPIC00001",
+  "repo": "DDGLyt/angry-birds-epic-vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2441-angry-birds-epic.png",
+  "description": "Unofficial PS Vita port of Angry Birds Epic (All Stars 1.2.8.1). Game files not included.\nUnofficial fan-made port of Angry Birds Epic (All Stars 1.2.8.1, Android) to the PS Vita. The game's original C# code (libil2cpp.so) runs natively on the console. The Unity engine has been replaced by a custom C++ engine written for this port: scenes, animation, particles, audio, UI and GXM graphics.",
+  "requirements": "- Install the kubridge (https://github.com/bythos14/kubridge) 0.3.1 plugin: copy kubridge.skprx to ur0:tai/, add ur0:tai/kubridge.skprx under KERNEL in ur0:tai/config.txt and reboot.\n- Copy your APK to ux0:data/epic/base.apk.\n- Tested on real hardware: startup, world map and battles. Arena, events and the later areas of the map have not been tested yet, and videos are skipped. If something breaks, please open an issue and attach ux0:data/epic/log.txt.\n- Install the kubridge (https://github.com/bythos14/kubridge) 0.3.1 plugin: copy kubridge.skprx to ur0:tai/ and add ur0:tai/kubridge.skprx under KERNEL in ur0:tai/config.txt. Reboot the console.\n- Copy your All Stars 1.2.8.1 APK to ux0:data/epic/base.apk.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

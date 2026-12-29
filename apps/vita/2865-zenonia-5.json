@@ -1,0 +1,18 @@
+{
+  "id": 2865,
+  "name": "Zenonia 5",
+  "author": "MetalSyntax",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "PSVZ5I001",
+  "repo": "MetalSyntax/Zenonia5-psvita-port",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2865-zenonia-5.png",
+  "description": "Unofficial iOS-to-PS Vita wrapper port of Zenonia 5: Wheel of Destiny (Mach-O loader)",
+  "requirements": "- Enso 3.60/3.65, kubridge.skprx in ur0:tai/config.txt (KERNEL), libshacccg.suprx in ur0:data/ (ShaRKBR33D).\n- Game Files: a decrypted Zenonia 5 1.1.3 IPA (cryptid 0). On a PC with Python 3 (+ capstone) and ffmpeg, clone this repo, extract Payload/Zenonia5.app/ and run:\n- Copy to the Vita (ux0:data/zenonia5ios/), plus extras/controls.txt:\n- This software does NOT contain original game code, binaries, copyrighted graphics, or game assets. The authors do not promote or condone piracy in any way. To play, you must provide your own legally obtained, decrypted copy of the iOS .ipa.\n- > Game files are never distributed. You always need your own legally obtained copy of the game.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

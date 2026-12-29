@@ -1,0 +1,18 @@
+{
+  "id": 2688,
+  "name": "PUKEY GODDESS SHOT TRICK",
+  "author": "SamTheDev",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "PKGV00001",
+  "repo": "samicocm12/pukey-vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2688-pukey-goddess-shot-trick.png",
+  "description": "PUKEY GODDESS SHOT TRICK port for PS Vita (port only, game files not included).\nAn unofficial PS Vita port of PUKEY GODDESS SHOT TRICK by Alliance Arts and WHO YOU (Drunken Goddess Reflux on the English Steam page). The program is new, written for the console: it runs the game's own scripts and draws the game with vitaGL.",
+  "requirements": "- You need a modified Vita (HENkaku / Ensō, see vita.hacks.guide (https://vita.hacks.guide)), with about 1.5 GB free on the memory card.\n- Search data folder on reddit, you can find many links, and put at ux0:data\n- Save files: GameData.sav and ChallengeData.sav, in ux0:data/PukeyVita/. Copy them before an update.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

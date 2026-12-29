@@ -1,0 +1,18 @@
+{
+  "id": 2533,
+  "name": "Ethornell",
+  "author": "xmoe",
+  "category": "emulator",
+  "platform": "vita",
+  "titleid": "ETHORNELL",
+  "repo": "xmoezzz/ethornell-rs",
+  "asset": "*.vpk",
+  "prerelease": true,
+  "icon": "2533-ethornell.png",
+  "description": "ethornell-rs is a reimplementation of the Ethornell / BURIKO General Interpreter (a.k.a. \"BGI\") visual novel engine.",
+  "requirements": "",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

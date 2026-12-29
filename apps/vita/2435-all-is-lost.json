@@ -1,0 +1,18 @@
+{
+  "id": 2435,
+  "name": "All is Lost",
+  "author": "MemoryHunter",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "AILO69420",
+  "repo": "memory-hunter/all-is-lost-vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2435-all-is-lost.png",
+  "description": "PS Vita .so loader port of All is Lost\nAll is Lost is a game created by Foursaken Media.\nIn the distant future, mankind is scattered across a vast and dangerous universe. The crews of massive space stations live in a constant struggle for survival. How many can you save?\nSpace Stations across the galaxy are on the brink of destruction, and its up to you to save as many crew as possible before the stations go down in flames!\nControl ship systems and direct crew members to safety in a game that will test your reflexes to the limit!",
+  "requirements": "- ur0:tai/kubridge.skprx\n- ur0:tai/fd_fix.skprx\n- ur0:/data/libshacccg.suprx\n- Legally obtain your copy of All is Lost for Android in form of an .apk file and the data files in the format of .obb.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

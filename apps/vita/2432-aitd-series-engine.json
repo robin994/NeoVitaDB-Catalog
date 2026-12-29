@@ -1,0 +1,18 @@
+{
+  "id": 2432,
+  "name": "AITD Series Engine",
+  "author": "xesf",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "AITD00001",
+  "repo": "xesf/aitd",
+  "asset": "aitd-vita-*.zip",
+  "prerelease": false,
+  "icon": "2432-aitd-series-engine.png",
+  "description": "An engine reimplementation for the original Alone in the Dark games.\nOne Vita launcher for compatible classic Alone in the Dark games and related titles. Original game files are not included.",
+  "requirements": "Place each owned compatible PC game in a separate folder under ux0:data/aitd/.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

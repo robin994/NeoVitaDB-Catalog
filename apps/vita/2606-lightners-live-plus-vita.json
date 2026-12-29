@@ -1,0 +1,19 @@
+{
+  "id": 2606,
+  "name": "Lightners Live Plus Vita",
+  "author": "WolffsRoom",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "DLLP40001",
+  "repo": "WolffsRoom/DeltaruneLightnersVita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2606-lightners-live-plus-vita.png",
+  "description": "Deltarune: Lightners Live Plus by EzioEagle port to PSVita.\nAn unofficial port of Deltarune: Lightners Live Plus for PlayStation Vita.",
+  "requirements": "- Final power-effect timing and font memory use still need verification on Vita hardware. If you encounter an issue, include the files from ux0:data/deltalightplusvita/logs/ in your report.\n- Copy the generated deltalightplusvita folder to ux0:data/ on the Vita.\n- Put each custom map folder in ux0:data/deltalightplusvita/game_data/custom/ and open them from the café PC.\n- Install NoTrpDrm under main in the active taiHEN config.txt, following the plugin instructions (https://github.com/Rinnegatamante/NoTrpDrm#installation):\n- The songs, charts, scoring and save data are the original game's. The original was made for keyboard, mouse and a PC screen, and its interface relies on drawing features the Vita renderer does not have, so the port rebuilds those screens in a Deltarune style.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "ai_assisted": true,
+  "trusted": false
+}

@@ -1,0 +1,18 @@
+{
+  "id": 2467,
+  "name": "Blindness",
+  "author": "AppleIo",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "GXMFUN000",
+  "repo": "Applelo/Blindness",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2467-blindness.png",
+  "description": "Blindness - PSP / PS Vita / PS TV Game\nOriginally developed on PSP and ported to PSVita, Blindness is little addictive game where the rapidity and the memory are very useful.",
+  "requirements": "",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

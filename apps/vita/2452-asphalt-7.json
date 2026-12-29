@@ -1,0 +1,18 @@
+{
+  "id": 2452,
+  "name": "Asphalt 7",
+  "author": "Giancaldo",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "ASPH70001",
+  "repo": "Giancaldo/Asphalt7---Android-Port-for-PSVita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2452-asphalt-7.png",
+  "description": "A port for PSVita of the Android Version of the Asphalt7\nA port of the Android version of Asphalt 7: Heat (Gameloft, v1.1.2h) to the PlayStation Vita.",
+  "requirements": "- ⚠️ This repository contains no game files. You need your own legal copy\n- On the Vita (HENkaku / Ensō, with VitaShell):\n- kubridge (https://github.com/bythos14/kubridge/releases): kubridge.skprx,\n- added to the KERNEL section of ur0:tai/config.txt\n- firmware, for example with ShaRKBR33D) in ur0:data/libshacccg.suprx\n- (or ur0:data/external/libshacccg.suprx)\n- Saves go to ux0:data/asphalt7/files/. Copy this folder to keep your\n- 'kubridge.skprx is not installed': install kubridge and restart the Vita.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": 2849,
+  "name": "VitaUAE HD",
+  "author": "Thomas Radeck",
+  "category": "emulator",
+  "platform": "vita",
+  "titleid": "UAEA00001",
+  "repo": "radi7777/VitaUAE-HD",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2849-vitauae-hd.png",
+  "description": "Classic Amiga emulator for the PS Vita - JIT, RTG, internet, WHDLoad, game library (port of uae4arm)\nA classic Amiga emulator for the PS Vita, from A500 games to a Workbench in the Vita's full resolution with internet access. It is a port of uae4arm-rpi, with a frontend written for the Vita.",
+  "requirements": "- Start it once, then copy your files to ux0:data/uae4arm/: Kickstarts to kickstarts/, floppies to adf/, WHDLoad games to whdload/, hard disks to hdf/.\n- You need a Vita with HENkaku/Ensō and 'Enable Unsafe Homebrew' switched on.\n- several for the same version, put the model into the name (kick31_a4000.rom). Games and\n- CD32 and CDTV need their ROMs as kick40060.CD32 and kick40060.CD32.ext, or kick13.rom and kick34005.CDTV.\n- image as DH0:. Instead you can put a .uae configuration into ux0:data/uae4arm/, it shows up in the library. The\n- In order to use UAE4ARM you need an Amiga Bios image (kickstart rom). Place all your roms and the keyfiles (if required)\n- Select the required kickstart ROM for the Amiga you want to emulate.\n- 'Extended ROM File' is required for CD32 and Cardridge ROM is required for CD32fmv and Action Replay.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "ai_assisted": true,
+  "trusted": false
+}

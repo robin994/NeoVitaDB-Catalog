@@ -1,0 +1,18 @@
+{
+  "id": 2658,
+  "name": "Pac'N-Jump",
+  "author": "heyjonanderson",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "PNJN00001",
+  "repo": "heyjonanderson/PacNJumpNative",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2658-pacn-jump.png",
+  "description": "Native port of Pac'N-Jump (Namco, 2011) for Ps Vita\nA fan port of Pac'N-Jump, Namco's 2011 phone game that has since been pulled from the Android and iOS app stores. It plays like the original, with all 8 stages, the menus, Help pages and achievements, and it runs on Windows, macOS, Linux, Android, Nintendo 3DS, PS Vita, and Sega Dreamcast.",
+  "requirements": "",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

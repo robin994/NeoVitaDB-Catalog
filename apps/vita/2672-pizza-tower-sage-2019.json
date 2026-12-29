@@ -1,0 +1,18 @@
+{
+  "id": 2672,
+  "name": "Pizza Tower SAGE 2019",
+  "author": "WolffsRoom",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "PTSAGE001",
+  "repo": "WolffsRoom/PizzaTowerSage2019Vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2672-pizza-tower-sage-2019.png",
+  "description": "Pizza Tower (SAGE 2019 Demo) port to PS Vita.\nAn unofficial port of Pizza Tower SAGE 2019 Demo (v14) for the PlayStation Vita.",
+  "requirements": "- This repository and its releases do not include Pizza Tower's proprietary game data. You must obtain the free demo from the official Pizza Tower Demo by PizzaTowerGuy (https://pizzatowerguy.itch.io/pizza-tower-demo). The VPK cannot run by itself: the user's data.win must be copied to the Vita.\n- A PlayStation Vita running HENkaku / Enso on firmware 3.60 or 3.65;\n- kubridge (https://github.com/bythos14/kubridge) plugin installed;\n- FdFix (https://github.com/TheOfficialFloW/FdFix) plugin installed (or equivalent rePatch file-descriptor handling);\n- You will need both the Vita port VPK and the original PC demo game files:",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

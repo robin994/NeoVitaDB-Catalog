@@ -1,0 +1,19 @@
+{
+  "id": 2720,
+  "name": "Robot Unicorn Attack",
+  "author": "stoicpingu",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "RUA103001",
+  "repo": "stoicpingu/RUA-vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2720-robot-unicorn-attack.png",
+  "description": "Robot Unicorn Attack Port for PSVita\nA native PS Vita port of the Android 1.03 game, with the original artwork, music, and gameplay rules. Fills the Vita screen and supports buttons and touch.",
+  "requirements": "",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "ai_assisted": true,
+  "trusted": false
+}

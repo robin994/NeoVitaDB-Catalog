@@ -1,0 +1,18 @@
+{
+  "id": 2751,
+  "name": "SOLATRO",
+  "author": "Digital33",
+  "category": "game",
+  "platform": "vita",
+  "titleid": "D33S00SOL",
+  "repo": "Digital33Studios/Solatro",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2751-solatro.png",
+  "description": "PS Vita Solitaire Game based on Balatro",
+  "requirements": "- Download and install to the main directory (usually ux0:) and choose install, once installed you can delete the Solatro.vpk file to prevent clutter:\n- No additional Data Files are required.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

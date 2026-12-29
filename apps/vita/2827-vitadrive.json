@@ -1,0 +1,19 @@
+{
+  "id": 2827,
+  "name": "VitaDrive",
+  "author": "v-man92-commits",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "VITADRIVE",
+  "repo": "v-man92-commits/VitaDrive",
+  "asset": "*.vpk",
+  "prerelease": true,
+  "icon": "2827-vitadrive.png",
+  "description": "Mount disk images from your Vita as USB drives.\nExpose a disk, ISO, or BIN/CUE image over USB without installing a permanent taiHEN configuration entry.",
+  "requirements": "Requires taiHEN on firmware 3.60–3.74. Put images in ux0:images/. Use read-only mode or a copy of any important image.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "ai_assisted": true,
+  "trusted": false
+}

@@ -1,0 +1,18 @@
+{
+  "id": 2608,
+  "name": "LinuxOnVita",
+  "author": "Zachary Powell",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "LNXONVITA",
+  "repo": "devwithzachary/LinuxOnVita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2608-linuxonvita.png",
+  "description": "Linux... on the PS Vita!\nA complete distribution, automated build environment, and handheld userland for running Linux 6.12 on hacked PlayStation Vita consoles (HENlo / HENkaku / Ensō 3.60 & 3.65).",
+  "requirements": "- Recommended (VPK only): Download LinuxOnVita.vpk, install it via VitaShell, and launch LinuxOnVita to automatically deploy ux0:/linux/ and boot Linux.\n- Custom Firmware: Any PS Vita (1000 OLED, 2000 Slim, or PlayStation TV) running 3.60 or 3.65 with HENkaku / Ensō (see vita.hacks.guide (https://vita.hacks.guide)).\n- Open Settings -> HENkaku Settings -> check Enable Unsafe Homebrew [✓]. If unchecked, the loader plugin will fail with error 0x8002D003.\n- Supported Storage (SD2Vita or Internal eMMC):\n- No Sony memory card required! Linux boot files and runtime storage can be installed directly to your SD2Vita (ux0:) or internal system storage (ur0:).\n- Note on Sony Memory Cards: The proprietary Sony memory card interface (MSIF) cannot be detected or accessed by Linux at runtime. You do not need an official Sony memory card to install or boot Linux.\n- > Kernel Plugin Compatibility - Read Before Installing\n- See the project page for the full list.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

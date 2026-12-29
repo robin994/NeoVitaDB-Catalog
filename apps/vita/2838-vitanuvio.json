@@ -1,0 +1,18 @@
+{
+  "id": 2838,
+  "name": "VitaNuvio",
+  "author": "Israel-SQlr",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "VNUV00001",
+  "repo": "iSQlr/vitanuvio",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2838-vitanuvio.png",
+  "description": "Native PS Vita video streaming client.\nBrowse and play streams from configured Stremio-compatible add-ons, with optional Nuvio account sync.",
+  "requirements": "- Internet connection. Streaming sources depend on your configured add-ons.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

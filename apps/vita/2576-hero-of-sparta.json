@@ -1,0 +1,18 @@
+{
+  "id": 2576,
+  "name": "Hero of Sparta",
+  "author": "MetalSyntax",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "PSVHOS001",
+  "repo": "MetalSyntax/Hero-of-Sparta-vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2576-hero-of-sparta.png",
+  "description": "Android to PS Vita port of Gameloft's Hero of Sparta\nHero of Sparta is Gameloft's mythological hack-and-slash action game, originally released for Android as Hero Of Sparta HD Free_1.1.4.apk (package com.gameloft.android.GAND.GloftSPAW.ML). This port runs the compiled native library (libheroofsparta.so, armeabi) from the Android release directly on the PS Vita's ARM Cortex-A9 processor, using a dynamic loader (soloader) and an Android environment emulation layer (FalsoJNI), with vitaGL providing the GLES 1.x fixed-function rendering backend.",
+  "requirements": "- A PS Vita / PS TV on Custom Firmware (HENkaku / h-encore / Enso), 3.60-3.74.\n- kubridge and FdFix installed as kernel plugins (ur0:tai/config.txt under *KERNEL).\n- libshacccg.suprx installed in ur0:data/ (extraction guide).\n- A legally obtained copy of Hero of Sparta HD Free v1.1.4 (Hero Of Sparta HD Free_1.1.4.apk) and its downloaded game data folder (/mnt/sdcard/gameloft/games/hos/ from an Android device where the game was installed and run once).",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

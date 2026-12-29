@@ -1,0 +1,18 @@
+{
+  "id": 2846,
+  "name": "VitaTweakBox",
+  "author": "BMK-Studio",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "VTBX00001",
+  "repo": "BMK-Studio/VitaTweakBox",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2846-vitatweakbox.png",
+  "description": "Some Tweak in one app for PSVita/TV\nVitaTweakBox is an all-in-one PSVita toolbox featuring system tweaks, theme, plugin management, backups, file transfers, multimedia tools, weather information, and more all through a modern, unified interface.",
+  "requirements": "",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

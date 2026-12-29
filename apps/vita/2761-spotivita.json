@@ -1,0 +1,18 @@
+{
+  "id": 2761,
+  "name": "Spotivita",
+  "author": "meetsu",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "SPOTIVITA",
+  "repo": "klNuno/spotivita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2761-spotivita.png",
+  "description": "Spotify player for the PS Vita: your playlists, search, playback and Spotify Connect. Fork of cspot_vita.\nA Spotify player for the PS Vita. Open your playlists, search, browse artists and albums, and play it all on the console. Your phone can also pick the Vita as a speaker from the Spotify app.",
+  "requirements": "- and 'Enable Unsafe Homebrew' turned on in HENkaku Settings.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

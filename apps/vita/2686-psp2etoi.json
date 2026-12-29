@@ -1,0 +1,18 @@
+{
+  "id": 2686,
+  "name": "psp2etoi",
+  "author": "SKGleba",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "SKGPP2E2I",
+  "repo": "SKGleba/psp2etoi",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2686-psp2etoi.png",
+  "description": "A tool to manage PlayStation Vita/TV's Unique Device Identifiers\nUnique Device Identifiers manager for PlayStation Vita/TV",
+  "requirements": "- The target Playstation Vita/TV console should be running release firmware version 3.65 of type CEX/DEX/TOOL/CFT\n- The target Playstation Vita/TV console must be running firmware version between (including) 3.60 and 3.74\n- Copy out the backup files from ux0:data/psp2etoi/. Store them in multiple copies on separate storages\n- Place a configuration file as ux0:data/psp2etoi/input.req\n- Place the input configuration file as ux0:data/psp2etoi/input.cfg",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

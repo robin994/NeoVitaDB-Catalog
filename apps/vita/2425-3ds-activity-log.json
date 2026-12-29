@@ -1,0 +1,18 @@
+{
+  "id": 2425,
+  "name": "3DS Activity Log",
+  "author": "Bioskopie",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "ACTLOG3DS",
+  "repo": "Bioskopie/VitaActivityLog",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2425-3ds-activity-log.png",
+  "description": "Activity Log for the psvita\nA custom homebrew application for the PS Vita that replicates the beloved Nintendo 3DS Activity Log experience. It tracks your playtime down to the exact day, week, month, year, and all-time, allowing you to browse your gaming habits with a clean 3DS-inspired grid interface.",
+  "requirements": "- Ensure you have BetterTrackPlug active in your taiHEN configuration file (ur0:tai/config.txt under KERNEL).",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

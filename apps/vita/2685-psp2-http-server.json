@@ -1,0 +1,18 @@
+{
+  "id": 2685,
+  "name": "PSP2-HTTP-Server",
+  "author": "Princess-Of-Sleeping",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "PSWS00001",
+  "repo": "Princess-of-Sleeping/PSP2-HTTP-Server",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2685-psp2-http-server.png",
+  "description": "With this application, PS Vita / PS TV acts as a simple HTTP server.",
+  "requirements": "",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

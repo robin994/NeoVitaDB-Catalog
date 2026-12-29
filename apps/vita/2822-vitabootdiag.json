@@ -1,0 +1,18 @@
+{
+  "id": 2822,
+  "name": "VitaBootDiag",
+  "author": "disp06",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "VBDG00001",
+  "repo": "disp06/ps-rescue-app",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2822-vitabootdiag.png",
+  "description": "Boot rescue & diagnostics for hacked PS Vita / PS TV (HENkaku / Enso + taiHEN).",
+  "requirements": "- on input — zero CPU work while idle. Plugins install no hooks; the kernel one runs one short thread\n- Install VitaBootDiag.vpk with VitaShell (it's an unsafe app — needed to read/write ur0:tai).\n- Automatic: app → Fixes → Install boot logger plugins, then reboot, or\n- Manual: copy both plugins to ur0:tai/ and edit ur0:tai/config.txt:\n- must run after every other main plugin. If a boot dies between the two, the next boot's log",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

@@ -1,0 +1,18 @@
+{
+  "id": 2643,
+  "name": "NFS Most Wanted",
+  "author": "germanalvarez15",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "NFSMWVITA",
+  "repo": "germanalvarez15/nfsmw-vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2643-nfs-most-wanted.png",
+  "description": "An unofficial port of Need for Speed: Most Wanted (PS2, Black Edition, SLUS-21351) to the PS Vita.",
+  "requirements": "",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

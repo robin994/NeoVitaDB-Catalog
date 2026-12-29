@@ -1,0 +1,18 @@
+{
+  "id": 2451,
+  "name": "Asphalt 6",
+  "author": "MetalSyntax",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "ASPHALT06",
+  "repo": "MetalSyntax/Asphalt-6-Vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2451-asphalt-6.png",
+  "description": "Android to PS Vita port of Gameloft's Asphalt 6\nAsphalt 6: Adrenaline is Gameloft's arcade racing game, originally released for Android as Asphalt-6-Adrenaline-v1.3.3-offline.apk (package com.gameloft.android.ANMP.GloftA6HP).",
+  "requirements": "- A PS Vita / PS TV console running Custom Firmware (HENkaku or Enso), firmware 3.60/3.65 or later recommended.\n- kubridge and FdFix installed as kernel plugins (ur0:tai/config.txt under *KERNEL).\n- libshacccg.suprx installed in ur0:data/ (required — the engine compiles its GLSL shaders at runtime).",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

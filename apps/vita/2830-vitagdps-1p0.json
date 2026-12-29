@@ -1,0 +1,18 @@
+{
+  "id": 2830,
+  "name": "VitaGDPS-1p0",
+  "author": "OtterGamingGH",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "GDAS00001",
+  "repo": "OtterGamingGH/VitaGDPS-1p0",
+  "asset": "*.vpk",
+  "prerelease": true,
+  "icon": "2830-vitagdps-1p0.png",
+  "description": "The first GDPS for the PS VITA..... EVER\nExperimental soLoader build for the Android 1.0 APK. It executes the APK's original ARM library and reads its original assets. The VPK and source contain the loader only. The Android package and shader compiler are supplied separately.",
+  "requirements": "- Copy the resulting vitagdps folder into ux0:data/ and install the retail VPK. The files should be at ux0:data/vitagdps/game.apk and ux0:data/vitagdps/libgame.so.\n- Set up libshacccg.suprx on your Vita or PSTV. For Vita3K, put it in the emulator’s ur0/data/. Place the game data under the emulator’s configured ux0/data/vitagdps/ directory.\n- Existing saves work automatically. Keep CCGameManager.dat in ux0:data/vitagdps/save. When the game loads, the bridge checks all 25 earned achievements against the local trophy list and queues only missing unlocks. Leave the game running for the queue to finish. It checks again for late loads and resumes after a restart. Partial progress stays locked. No save rewriting or trophy database reset is required.\n- See the project page for the full list.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

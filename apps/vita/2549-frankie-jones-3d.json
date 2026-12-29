@@ -1,0 +1,18 @@
+{
+  "id": 2549,
+  "name": "Frankie Jones 3D",
+  "author": "Krusher",
+  "category": "game",
+  "platform": "vita",
+  "titleid": "FJNS00001",
+  "repo": "axelei/fjones",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2549-frankie-jones-3d.png",
+  "description": "Frankie Jones 3D is a first-person 3D game in 320x200 and 256 colors for MS-DOS, Windows, Linux (x86-64 and ARM64), macOS, FreeBSD, the web browser, Android, and the PSP, PS Vita and Nintendo 3DS, with a Doom-style BSP software renderer. The target machine is a 486DX with 8 MB of RAM and VLB graphics. In the code, files and executables it goes by the short name fjones (FJONES.EXE on DOS).",
+  "requirements": "- On the 3DS, sound needs the console's DSP firmware in sdmc:/3ds/dspfirm.cdc: without",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

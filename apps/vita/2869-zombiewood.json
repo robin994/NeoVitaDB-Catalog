@@ -1,0 +1,19 @@
+{
+  "id": 2869,
+  "name": "Zombiewood",
+  "author": "krisskash",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "ZMBW00001",
+  "repo": "krisskash/zombiewood-vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2869-zombiewood.png",
+  "description": "PS Vita port of Zombiewood (Android 1.5.3), Gameloft's top-down zombie shooter, running the original game libraries through a so-loader.\nZombiewood is a top-down zombie shooter by Gameloft set on the backlots of a zombie-infested Hollywood, where each level is a scene in a B-movie.\nThis is a port of the Android version 1.5.3, made by loading the game's original ARMv7 libraries and patching their Android imports with native PS Vita equivalents, with rendering through vitaGL. Menus, the campaign, saves and the in-game shop work offline; online features (leaderboards, social, ads) are disabled. Physical controls are mapped to the analog sticks and face buttons, with on-screen badges for the power-ups, and the touch screen works as on Android.\nNo game files are included: the player needs their own Zombiewood 1.5.3 APK and both OBB files, prepared on a PC with prepare_data.py from the release.",
+  "requirements": "- kubridge.skprx in your taiHEN plugins\n- libshacccg.suprx in ur0:data/\n- Your own Zombiewood 1.5.3 (Android) APK and both OBB files, prepared with prepare_data.py (from the release) and copied to ux0:data/zombiewood/",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "ai_assisted": true,
+  "trusted": false
+}

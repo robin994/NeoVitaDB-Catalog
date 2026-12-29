@@ -1,0 +1,19 @@
+{
+  "id": 2621,
+  "name": "MioPan",
+  "author": "PKpro4",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "FFTW00001",
+  "repo": "PKpro4/FF2Vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2621-miopan.png",
+  "description": "Fatal Frame II: Crimson Butterfly on PS Vita, a native port based on MioPan. Bring your own US disc; no game data included.\nAn unofficial native PS Vita port, not an emulator. Based on MioPan , with its own sceGxm renderer.",
+  "requirements": "- Copy IMG_BD.BIN from your disc to ux0:data/MioPan/IMG_BD.BIN.\n- MioPan does not include any game data. You must provide your own copy of the\n- Saves and settings are in ux0:data/MioPan/ too. They stay when you install a newer version.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "ai_assisted": true,
+  "trusted": false
+}

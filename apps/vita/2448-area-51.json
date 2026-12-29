@@ -1,0 +1,19 @@
+{
+  "id": 2448,
+  "name": "Area 51",
+  "author": "sabaudaniel",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "AREA51GAM",
+  "repo": "sabaudaniel/Area51-vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2448-area-51.png",
+  "description": "Native PS Vita port of Area 51 (Midway, 2005), based on the source code released by ProjectDreamland. The original game code runs natively on the Vita, with a new platform layer and renderer written for its hardware. It is not an emulator.\nYou are Ethan Cole, a HAZMAT specialist sent into Area 51 when a viral outbreak locks the base down.\nFeatures\n- New sceGxm renderer at the native 960x544.\n- 60 FPS, with an optional 30 FPS cap. Expect some slowdown in heavy fights.\n- The original Xbox effects: per-pixel lighting, reflections, dynamic shadows, fog, heat shimmer, glow and the mutant vision modes.\n- Full stereo sound, with music, speech and all cutscenes.\n- Remastered controls for the Vita and for controllers, with a toggle for the original button layout.\n- Campaign saves and a custom LiveArea.\nSetup\n1. Install CapUnlocker and libshacccg.suprx, then reboot.\n2. Install the VPK.\n3. On a PC, extract Area51-Vita-Data.zip and drag your own Xbox (USA) disc image onto setup/setup.cmd. This prepares the game files and the cutscenes.\n4. Copy the data folder to ux0: and merge it with yours.\nThe full steps are in the README of the GitHub page.\nKnown issues",
+  "requirements": "- A PS Vita that runs homebrew. Tested on a PCH-1103 with firmware 3.65.\n- About 2.5 GB free on ux0:.\n- Your own Xbox (USA) disc image of Area 51. Other regions are untested. No game files are included.\n- A PC with Python 3.8 or newer to prepare the game files, and FFmpeg for the cutscenes.\n- Required: the CapUnlocker kernel plugin, which unlocks the fourth CPU core.\n- Required: libshacccg.suprx, the shader compiler.\n- Highly recommended: PSVshell or PSVshellPlus with the CPU at 500 MHz.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "ai_assisted": true,
+  "trusted": false
+}

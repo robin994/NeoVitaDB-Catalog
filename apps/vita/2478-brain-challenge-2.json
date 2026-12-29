@@ -1,0 +1,18 @@
+{
+  "id": 2478,
+  "name": "Brain Challenge 2",
+  "author": "MetalSyntax",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "PSVBRC002",
+  "repo": "MetalSyntax/Brain-Challenge-2-iOS-vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2478-brain-challenge-2.png",
+  "description": "iOS to PSVita port of Brain Challenge 2",
+  "requirements": "- PS Vita on Custom Firmware (Enso 3.60 / 3.65 recommended), kubridge.skprx enabled under KERNEL in ur0:tai/config.txt, and libshacccg.suprx in ur0:data/ (extracted with ShaRKBR33D).\n- Game files: a legally obtained, decrypted Brain Challenge 2: Think Again! v1.0.7 iOS .ipa (cryptid 0). With Python 3 and ffmpeg, clone the repository, extract Payload/BrainChallenge2.app/, link it as game_app in the repo root, and run:\n- Copy ux0_data/brainchallenge2/ to ux0:data/brainchallenge2/ on your PS Vita (or run python3 -I tools/deploy_data.py over VitaShell FTP).\n- Copy to the Vita (ux0:data/brainchallenge2/):\n- This software does NOT contain original game code, binaries, copyrighted graphics, or game assets. The authors do not promote or condone piracy in any way. To play, you must provide your own legally obtained, decrypted copy of the iOS .ipa.\n- Game files are never distributed. You always need your own legally obtained copy of the game.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

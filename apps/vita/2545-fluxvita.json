@@ -1,0 +1,18 @@
+{
+  "id": 2545,
+  "name": "FluxVita",
+  "author": "Matty",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "FLUX00001",
+  "repo": "Mattyelele/FluxVita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2545-fluxvita.png",
+  "description": "Custom Fluxer client for the PlayStation Vita\nA small text-only Fluxer client for a homebrew-enabled PS Vita or PS TV.",
+  "requirements": "- Copy fluxvita.vpk to ux0:.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

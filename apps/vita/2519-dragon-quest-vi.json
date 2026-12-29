@@ -1,0 +1,18 @@
+{
+  "id": 2519,
+  "name": "Dragon Quest VI",
+  "author": "frangarcj",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "DQVIN0001",
+  "repo": "frangarcj/dqvi_vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2519-dragon-quest-vi.png",
+  "description": "Dragon Quest VI (Android) native Unity-free port for PS Vita\nA native PS Vita port of the Android version of Dragon Quest VI: Realms of Revelation (Square Enix, v1.0.4).",
+  "requirements": "- Install dqvin.vpk, kubridge (https://github.com/bythos14/kubridge/releases/) and FdFix (https://github.com/TheOfficialFloW/FdFix/releases/) (skip FdFix if you already use rePatch).\n- Convert your own Google Play v1.0.4 APK and OBB main.112 with the web converter (https://frangarcj.github.io/dqvi_vita/) or tools/make_data.py, then copy the result to ux0:data/dqvi/. See the README (https://github.com/frangarcj/dqvi_vita#readme) for the full steps.\n- No Unity runtime is involved and no game data is included: you convert your own copy of the game once, on a PC.\n- A hacked PS Vita with taiHEN (https://github.com/yifanlu/taiHEN). Install kubridge: copy kubridge.skprx (releases (https://github.com/bythos14/kubridge/releases/)) to ux0:tai/ and add it under KERNEL in ux0:tai/config.txt:\n- See the project page for the full list.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

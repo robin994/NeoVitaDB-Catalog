@@ -1,0 +1,18 @@
+{
+  "id": 2758,
+  "name": "Speedtest",
+  "author": "Mihael Jajtić",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "JAJTIC001",
+  "repo": "jajtic/vita-speedtest",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2758-speedtest.png",
+  "description": "PS Vita speedtest app: a parallel-stream HTTP internet download test + an iperf3 client (upload and download)",
+  "requirements": "",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

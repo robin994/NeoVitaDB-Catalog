@@ -1,0 +1,18 @@
+{
+  "id": 2529,
+  "name": "EmuStation",
+  "author": "Dadcap",
+  "category": "emulator",
+  "platform": "vita",
+  "titleid": "EMUS00001",
+  "repo": "dadcapgamer/EmuStation",
+  "asset": "*.vpk",
+  "prerelease": true,
+  "icon": "2529-emustation.png",
+  "description": "A console-style emulator frontend for the PS Vita, built on libretro cores.\nA modern retro-emulation frontend for the PlayStation Vita. Pick a system, pick a game, play. It has save states with thumbnails, resume-where-you-left-off, sharp pixel scaling, per-system settings, themes and accent colours. Everything on screen, the menus and the in-game quick menu, is built on Astro, the shared design system for these Vita apps.",
+  "requirements": "- Copy your games to ux0:data/EmuStation/roms// (folders: nes snes gb gbc gba sms gg md). ux0:roms// is scanned too.\n- Copy your games to ux0:data/EmuStation/roms//, for example roms/gba/, roms/snes/,\n- BIOS files, where a core needs one (such as gba_bios.bin for accurate GBA), go in\n- the log, ux0:data/EmuStation/log.txt (VitaShell's FTP server is the quickest way to copy it).",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

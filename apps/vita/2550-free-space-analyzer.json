@@ -1,0 +1,18 @@
+{
+  "id": 2550,
+  "name": "Free Space Analyzer",
+  "author": "theheroGAC",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "FSA000001",
+  "repo": "theheroGAC/Free-Space-Analyzer",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2550-free-space-analyzer.png",
+  "description": "Inspect storage usage across Vita partitions and identify large folders.",
+  "requirements": "No additional files or plugins are required.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

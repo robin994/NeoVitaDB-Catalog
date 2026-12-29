@@ -1,0 +1,18 @@
+{
+  "id": 2583,
+  "name": "Implosion: Never Lose Hope",
+  "author": "quangnhat249",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "IMPL00001",
+  "repo": "dtwnkhung/Implosion_psvita_port",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2583-implosion-never-lose-hope.png",
+  "description": "An Android → PS Vita loader port of Implosion: Never Lose Hope (Rayark, Android v1.5.6, versionCode 200463000, Unity 2018.4.14f1 IL2CPP) using so_loader + vitaGL + FalsoJNI + kubridge.",
+  "requirements": "- kubridge.skprx installed under *KERNEL in ur0:tai/config.txt.\n- libshacccg.suprx extracted to ur0:data/libshacccg.suprx (e.g., via ShaRKBR33D).\n- Legally owned Android v1.5.6 (versionCode 200463000, armeabi-v7a) of com.rayark.implosion (APK + main.200463000.com.rayark.implosion.obb).",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

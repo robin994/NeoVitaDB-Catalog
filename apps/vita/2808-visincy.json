@@ -1,0 +1,18 @@
+{
+  "id": 2808,
+  "name": "Visincy",
+  "author": "ai7en",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "VISN00001",
+  "repo": "ai7en/Visincy",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2808-visincy.png",
+  "description": "Manual ROM sync between a cloud folder and the PS Vita. The interface is in Russian.",
+  "requirements": "",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

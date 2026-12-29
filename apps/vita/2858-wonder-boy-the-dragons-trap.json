@@ -1,0 +1,18 @@
+{
+  "id": 2858,
+  "name": "Wonder Boy: The Dragon's Trap",
+  "author": "Cynostial",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "WBDT00001",
+  "repo": "Cynostial/wonderboy-vita",
+  "asset": "wonderboy-vita-*.zip",
+  "prerelease": true,
+  "icon": "2858-wonder-boy-the-dragons-trap.png",
+  "description": "Wonder Boy: The Dragon's Trap on PS Vita, with physical controls, an on-device APK/OBB importer, and support for switching between modern and retro graphics and audio.",
+  "requirements": "",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

@@ -1,0 +1,18 @@
+{
+  "id": 2544,
+  "name": "Five Nights at Freddy's 4",
+  "author": "noxgp",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "FNAF40004",
+  "repo": "noxgp/fnaf4_ps_vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2544-five-nights-at-freddys-4.png",
+  "description": "Unofficial PS Vita port of Five Nights at Freddy's 4 (Android 2.0.4) — native Clickteam Fusion runtime in C++/SDL2. Bring your own APK; no game files included.\nAn unofficial PS Vita port of Five Nights at Freddy's 4 (Android version 2.0.4).",
+  "requirements": "- No game files are included. You need your own copy of the FNaF 4 Android APK (2.0.4).\n- Copy the resulting fnaf4_data/game folder to ux0:data/fnaf4/game/ on the Vita (VitaShell FTP or USB).\n- This repository contains no game files. You need your own legally obtained copy of the FNaF 4 Android APK.\n- Make the game data from your own APK (below) and copy the fnaf4_data/game folder to ux0:data/fnaf4/game/.\n- Saves go to ux0:data/fnaf4/. Updating the port only needs the new VPK; the data folder stays.\n- Then copy the resulting fnaf4_data/game folder to ux0:data/fnaf4/game/ on the Vita (VitaShell FTP / USB) and start the game.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

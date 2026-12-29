@@ -1,0 +1,18 @@
+{
+  "id": 2675,
+  "name": "Plex Client",
+  "author": "stevenjc2009-byte",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "PLEX00001",
+  "repo": "stevenjc2009-byte/vita-plex-client",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2675-plex-client.png",
+  "description": "Plex client for PS Vita.",
+  "requirements": "- Install this VPK once using VitaShell if your older version cannot download GitHub releases. Launch Plex again after installation. Future matching GitHub releases can be installed through Settings > Check for app updates. Your configuration and saved progress are kept in ux0:data/plex-client.\n- The default requests 500 MHz CPU / 222 MHz GPU, with a 444 MHz CPU fallback when 500 is rejected. Settings also offers 444/222 and plugin/original clocks. The overclock plugin can override requests; Diagnostics displays clock readback. Save a Plex00001 profile in your installed PSVshellPlus if required. The app never modifies plugin configuration and attempts to restore captured clocks on normal exit.\n- See the project page for the full list.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

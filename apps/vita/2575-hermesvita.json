@@ -1,0 +1,18 @@
+{
+  "id": 2575,
+  "name": "HermesVita",
+  "author": "kbat",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "HERM00002",
+  "repo": "forgoneops/hermes-vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2575-hermesvita.png",
+  "description": "A PS Vita as a voice panel for Hermes Agent: hold SELECT, talk, and Hermes answers on the Vita, in text and out loud.\nTurn a PS Vita into a little voice panel for Hermes Agent.",
+  "requirements": "- Prefer to let Hermes do it? scripts/install-plugin.sh also copies the hermes-vita skill, so you can just ask Hermes: 'set up hermes-vita'.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

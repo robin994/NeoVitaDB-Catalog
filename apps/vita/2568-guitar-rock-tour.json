@@ -1,0 +1,18 @@
+{
+  "id": 2568,
+  "name": "Guitar Rock Tour",
+  "author": "MetalSyntax",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "PSVGRT001",
+  "repo": "MetalSyntax/Guitar-Rock-Tour-iOS-vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2568-guitar-rock-tour.png",
+  "description": "iOS to PSVita port of Guitar Rock Tour",
+  "requirements": "- Custom Firmware (Enso 3.60 / 3.65 recommended), kubridge.skprx under KERNEL in ur0:tai/config.txt, and libshacccg.suprx in ur0:data/.\n- Game files: a legally obtained, decrypted (cryptid 0) Guitar Rock Tour v1.3.7 IPA. Extract Payload/GuitarRockTour.app/ and place its contents into ux0:data/guitarrocktour/game_app/ (or run tools/stage_data.sh path/to/GuitarRockTour.app on a PC with Python 3 to generate ux0_data/guitarrocktour/ automatically).\n- Copy the prepared data (game_app/, rebase.bin, binds.bin, controls.txt, plus nib.txt/nibs/ if generated) to ux0:data/guitarrocktour/ on the PS Vita.\n- Stage and copy the data to ux0:data/guitarrocktour/ (over USB or VitaShell FTP via python3 -I tools/deploy_data.py):\n- See the project page for the full list.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

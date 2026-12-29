@@ -1,0 +1,19 @@
+{
+  "id": 2453,
+  "name": "Asphalt Audi RS 3",
+  "author": "MetalSyntax",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "PSVAUDIRS",
+  "repo": "MetalSyntax/Asphalt-Audi-RS3-iOS-vita",
+  "asset": "*.vpk",
+  "prerelease": true,
+  "icon": "2453-asphalt-audi-rs-3.png",
+  "description": "iOS to PS Vita port of Gameloft's Asphalt Audi RS 3.\nNative iOS wrapper port for PlayStation Vita. The v0.1-alpha release is an experimental build; expect bugs and incomplete performance and controls. Original game data is not included.",
+  "requirements": "- Homebrew-enabled PS Vita, kubridge and libshacccg.suprx.\n- A legally obtained compatible iOS copy is required. Follow the upstream README and use its staging tools to prepare the game data in ux0:data/asphalt-audirs3/.\n- Original game files are not included; this is an alpha release.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "ai_assisted": true,
+  "trusted": false
+}

@@ -1,0 +1,18 @@
+{
+  "id": 2593,
+  "name": "khReVita",
+  "author": "chimi6",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "KHRV00001",
+  "repo": "Chimi6/khrevita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2593-khrevita.png",
+  "description": "Kingdom Hearts Re:coded running natively on the PS Vita. 60 fps, widescreen, mods. Bring your own ROM.\nKingdom Hearts Re:coded, running natively on the PS Vita. 60 fps, widescreen, sharper 3D, no emulator. Battery Optimized.",
+  "requirements": "- New notes reach your friends: change your note under Start + Select > Extras > Avatar note as often as you like. A friend who already has your letter gets the new note on a balloon the next time they're in Tag Mode, once a day at most. It goes into the letter they have, so there is no second floor and nothing to scratch. It works over a server and on the same Wi-Fi.\n- New here? You need a Vita with HENkaku or Ensō, libshacccg.suprx, and your own US copy of the game (BK9E). There is no ROM in here, and I can't give you one.\n- In HENkaku Settings, turn on Enable Unsafe Homebrew.\n- Put libshacccg.suprx in ur0:data/.\n- Put your .nds file in ux0:data/khrevita/.\n- You bring your own copy of the game. There is no ROM, no art and no music in here, and I can't give you any.\n- See the project page for the full list.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

@@ -1,0 +1,18 @@
+{
+  "id": 2670,
+  "name": "Pizza Delivery",
+  "author": "MaloneCZSD",
+  "category": "game",
+  "platform": "vita",
+  "titleid": "ZZAD20249",
+  "repo": "MaloneCZSD/PizzaDeliveryVita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2670-pizza-delivery.png",
+  "description": "Pizza Delivery V0.1 and V0.2 for the Playstation Vita.",
+  "requirements": "",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

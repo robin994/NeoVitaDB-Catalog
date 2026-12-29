@@ -1,0 +1,18 @@
+{
+  "id": 2528,
+  "name": "Easy Power Refresh",
+  "author": "OneLua",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "APWRFRESH",
+  "repo": "ONElua/Easy-Power-Refresh",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2528-easy-power-refresh.png",
+  "description": "Power options + NoNpDrm games loader all together in one app!\nPower Options + NoNpDrm Games Installer all together in one app!.",
+  "requirements": "- Add Export Multimedia file : mp3, mp4, jpg, png (file must be in 'ux0:Multimedia').\n- To be able to use option 'NoNpDrm Games' you must have correctly installed the (NoNpDrm (https://github.com/TheOfficialFloW/NoNpDrm/releases/tag/v1.1)) by TheFloW!",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": 2525,
+  "name": "DuskOnVita",
+  "author": "Nathan Rihet",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "TWVT00001",
+  "repo": "NathanKneT/DuskOnVita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2525-duskonvita.png",
+  "description": "Independent, unofficial PS Vita port built on Dusklight.\nA fan port of The Legend of Zelda: Twilight Princess to the PlayStation Vita. Unofficial, and very much a work in progress.",
+  "requirements": "- to the PS Vita, built on Dusklight. No game data is included: you need your own dump of the\n- No game data in here. You bring your own legally obtained copy of the game.\n- Copy your disc image into ux0:data/twilight-vita/ (the game creates the folder the first time",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "ai_assisted": true,
+  "trusted": false
+}

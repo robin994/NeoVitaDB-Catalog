@@ -1,0 +1,18 @@
+{
+  "id": 2493,
+  "name": "Chuzzle Deluxe",
+  "author": "creeperhat4-del",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "PCCZ00001",
+  "repo": "creeperhat4-del/chuzzledeluxe-popcaps-vita-port",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2493-chuzzle-deluxe.png",
+  "description": "An unofficial port of the Windows version of Chuzzle Deluxe (Raptisoft / PopCap Games) to the PlayStation Vita. It uses static recompilation. The game's x86 program is translated to C ahead of time and built for the Vita's ARM CPU. It is not emulation.",
+  "requirements": "- This port is vibecoded (see the README). It contains no game data: you need your own copy of Chuzzle Deluxe for Windows.\n- New install: install chuzzle.vpk with VitaShell, then copy your Chuzzle Deluxe folder (with Chuzzle.exe in it) to ux0:data/popcap/ and name it chuzzle, so that the game is in ux0:data/popcap/chuzzle/Chuzzle.exe.\n- them. You copy your game's folder to ux0:data/popcap/chuzzle/ on your Vita (see Installing).\n- needs the NoTrpDrm plugin, see Trophies.\n- A PS Vita or PS TV on HENkaku/Ensō.\n- About 20 MB of free space on ux0:: about 10 MB for the installed VPK and about 9 MB for the game folder, plus room for\n- libshacccg.suprx in ur0:data/, for full speed. The port draws the game's picture on the Vita's GPU with a few small\n- ux0:data/popcap/gxp/). Without it the game still runs, drawn on the CPU, but noticeably slower.\n- See the project page for the full list.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": true,
+  "trusted": false
+}

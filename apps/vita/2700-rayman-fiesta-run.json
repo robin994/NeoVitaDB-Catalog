@@ -1,0 +1,18 @@
+{
+  "id": 2700,
+  "name": "Rayman Fiesta Run",
+  "author": "MetalSyntax",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "PSVRFR001",
+  "repo": "MetalSyntax/Rayman-Fiesta-Run-vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2700-rayman-fiesta-run.png",
+  "description": "iOS to PS Vita port of Ubisoft Rayman Fiesta Run\nAn unofficial, native iOS-to-PS Vita wrapper port of Rayman Fiesta Run (originally developed by Ubisoft Montpellier and Pastagames).",
+  "requirements": "- Enso 3.60/3.65, kubridge in ur0:tai/config.txt (KERNEL section), and libshacccg.suprx in ur0:data/.\n- Game files: a decrypted Rayman Fiesta Run 1.2.3 iOS .ipa (cryptid 0). Clone the repo, extract Payload/<App>.app/ (the folder with the rfr_dev executable), link it as game_app and run:\n- This stages ux0_data/raymanfiesta/ (game_app/, rebase.bin, binds.bin, nibs/, controls.txt) and converts the music to .ogg (needs ffmpeg). The game data is about 1.1 GB.\n- Copy ux0_data/raymanfiesta/ to ux0:raymanfiesta/ on the Vita (not ux0:data/: the game's folder tree is too deep for it). Documents/ and logs/ are created automatically.\n- libshacccg.suprx in ur0:data/ (extract it with ShaRKBR33D).\n- Copy ux0_data/raymanfiesta/ to ux0:raymanfiesta/ on the Vita. Do not use ux0:data/: the game's casa_gamedata tree is 9 folders deep under ux0:data/raymanfiesta/game_app/, and ux0: supports at most 8 nested folders. Documents/ and logs/ are created automatically.\n- See the project page for the full list.",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

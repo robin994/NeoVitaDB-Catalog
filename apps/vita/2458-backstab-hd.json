@@ -1,0 +1,18 @@
+{
+  "id": 2458,
+  "name": "Backstab HD",
+  "author": "v-atamanenko",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "BACKSTAB0",
+  "repo": "v-atamanenko/backstab-vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2458-backstab-hd.png",
+  "description": "Loader of Backstab HD that allows to run the game on PSVita.",
+  "requirements": "- (Recommended) Make sure that you are either on 3.60 enso or 3.65 enso firmware\n- Install or update [kubridge][kubridge] and [FdFix][fdfix] by copying\n- Make sure you have libshacccg.suprx in the ur0:/data/ folder on your",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

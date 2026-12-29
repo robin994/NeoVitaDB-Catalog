@@ -1,0 +1,18 @@
+{
+  "id": 2475,
+  "name": "BMAX",
+  "author": "Bunkai",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "BUNKAI001",
+  "repo": "Bunkai9448/BMAX",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2475-bmax.png",
+  "description": "BMAX Fakebot, a PS Vita launcher with a few mini apps and games, written in C.",
+  "requirements": "- To run the program you will need a psvita with henkaku on it, or an emulator (like Vita3K).",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}

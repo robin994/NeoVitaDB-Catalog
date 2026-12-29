@@ -1,0 +1,19 @@
+{
+  "id": 2613,
+  "name": "Mario Kart DS",
+  "author": "PupueStudios",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "MKDS00001",
+  "repo": "PupueStudios/mkds-vita",
+  "asset": "*.vpk",
+  "prerelease": false,
+  "icon": "2613-mario-kart-ds.png",
+  "description": "A Mario Kart DS PSVita Port.\nThis is a native PS Vita port of Mario Kart DS, made from the Mario Kart DS decompilation. It's not an emulator: the game's own code (in game/) runs directly on the Vita, and the parts of the DS it relies on (graphics, sound, timers, save chip, wireless and so on) are rebuilt in platform/. The 3D is drawn by the Vita's GPU.",
+  "requirements": "- ur0:tai/CapUnlocker.skprx\n- libshacccg.suprx in ur0:data/.\n- Your own dump of Mario Kart DS (Europe, AMCP).\nInstalling",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "ai_assisted": true,
+  "trusted": false
+}

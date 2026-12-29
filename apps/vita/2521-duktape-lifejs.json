@@ -1,0 +1,18 @@
+{
+  "id": 2521,
+  "name": "Duktape LifeJS",
+  "author": "Harommel Rabbid",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "LIFEDUKJS",
+  "repo": "HarommelRabbid/LifeJavaScript",
+  "asset": "*.vpk",
+  "prerelease": true,
+  "icon": "2521-duktape-lifejs.png",
+  "description": "JavaScript interpreter for the PS Vita with Duktape\nA native JavaScript interpreter for the PS Vita running with Duktape.",
+  "requirements": "",
+  "screenshots": [],
+  "trophies": false,
+  "ai": false,
+  "trusted": false
+}
