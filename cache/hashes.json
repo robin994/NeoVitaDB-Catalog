@@ -156,6 +156,11 @@
     "hash": "21cb7c8bda5d50055f6762632b52b4c6",
     "hash2": ""
   },
+  "Anezium/MikuPan-PSVita@968425671@2026-12-30T00:37:12Z": {
+    "folder": "",
+    "hash": "258159dbd535bc37ceee849176eb84cf",
+    "hash2": ""
+  },
   "AngeloGalav/sh2-vita@850946583@2026-12-08T15:02:23Z": {
     "folder": "",
     "hash": "c493bb404de56f418bd04489165523fd",
@@ -813,6 +818,11 @@
     "hash": "e2adfd256d600f51169947e500d88430",
     "hash2": ""
   },
+  "DIGP1/VitaTube@968896632@2026-12-30T02:29:08Z": {
+    "folder": "",
+    "hash": "9808a5beeca8d6faa834e9c1b9e41191",
+    "hash2": ""
+  },
   "DR34M1FY/deblob-vita@884525056@2026-12-15T10:17:30Z": {
     "folder": "",
     "hash": "7ce8ef3a0bd110a5d883cd7e81747cd0",
@@ -1001,6 +1011,11 @@
   "Eurycake/Modernflow@962188294@2026-12-29T02:10:41Z": {
     "folder": "",
     "hash": "488e61ab9c39da5773384896060b5f7f",
+    "hash2": ""
+  },
+  "Eurycake/Modernflow@969722049@2026-12-30T05:51:56Z": {
+    "folder": "",
+    "hash": "4cb28d28753d7422122160d52e26f481",
     "hash2": ""
   },
   "Eurycake/Vita-Bible-Reader@820100620@2026-12-02T01:35:22Z": {
@@ -3079,6 +3094,11 @@
     "hash2": ""
   },
   "SilverCrow2323/AutoPlugin-Rt3@967524064@2026-12-29T21:13:39Z": {
+    "folder": "",
+    "hash": "b64268b83a9b1b3cc2efc5714cd9c2cf",
+    "hash2": ""
+  },
+  "SilverCrow2323/AutoPlugin-Rt3@967986514@2026-12-29T22:52:55Z": {
     "folder": "",
     "hash": "b64268b83a9b1b3cc2efc5714cd9c2cf",
     "hash2": ""
@@ -18090,6 +18110,11 @@
     "hash": "0f245d9fa2bad57cae91e0c0fcd43ce8",
     "hash2": ""
   },
+  "gmejia11/ridgeracer_slipstream_vita@969044825@2026-12-30T03:04:30Z": {
+    "folder": "",
+    "hash": "6ee1395126c97c532a81d8e27c4fdaf2",
+    "hash2": ""
+  },
   "gmorb/vitastremio@535235842@2026-08-29T13:11:14Z": {
     "folder": "",
     "hash": "435e18c31c67b58647a636c73659a9c1",
@@ -18812,6 +18837,11 @@
   "kandowontu2/starfox-enhanced@699214551@2026-11-01T18:54:19Z": {
     "folder": "",
     "hash": "79657eda78d393144a0c21a10405bc3d",
+    "hash2": ""
+  },
+  "kandowontu2/starfox-enhanced@968723143@2026-12-30T01:48:48Z": {
+    "folder": "",
+    "hash": "9e3b1d5f58dca8920a30d87e32afa585",
     "hash2": ""
   },
   "kaonkaon/BreadToPIA@192348721@2024-09-13T03:04:28Z": {
@@ -19975,6 +20005,16 @@
     "hash": "1cf6f7b3410454188b161b7d8d7343f3",
     "hash2": ""
   },
+  "oslov83/super-obd2@968165565@2026-12-29T23:34:17Z": {
+    "folder": "",
+    "hash": "077a225b00cba934d87717a192fff2de",
+    "hash2": ""
+  },
+  "oslov83/super-obd2@968165695@2026-12-29T23:34:19Z": {
+    "folder": "SuperOBD2",
+    "hash": "036492c86dc21f253428e55129b3dba0",
+    "hash2": ""
+  },
   "ozz0ab/tsukihime-vita@681447869@2026-10-27T11:51:37Z": {
     "folder": "",
     "hash": "1891e3c567edff3b5a3dbfb4110e8dab",
@@ -20363,6 +20403,11 @@
     "hash": "8d36b8a15c1d50759c767c50913fe236",
     "hash2": ""
   },
+  "rollerozxa/tensy@968288072@2026-12-30T00:04:00Z": {
+    "folder": "",
+    "hash": "da987c46b655f44d43c7db8aabbb6359",
+    "hash2": ""
+  },
   "rompelhd/VitaSSH@374522583@2026-03-15T21:58:39Z": {
     "hash": "4604db21f30ac73056a22ff1cdd14b09",
     "hash2": ""
@@ -20594,6 +20639,11 @@
   "shayvd/spyro-vita@758613274@2026-11-17T10:31:13Z": {
     "folder": "",
     "hash": "13978243aa104effbe98b328151bf9f2",
+    "hash2": ""
+  },
+  "shayvd/spyro-vita@968674985@2026-12-30T01:37:01Z": {
+    "folder": "",
+    "hash": "104e7a42e84a6dc38e63bceb7fb0e84c",
     "hash2": ""
   },
   "shev0k/EQVita@469226409@2026-07-07T14:00:35Z": {
@@ -21168,6 +21218,11 @@
     "hash": "e707b97b8acc8191b3e0b187f87fb919",
     "hash2": ""
   },
+  "vitaenterprise/crunchvita@969701757@2026-12-30T05:46:25Z": {
+    "folder": "",
+    "hash": "b627514d05c1be5ecba4bf083a68fba2",
+    "hash2": ""
+  },
   "vitaenterprise/youvita@962676113@2026-12-29T04:04:30Z": {
     "folder": "",
     "hash": "6aa9b6f5324d6dd950e93d8cb177660d",
@@ -21312,6 +21367,11 @@
     "hash2": ""
   },
   "xbnjx/twitch_vita@847851154@2026-12-07T23:33:47Z": {
+    "folder": "",
+    "hash": "8baf40997caa813cd7d3b4c5dc1e7624",
+    "hash2": ""
+  },
+  "xbnjx/twitch_vita@969493342@2026-12-30T04:53:46Z": {
     "folder": "",
     "hash": "8baf40997caa813cd7d3b4c5dc1e7624",
     "hash2": ""
