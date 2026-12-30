@@ -9,7 +9,7 @@
   "asset": "*.vpk",
   "prerelease": false,
   "icon": "2733-shadow-guardian.png",
-  "description": "This is a wrapper/port of Shadow Guardian HD for the PS Vita.\nThe port works by loading the official Android ARMv7 libshadowguardian.so executable in memory, resolving its imports with custom stubs, and patching it to properly run on the PS Vita using a fake JNI environment and translating OpenGL ES 2.0 calls to vitaGL.\n- PsVitaAlive -",
+  "description": "This is a wrapper/port of Shadow Guardian HD for the PS Vita.\nThe port works by loading the official Android ARMv7 libshadowguardian.so executable in memory, resolving its imports with custom stubs, and patching it to properly run on the PS Vita using a fake JNI environment and translating OpenGL ES 2.0 calls to vitaGL.\n",
   "requirements": "- Install the kubridge and fd_fix plugins on your PS Vita.\n- Install libshacccg.suprx, if you don't have it already.",
   "screenshots": [],
   "trophies": false,

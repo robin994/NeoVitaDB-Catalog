@@ -9,7 +9,7 @@
   "asset": "RR3_*_reemplaza_*.vpk",
   "prerelease": false,
   "icon": "2703-real-racing-3.png",
-  "description": "New Real Racing 3 port for PS vita Based on 1.4.0 MALI graphics version.\nNative port loader for Real Racing 3 (v1.4.0 ROW Mali ETC1 edition) targeting the PlayStation Vita using vitaGL, vitashark, and kubridge.\n- PsVitaAlive -",
+  "description": "New Real Racing 3 port for PS vita Based on 1.4.0 MALI graphics version.\nNative port loader for Real Racing 3 (v1.4.0 ROW Mali ETC1 edition) targeting the PlayStation Vita using vitaGL, vitashark, and kubridge.\n",
   "requirements": "",
   "screenshots": [],
   "trophies": false,
