@@ -1,0 +1,22 @@
+{
+  "id": 2870,
+  "name": "CrunchVita",
+  "author": "vitaenterprise",
+  "category": "utility",
+  "platform": "vita",
+  "titleid": "CRVT00001",
+  "repo": "vitaenterprise/crunchvita",
+  "asset": "crunchvita-*.vpk",
+  "prerelease": false,
+  "icon": "2870-crunchvita.png",
+  "description": "CrunchVita is an unofficial, native Crunchyroll client for the PS Vita. It works with buttons only or touch only.\nIt plays episodes at 480p with subtitles, using the user's own Crunchyroll account. It has Home, search with its own keyboard, series pages, My List, profiles with or without PIN, audio and subtitle selection, and it can skip openings and endings and continue with the next episode. Progress and lists are kept in the account, and sign-in uses a QR code. In English, Spanish and Portuguese.\nGoogle's Widevine module is not included: the app downloads it from Google's servers and uses it unmodified. There are no downloads for offline viewing, and it does not unlock content that the account's plan does not include.\nBeta. Tested on a PS Vita 2000 with firmware 3.60; firmware 3.65 and PS TV are untested. Its engine is based on VivoTube (MIT).",
+  "requirements": "kubridge.skprx. Enable Unsafe Homebrew in HENkaku Settings. Crunchyroll account with access to the content. Internet connection.",
+  "screenshots": [
+    "screenshots/2870-1.png",
+    "screenshots/2870-2.png",
+    "screenshots/2870-3.png",
+    "screenshots/2870-4.png"
+  ],
+  "trophies": false,
+  "ai": true
+}
