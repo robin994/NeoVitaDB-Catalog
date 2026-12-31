@@ -108,6 +108,11 @@
     "hash": "2504d470a656889d6846e954de77ede8",
     "hash2": ""
   },
+  "ATSPwang618/tsik-vita@975899857@2026-12-31T04:23:09Z": {
+    "folder": "",
+    "hash": "64ee9402b87648ceb7c17d653601d9da",
+    "hash2": ""
+  },
   "Acer-2006/Sonic-Adventure-DX-PSVita-port@868343328@2026-12-12T03:02:30Z": {
     "folder": "",
     "hash": "1c56f5f37b42b6b4dee2601d14174f80",
@@ -421,6 +426,11 @@
     "hash": "0a5d81082e985db5bf38d984dd89da4c",
     "hash2": ""
   },
+  "Breezyslasher/VitaSurf@975248202@2026-12-31T01:37:10Z": {
+    "folder": "",
+    "hash": "6e449257283b8912e600554967e03b59",
+    "hash2": ""
+  },
   "Breezyslasher/Vita_abs@526027301@2026-08-23T08:55:54Z": {
     "folder": "",
     "hash": "5c520280d6052f8530f8dd1435520c04",
@@ -532,6 +542,11 @@
     "hash": "5e7ed423ef615d8febda0757d6c059e4",
     "hash2": ""
   },
+  "Buyukcaglar/NFS3@978627246@2026-12-31T14:57:00Z": {
+    "folder": "",
+    "hash": "b27651a34edf10f8ce676ccb67a6a31d",
+    "hash2": ""
+  },
   "Buyukcaglar/NFSSE@801012754@2026-11-27T15:29:43Z": {
     "folder": "",
     "hash": "163e35026a686f48197cef68c160ec09",
@@ -592,6 +607,11 @@
     "hash": "98b0197881c3123c63a47e0562d5a8f5",
     "hash2": ""
   },
+  "Buyukcaglar/battletech@977172576@2026-12-31T09:38:10Z": {
+    "folder": "",
+    "hash": "74a274b1d6311af024117a1f95b38702",
+    "hash2": ""
+  },
   "Buyukcaglar/desert-strike@937307587@2026-12-24T23:24:38Z": {
     "folder": "",
     "hash": "36cb505a990a39edb140596c8840ab93",
@@ -602,6 +622,16 @@
     "hash": "6ee23945753a7f3487aa785e8d3368ce",
     "hash2": ""
   },
+  "Buyukcaglar/desert-strike@977260548@2026-12-31T09:58:22Z": {
+    "folder": "",
+    "hash": "afc6f787dd852474bf4bec4a24a6488d",
+    "hash2": ""
+  },
+  "Buyukcaglar/desert-strike@977260560@2026-12-31T09:58:24Z": {
+    "folder": "",
+    "hash": "e46860cfefdfe40cac56043710199623",
+    "hash2": ""
+  },
   "Buyukcaglar/jungle-strike@937307598@2026-12-24T23:24:39Z": {
     "folder": "",
     "hash": "f23e18525224157f0aeef609ef077f76",
@@ -610,6 +640,16 @@
   "Buyukcaglar/jungle-strike@937307599@2026-12-24T23:24:39Z": {
     "folder": "",
     "hash": "69cf0ee7e91264abe92a4f1662b7a43a",
+    "hash2": ""
+  },
+  "Buyukcaglar/jungle-strike@977301449@2026-12-31T10:06:12Z": {
+    "folder": "",
+    "hash": "85969a793c480e92857d96fa42772224",
+    "hash2": ""
+  },
+  "Buyukcaglar/jungle-strike@977301457@2026-12-31T10:06:12Z": {
+    "folder": "",
+    "hash": "dc797a765c38c790f1e72f54f725a1b7",
     "hash2": ""
   },
   "Buyukcaglar/nfs4@912739498@2026-12-20T22:00:16Z": {
@@ -632,7 +672,17 @@
     "hash": "f3e1c7e3b4d0874a59be6bafbafef0b2",
     "hash2": ""
   },
+  "Buyukcaglar/nfs4@978678069@2026-12-31T15:07:59Z": {
+    "folder": "",
+    "hash": "41882b52b1ff8d043beff1d686396ec7",
+    "hash2": ""
+  },
   "Buyukcaglar/nfshp@912853224@2026-12-20T22:33:18Z": {
+    "folder": "",
+    "hash": "b992343e5edfef99e8bcad952b95bb92",
+    "hash2": ""
+  },
+  "Buyukcaglar/nfshp@978629336@2026-12-31T14:57:27Z": {
     "folder": "",
     "hash": "b992343e5edfef99e8bcad952b95bb92",
     "hash2": ""
@@ -657,9 +707,19 @@
     "hash": "5012245aa927a96bf147470b4815b3ec",
     "hash2": ""
   },
+  "Buyukcaglar/nfspu@978685911@2026-12-31T15:09:41Z": {
+    "folder": "",
+    "hash": "d88ca715020915637227cb5c820b24bf",
+    "hash2": ""
+  },
   "Buyukcaglar/urban-strike@937307595@2026-12-24T23:24:42Z": {
     "folder": "",
     "hash": "a17f6ab9de8ff2cfdffe3f4e60a836f5",
+    "hash2": ""
+  },
+  "Buyukcaglar/urban-strike@977286176@2026-12-31T10:03:12Z": {
+    "folder": "",
+    "hash": "a0cdcb154ed68ea6ed832b70dda0454a",
     "hash2": ""
   },
   "CBOC-Vita-Lab/galaxy-vita@963407998@2026-12-29T06:57:26Z": {
@@ -821,6 +881,11 @@
   "CuriousFox446/Metroid-Prime-Vita-Port@937980449@2026-12-25T02:14:40Z": {
     "folder": "",
     "hash": "1f12b67f84fa361d24e93ac6914b0133",
+    "hash2": ""
+  },
+  "CuriousFox446/Metroid-Prime-Vita-Port@976851540@2026-12-31T08:22:48Z": {
+    "folder": "",
+    "hash": "6a2aa78d3aa64bcb4669592ce5bf7c3a",
     "hash2": ""
   },
   "CursedTolonos/kururin-vita@954513843@2026-12-27T21:22:32Z": {
@@ -1144,6 +1209,11 @@
   "Gavwalsh15/Vita_Auto@808684841@2026-11-29T14:34:24Z": {
     "folder": "",
     "hash": "bfa7c9fe8ac506589a89716bad2facea",
+    "hash2": ""
+  },
+  "Gavwalsh15/Vita_Auto@978455172@2026-12-31T14:20:14Z": {
+    "folder": "",
+    "hash": "46987fd605b16e71038e160d97f076ec",
     "hash2": ""
   },
   "GeoffreyMetais/syncthing-vita@864436952@2026-12-11T08:23:36Z": {
@@ -2408,6 +2478,11 @@
     "hash": "ae7ff7ebf82fafdf8da5473522801973",
     "hash2": ""
   },
+  "Paxrisen/GameNexumVita@976818657@2026-12-31T08:15:32Z": {
+    "folder": "",
+    "hash": "0e534e06e0b69dd3b785b03764da68bc",
+    "hash2": ""
+  },
   "Paxrisen/OpenRCT2Vita@942879411@2026-12-25T21:34:39Z": {
     "folder": "",
     "hash": "eb3ccfa3380ea0e7909ab2050b65ca6a",
@@ -3168,6 +3243,11 @@
     "hash": "b64268b83a9b1b3cc2efc5714cd9c2cf",
     "hash2": ""
   },
+  "SilverCrow2323/AutoPlugin-Rt3@978187752@2026-12-31T13:22:23Z": {
+    "folder": "",
+    "hash": "b64268b83a9b1b3cc2efc5714cd9c2cf",
+    "hash2": ""
+  },
   "SilverCrow2323/Don-t-OpenYourVita@61461217@2022-04-04T01:01:34Z": {
     "folder": "",
     "hash": "8445829cdea61154c8b91dc3ce8e8f6b",
@@ -3304,6 +3384,11 @@
   "Swisha33/NFSCVita@961647974@2026-12-29T00:03:49Z": {
     "folder": "",
     "hash": "b415663c5d10ba039d7fc23ef41480df",
+    "hash2": ""
+  },
+  "Swisha33/NFSCVita@974967239@2026-12-31T00:29:36Z": {
+    "folder": "",
+    "hash": "06af316688fb736dd3fc57f0a8fac900",
     "hash2": ""
   },
   "Syncriel/void-trader@961065294@2026-12-28T21:46:57Z": {
@@ -4359,6 +4444,11 @@
   },
   "diasurgical/devilutionX@310601451@2025-10-30T17:08:30Z": {
     "hash": "b3bafbe649f1243313841acf233f0692",
+    "hash2": ""
+  },
+  "diasurgical/devilutionX@967815080@2026-12-29T22:16:19Z": {
+    "folder": "",
+    "hash": "fc47ffdbf753b2f428f39e3b9d497f29",
     "hash2": ""
   },
   "direct:https://archive.org/download/0.3-dragon-ball-z-chibi-goku-adventure.-7z/%5B0.3%5DDragon_Ball_Z_Chibi_Goku_Adventure.zip": {
@@ -19353,6 +19443,11 @@
     "hash": "f23433bbd30bd4248cefe4b58dce9468",
     "hash2": ""
   },
+  "marcellomassardo-collab/saturn-vita@977253550@2026-12-31T09:56:38Z": {
+    "folder": "",
+    "hash": "c08fed74960c3586ed90e4ce02956b2d",
+    "hash2": ""
+  },
   "marcocatena/TheSimsVita-release@896368019@2026-12-17T15:06:30Z": {
     "folder": "",
     "hash": "a05c6b546be6a6e61eda6a78e9a07e1b",
@@ -19858,6 +19953,11 @@
     "hash": "e6182979c3021e68e9227b0bef680068",
     "hash2": ""
   },
+  "nyirsh/soundshaper@975283327@2026-12-31T01:46:03Z": {
+    "folder": "",
+    "hash": "5f0e61b2c3bdd3f5870b0aa0238c974e",
+    "hash2": ""
+  },
   "nyirsh/vitals@703247410@2026-11-02T21:31:52Z": {
     "folder": "",
     "hash": "ebb1a63a79b429bc640604187b03402b",
@@ -20135,6 +20235,16 @@
     "hash": "036492c86dc21f253428e55129b3dba0",
     "hash2": ""
   },
+  "oslov83/super-obd2@977855128@2026-12-31T12:10:52Z": {
+    "folder": "",
+    "hash": "42d3e4382ccc99b66f6aa6e293e624d0",
+    "hash2": ""
+  },
+  "oslov83/super-obd2@977855358@2026-12-31T12:10:55Z": {
+    "folder": "SuperOBD2",
+    "hash": "8d89c68cb46042479a48da5af194bae1",
+    "hash2": ""
+  },
   "ozz0ab/tsukihime-vita@681447869@2026-10-27T11:51:37Z": {
     "folder": "",
     "hash": "1891e3c567edff3b5a3dbfb4110e8dab",
@@ -20205,6 +20315,11 @@
   "podlezlpetzr/Kinghts-and-Merchants-PSVita@974748318@2026-12-30T23:42:15Z": {
     "folder": "",
     "hash": "5147dc3f49497bbb26c90353c317d9f3",
+    "hash2": ""
+  },
+  "podlezlpetzr/Kinghts-and-Merchants-PSVita@976516668@2026-12-31T06:58:34Z": {
+    "folder": "",
+    "hash": "56e817fe82885ef42466d3010f75dadc",
     "hash2": ""
   },
   "producdevity/supermariogalaxyvita@718269762@2026-11-06T19:19:10Z": {
@@ -20507,6 +20622,11 @@
   "robin994/strikersvita@687820586@2026-10-29T08:05:18Z": {
     "folder": "",
     "hash": "2dc40943dedb9395e5d85c6f51d950f9",
+    "hash2": ""
+  },
+  "robin994/zatchbell-vita-recomp@972884617@2026-12-30T16:54:14Z": {
+    "folder": "",
+    "hash": "806f413d5f582eb12463d7007aebad44",
     "hash2": ""
   },
   "rocroverss/ambidextro-psvita@625176721@2026-10-09T14:16:12Z": {
@@ -21670,6 +21790,11 @@
     "hash": "9dd40aca0d5377a60ca0d37281f0564b",
     "hash2": ""
   },
+  "xesf/the-x-files-game@977308913@2026-12-31T10:07:51Z": {
+    "folder": "",
+    "hash": "9dd40aca0d5377a60ca0d37281f0564b",
+    "hash2": ""
+  },
   "xesf/umd-player@724723145@2026-11-08T17:49:59Z": {
     "folder": "",
     "hash": "cf8235d12eaf0fd24cf0a11e77722b5c",
@@ -21713,6 +21838,11 @@
   "xesf/umd-player@974519937@2026-12-30T22:49:03Z": {
     "folder": "",
     "hash": "41d79c3d9f90e30e1158fd2bcad493d2",
+    "hash2": ""
+  },
+  "xesf/umd-player@977754437@2026-12-31T11:48:01Z": {
+    "folder": "",
+    "hash": "e8cb103e35dd1c5ef6e99aa2c8d75614",
     "hash2": ""
   },
   "xfangfang/DungeonRush-PSV@25476563@2020-09-12T16:36:57Z": {
@@ -21824,6 +21954,11 @@
   "zilla416/SMT4-port-releases@972409144@2026-12-30T15:18:38Z": {
     "folder": "",
     "hash": "529c90b82de470a77588149ac1b54b6c",
+    "hash2": ""
+  },
+  "zilla416/SMT4-port-releases@977644650@2026-12-31T11:23:14Z": {
+    "folder": "",
+    "hash": "b4ef3f53419e4894d52350a6ec824a36",
     "hash2": ""
   },
   "zm2283145/goldenballoon-vita-port@556345773@2026-09-11T03:01:11Z": {
