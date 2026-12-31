@@ -1,0 +1,24 @@
+{
+  "id": 2871,
+  "name": "Zatch Bell! Mamodo Fury",
+  "author": "robin994",
+  "category": "port",
+  "platform": "vita",
+  "titleid": "GASHV0001",
+  "repo": "robin994/zatchbell-vita-recomp",
+  "asset": "zatch-bell-mamodo-fury-v*.vpk",
+  "prerelease": false,
+  "icon": "2871-zatch-bell-mamodo-fury.png",
+  "description": "Zatch Bell! Mamodo Fury is a 3D arena fighting game based on the anime, known in Japan as Konjiki no Gashbell!! Gekitou! Saikyou no Mamono-tachi. A human partner reads spells from a book while the mamodo casts them, in fights against the other teams of the story.\nThis is an unofficial native PS Vita port of the Japanese PlayStation 2 version, made through static recompilation. It runs at 960 × 544 in widescreen, with saves. With the US disc, English text and voices can be turned on separately from a panel opened with SELECT + START. Versus supports two players in split screen on PlayStation TV.\nWith CapUnlocker, fights measured on a real Vita averaged about 56 images per second, with drops in the busiest scenes. The story was checked level by level with automated play, not in one full playthrough, and levels 15 and 26 were never won in normal play. Two-player versus was only tested on a computer with simulated controllers. Arcade, minigames and gallery are untested.\nThe source code is public. Most of the port code was written with AI tools.",
+  "requirements": "- libshacccg.suprx in ur0:data/ (extract it with ShaRKBR33D)\n- Unsafe Homebrew enabled in HENkaku Settings\n- CapUnlocker plugin (CapUnlocker.skprx), strongly recommended: gives the game the fourth CPU core. It starts without it, but runs slower\n- Game Data Files: ISO of your own PS2 disc of Konjiki no Gashbell!! Gekitou! Saikyou no Mamono-tachi, Japan (SLPS-25440), in ux0:data/zatch/. The US disc alone does not work\n- Optional, for English: your own US disc (SLUS-21363), converted on a computer as explained in the guide\n- Setup guide: https://github.com/robin994/PSVita-Releases/blob/main/docs/zatch-bell-mamodo-fury.md",
+  "screenshots": [
+    "screenshots/2871-1.png",
+    "screenshots/2871-2.png",
+    "screenshots/2871-3.png",
+    "screenshots/2871-4.png"
+  ],
+  "trophies": false,
+  "ai": true,
+  "ai_assisted": false,
+  "trusted": false
+}
