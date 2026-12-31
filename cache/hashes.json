@@ -294,6 +294,11 @@
     "hash": "f0a945ec6d538bae14f7a7ca40404e33",
     "hash2": ""
   },
+  "Asukate/HardRPG@973477105@2026-12-30T18:53:49Z": {
+    "folder": "",
+    "hash": "a2fc7b0fdb7d7edf713c05588ea245a7",
+    "hash2": ""
+  },
   "Asukate/mkxp-z-vita@730285867@2026-11-10T05:50:13Z": {
     "folder": "",
     "hash": "8a0c8fd9b07c5bc0df380b0030ac3c45",
@@ -1271,6 +1276,11 @@
     "hash": "bab363b129ab5f438837df2aec91c0b6",
     "hash2": ""
   },
+  "HenryKun55/punisher-vita@974366924@2026-12-30T22:13:11Z": {
+    "folder": "",
+    "hash": "bec53bc7711a5fdbeb41a66abec56cbe",
+    "hash2": ""
+  },
   "HoloFlix/VitaStorageHealth@630208760@2026-10-11T08:25:14Z": {
     "folder": "",
     "hash": "250264c237aa95334a80b17fb82e4997",
@@ -1289,6 +1299,11 @@
   "Humpelfunftel/RetroVault-Vita@955241202@2026-12-28T00:32:28Z": {
     "folder": "",
     "hash": "c855bbc7516b480c8001d3b35ecdf36e",
+    "hash2": ""
+  },
+  "Humpelfunftel/RetroVault-Vita@974651808@2026-12-30T23:24:19Z": {
+    "folder": "",
+    "hash": "56d5d0b8a4425c938f01f22392cf684e",
     "hash2": ""
   },
   "Hydr8gon/NooDS@500487360@2026-08-03T20:09:25Z": {
@@ -3144,6 +3159,11 @@
     "hash2": ""
   },
   "SilverCrow2323/AutoPlugin-Rt3@972952510@2026-12-30T17:08:20Z": {
+    "folder": "",
+    "hash": "b64268b83a9b1b3cc2efc5714cd9c2cf",
+    "hash2": ""
+  },
+  "SilverCrow2323/AutoPlugin-Rt3@974115074@2026-12-30T21:14:24Z": {
     "folder": "",
     "hash": "b64268b83a9b1b3cc2efc5714cd9c2cf",
     "hash2": ""
@@ -18165,6 +18185,11 @@
     "hash": "ffc9d352d193841e4e8cfb8f9c793b06",
     "hash2": ""
   },
+  "gmejia11/UMK3-Vita@974271440@2026-12-30T21:50:13Z": {
+    "folder": "",
+    "hash": "4cc1fce58fd71746e82a0d70c13c737f",
+    "hash2": ""
+  },
   "gmejia11/he-man_vita@737704964@2026-11-12T02:11:46Z": {
     "folder": "",
     "hash": "df282b630a5cc7508e3db7e9b1da3df1",
@@ -18991,9 +19016,19 @@
     "hash": "f0c626072656a1feeebec95984f8f7b6",
     "hash2": ""
   },
+  "kion-dgl/psz-decomp@974435412@2026-12-30T22:28:56Z": {
+    "folder": "",
+    "hash": "c748cf45abcc87fc2c74113759ec427c",
+    "hash2": ""
+  },
   "klNuno/spotivita@593200884@2026-09-27T15:31:35Z": {
     "folder": "",
     "hash": "814b4340a725d25db067e27609f9def5",
+    "hash2": ""
+  },
+  "klNuno/spotivita@974270443@2026-12-30T21:49:57Z": {
+    "folder": "",
+    "hash": "0c5373d5ecd6a42ab8424b2b6beb9d87",
     "hash2": ""
   },
   "knight-ryu12/badapplevita@10362094@2018-12-31T10:09:50Z": {
@@ -20165,6 +20200,11 @@
   "podlezlpetzr/Kinghts-and-Merchants-PSVita@960453293@2026-12-28T19:29:34Z": {
     "folder": "",
     "hash": "9c0e6397926700afea3fb5e63c04759f",
+    "hash2": ""
+  },
+  "podlezlpetzr/Kinghts-and-Merchants-PSVita@974748318@2026-12-30T23:42:15Z": {
+    "folder": "",
+    "hash": "5147dc3f49497bbb26c90353c317d9f3",
     "hash2": ""
   },
   "producdevity/supermariogalaxyvita@718269762@2026-11-06T19:19:10Z": {
@@ -21625,6 +21665,11 @@
     "hash": "b97369733ef34ea6d657a25faf220661",
     "hash2": ""
   },
+  "xesf/the-x-files-game@974344821@2026-12-30T22:08:26Z": {
+    "folder": "",
+    "hash": "9dd40aca0d5377a60ca0d37281f0564b",
+    "hash2": ""
+  },
   "xesf/umd-player@724723145@2026-11-08T17:49:59Z": {
     "folder": "",
     "hash": "cf8235d12eaf0fd24cf0a11e77722b5c",
@@ -21663,6 +21708,11 @@
   "xesf/umd-player@930668309@2026-12-23T21:53:18Z": {
     "folder": "",
     "hash": "2c6467b3d4ce633b7265b85c2fb2ebee",
+    "hash2": ""
+  },
+  "xesf/umd-player@974519937@2026-12-30T22:49:03Z": {
+    "folder": "",
+    "hash": "41d79c3d9f90e30e1158fd2bcad493d2",
     "hash2": ""
   },
   "xfangfang/DungeonRush-PSV@25476563@2020-09-12T16:36:57Z": {
@@ -21749,6 +21799,11 @@
   "zilla416/DDS2-port-releases@961334280@2026-12-28T22:49:35Z": {
     "folder": "",
     "hash": "86c17312a0e136560dc99b28c9206dc9",
+    "hash2": ""
+  },
+  "zilla416/DDS2-port-releases@973515709@2026-12-30T19:01:54Z": {
+    "folder": "",
+    "hash": "70132aea79ce3db7157aefe0499faf96",
     "hash2": ""
   },
   "zilla416/SMT3-port-releases@961417702@2026-12-28T23:08:14Z": {
